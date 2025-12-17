@@ -1,0 +1,546 @@
+# Translation of Plugins - WP Fastest Cache - Stable (latest release) in Indonesian
+# This file is distributed under the same license as the Plugins - WP Fastest Cache - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-01-26 07:03:23+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: id\n"
+"Project-Id-Version: Plugins - WP Fastest Cache - Stable (latest release)\n"
+
+#: templates/toolbar_settings.php:71
+msgid "Save"
+msgstr "Simpan"
+
+#: templates/toolbar_settings.php:68
+msgid "Cancel"
+msgstr "Batalkan"
+
+#: inc/admin-toolbar.php:123 templates/toolbar_settings.php:20
+msgid "Toolbar Settings"
+msgstr "Pengaturan toolbar"
+
+#: inc/admin-toolbar.php:77 inc/admin-toolbar.php:113
+msgid "Clear Cache of All Sites"
+msgstr "Hapus Cache dari Semua Situs"
+
+#: wpFastestCache.php:439
+msgid "<a href=\"%s\">Settings</a>"
+msgstr "<a href=\"%s\">Pengaturan</a>"
+
+#: inc/admin.php:1103 inc/admin.php:1614 inc/column.php:15
+msgid "Clear Cache"
+msgstr "Hapus Cache"
+
+#: inc/admin.php:1390 inc/admin.php:1396 inc/admin.php:1403
+msgid "Eliminate render-blocking JavaScript resources"
+msgstr "Hilangkan sumber daya JavaScript yang memblokir perenderan"
+
+#: inc/admin.php:2212
+msgid "Database Cleanup"
+msgstr "Pembersihan Basis data"
+
+#: inc/admin.php:2103
+msgid "CDN Settings"
+msgstr "Pengaturan CDN"
+
+#: inc/admin.php:2066
+msgid "Exclude JS"
+msgstr "Kecualikan JS"
+
+#: inc/admin.php:2046
+msgid "Exclude CSS"
+msgstr "Kecualikan CSS"
+
+#: inc/admin.php:2028
+msgid "Exclude Cookies"
+msgstr "Kecualikan kuki"
+
+#: inc/admin.php:2009
+msgid "Exclude User-Agents"
+msgstr "Kecualikan Agen-Pengguna"
+
+#: inc/admin.php:1992
+msgid "Exclude Pages"
+msgstr "Kecualikan Halaman"
+
+#: inc/admin.php:1826
+msgid "Optimize Image Tool"
+msgstr "Alat Optimasi Gambar"
+
+#: inc/admin.php:1701 inc/admin.php:1773 inc/admin.php:1996 inc/admin.php:2013
+#: inc/admin.php:2032 inc/admin.php:2050 inc/admin.php:2070
+msgid "Add New Rule"
+msgstr "Tambahkan Aturan Baru"
+
+#: inc/admin.php:1656
+msgid "Timeout Rules"
+msgstr "Aturan Batas waktu"
+
+#: inc/admin.php:1640
+msgid "All cache files will be removed as well"
+msgstr "Semua berkas cache juga akan dihapus"
+
+#: inc/admin.php:1639
+msgid "If you modify any css file, you have to delete minified css files"
+msgstr "Jika Anda memodifikasi berkas css apa pun, Anda harus menghapus berkas css yang diperkecil"
+
+#: inc/admin.php:1627 inc/admin.php:1641 inc/admin.php:1642
+msgid "Target folder"
+msgstr "Folder target"
+
+#: inc/admin.php:1626
+msgid "You can delete all cache files"
+msgstr "Anda dapat menghapus semua berkas cache"
+
+#: inc/admin.php:1574
+msgid "Cache Statistics"
+msgstr "Statistik Cache"
+
+#: inc/admin.php:1567 inc/admin.php:2239 inc/admin.php:2454
+msgid "Only available in Premium version"
+msgstr "Hanya tersedia dalam versi Premium"
+
+#: inc/admin.php:1445 inc/admin.php:1467
+msgid "Load images and iframes when they enter the browsers viewport"
+msgstr "Muat gambar dan iframe saat mereka memasuki area pandang browser"
+
+#: inc/admin.php:1416 inc/admin.php:1422 inc/admin.php:1429
+msgid "Load Google Fonts asynchronously"
+msgstr "Muat Google Fonts secara asinkron"
+
+#: inc/admin.php:1415 inc/admin.php:1421 inc/admin.php:1428
+msgid "Google Fonts"
+msgstr "Google Fonts"
+
+#: inc/admin.php:1389 inc/admin.php:1395 inc/admin.php:1402
+msgid "Render Blocking Js"
+msgstr "Render Blocking Js"
+
+#: inc/admin.php:1381
+msgid "You can remove the emoji inline css and wp-emoji-release.min.js"
+msgstr "Anda dapat menghapus emoji inline css dan wp-emoji-release.min.js"
+
+#: inc/admin.php:1380
+msgid "Disable Emojis"
+msgstr "Nonaktifkan Emoji"
+
+#: inc/admin.php:1375
+msgid "Reduce page load times for repeat visitors"
+msgstr "Kurangi waktu pemuatan halaman untuk pengunjung berulang"
+
+#: inc/admin.php:1374
+msgid "Browser Caching"
+msgstr "Caching Browser"
+
+#: inc/admin.php:1363
+msgid "Reduce the size of files sent from your server"
+msgstr "Kurangi ukuran berkas yang dikirim dari server Anda"
+
+#: inc/admin.php:1362
+msgid "Gzip"
+msgstr "Gzip"
+
+#: inc/admin.php:1343 inc/admin.php:1350 inc/admin.php:1356
+msgid "Combine Js Plus"
+msgstr "Gabungkan Js Plus"
+
+#: inc/admin.php:1337 inc/admin.php:1345 inc/admin.php:1351 inc/admin.php:1357
+msgid "Reduce HTTP requests through combined js files"
+msgstr "Kurangi permintaan HTTP dengan menggabungkan berkas JS"
+
+#: inc/admin.php:1336
+msgid "Combine Js"
+msgstr "Gabungkan Js"
+
+#: inc/admin.php:1320 inc/admin.php:1325 inc/admin.php:1331
+msgid "You can decrease the size of js files"
+msgstr "Anda dapat memperkecil ukuran berkas js"
+
+#: inc/admin.php:1319 inc/admin.php:1324 inc/admin.php:1330
+msgid "Minify Js"
+msgstr "Perkecil Js"
+
+#: inc/admin.php:1312
+msgid "Reduce HTTP requests through combined css files"
+msgstr "Kurangi permintaan HTTP dengan menggabungkan berkas CSS"
+
+#: inc/admin.php:1311
+msgid "Combine Css"
+msgstr "Gabungkan CSS"
+
+#: inc/admin.php:1300 inc/admin.php:1305
+msgid "More powerful minify css"
+msgstr "Memperkecil CSS dengan lebih kuat"
+
+#: inc/admin.php:1299 inc/admin.php:1304
+msgid "Minify Css Plus"
+msgstr "Perkecil CSS Plus"
+
+#: inc/admin.php:1291
+msgid "You can decrease the size of css files"
+msgstr "Anda dapat memperkecil ukuran berkas css"
+
+#: inc/admin.php:1290
+msgid "Minify Css"
+msgstr "Perkecil CSS"
+
+#: inc/admin.php:1278 inc/admin.php:1283
+msgid "More powerful minify html"
+msgstr "Memperkecil HTML dengan lebih kuat"
+
+#: inc/admin.php:1277 inc/admin.php:1282
+msgid "Minify HTML Plus"
+msgstr "Perkecil HTML Plus"
+
+#: inc/admin.php:1271
+msgid "You can decrease the size of page"
+msgstr "Anda dapat memperkecil ukuran halaman"
+
+#: inc/admin.php:1270
+msgid "Minify HTML"
+msgstr "Perkecil HTML"
+
+#: inc/admin.php:1262
+msgid "Clear cache files when a post or page is updated"
+msgstr "Hapus berkas cache saat artikel atau halaman diperbarui"
+
+#: inc/admin.php:1255
+msgid "Clear cache files when a post or page is published"
+msgstr "Hapus berkas cache ketika artikel atau halaman dipublikasikan"
+
+#: inc/admin.php:1222 inc/admin.php:1248
+msgid "Create cache for mobile theme"
+msgstr "Buat cache untuk tema ponsel"
+
+#: inc/admin.php:1221 inc/admin.php:1247
+msgid "Mobile Theme"
+msgstr "Tema Ponsel"
+
+#: inc/admin.php:1216
+msgid "Don't show the cached version for desktop to mobile devices"
+msgstr "Jangan tampilkan versi cache untuk desktop ke perangkat ponsel"
+
+#: inc/admin.php:1215
+msgid "Mobile"
+msgstr "Ponsel"
+
+#: inc/admin.php:1211
+msgid "Don't show the cached version for logged-in users"
+msgstr "Jangan tampilkan versi cache untuk pengguna yang login"
+
+#: inc/admin.php:1210
+msgid "Logged-in Users"
+msgstr "Pengguna yang login"
+
+#: inc/admin.php:1178
+msgid "Create the cache of all the site automatically"
+msgstr "Buat cache dari semua situs secara otomatis"
+
+#: inc/admin.php:1149 inc/admin.php:1155 inc/admin.php:1162 inc/admin.php:1169
+msgid "Reduce the number of SQL queries"
+msgstr "Kurangi jumlah query SQL"
+
+#: inc/admin.php:1148 inc/admin.php:1154 inc/admin.php:1161 inc/admin.php:1168
+msgid "Widget Cache"
+msgstr "Cache Widget"
+
+#: inc/admin.php:1139
+msgid "Enable"
+msgstr "Aktifkan"
+
+#: inc/admin.php:1138
+msgid "Cache System"
+msgstr "Sistem Cache"
+
+#: inc/admin.php:1110
+msgid "Exclude"
+msgstr "Kecualikan"
+
+#: inc/admin.php:1104
+msgid "Image Optimization"
+msgstr "Optimasi Gambar"
+
+#: inc/admin.php:1102
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: inc/admin.php:490 inc/admin.php:493
+msgid "Options have been saved"
+msgstr "Pilihan telah disimpan"
+
+#: templates/preload.php:215
+msgid "Restart After Completed"
+msgstr "Mulai Ulang Setelah Selesai"
+
+#: templates/preload.php:210
+msgid "pages per minute"
+msgstr "halaman per menit"
+
+#: templates/preload.php:132
+msgid "Custom Taxonomies"
+msgstr "Taksonomi khusus"
+
+#: templates/preload.php:127
+msgid "Custom Post Types"
+msgstr "Tipe Artikel Khusus"
+
+#: templates/preload.php:102
+msgid "Homepage"
+msgstr "Beranda"
+
+#: inc/admin.php:1177
+msgid "Preload"
+msgstr "Pramuat"
+
+#: templates/update_success.php:9
+msgid "Success"
+msgstr "Sukses"
+
+#: templates/disable_wp_cron.php:20
+msgid "Warning"
+msgstr "Peringatan"
+
+#: templates/nginx_gzip.php:9
+msgid "Enable Gzip"
+msgstr "Aktifkan Gzip"
+
+#: templates/timeout.php:189
+msgid "Server Time"
+msgstr "Waktu server"
+
+#: templates/timeout.php:169
+msgid "delete the files"
+msgstr "hapus berkas"
+
+#: templates/timeout.php:141
+msgid "Choose One"
+msgstr "Pilih satu"
+
+#: templates/timeout.php:124
+msgid "Then"
+msgstr "Kemudian"
+
+#: inc/admin.php:1663 templates/timeout.php:95
+msgid "All"
+msgstr "Semua"
+
+#: templates/timeout.php:68
+msgid "Cache Timeout Wizard"
+msgstr "Panduan Batas waktu Cache"
+
+#: inc/admin.php:1975 templates/exclude.php:115
+msgid "has Woocommerce Items in Cart"
+msgstr "memiliki Item Woocommerce di Keranjang"
+
+#: inc/admin.php:1973 templates/exclude.php:113
+msgid "has Google Analytics Parameters"
+msgstr "memiliki Parameter Google Analytics"
+
+#: inc/admin.php:1667 inc/admin.php:1969 templates/exclude.php:107
+#: templates/timeout.php:98
+msgid "Is Equal To"
+msgstr "Adalah sama dengan"
+
+#: inc/admin.php:1666 inc/admin.php:1968 templates/exclude.php:106
+#: templates/timeout.php:99
+msgid "Contains"
+msgstr "Mengandung"
+
+#: inc/admin.php:1665 inc/admin.php:1967 templates/exclude.php:105
+#: templates/timeout.php:97
+msgid "Starts With"
+msgstr "Dimulai Dengan"
+
+#: inc/admin.php:1966 templates/exclude.php:101 templates/preload.php:122
+msgid "Attachments"
+msgstr "Lampiran"
+
+#: inc/admin.php:1963 templates/exclude.php:100
+msgid "Archives"
+msgstr "Arsip"
+
+#: inc/admin.php:1965 templates/exclude.php:99 templates/preload.php:114
+msgid "Pages"
+msgstr "Laman"
+
+#: inc/admin.php:1964 templates/exclude.php:98 templates/preload.php:106
+msgid "Posts"
+msgstr "Artikel"
+
+#: inc/admin.php:1962 templates/exclude.php:97 templates/preload.php:118
+msgid "Tags"
+msgstr "Tag"
+
+#: inc/admin.php:1961 templates/exclude.php:96 templates/preload.php:110
+msgid "Categories"
+msgstr "Kategori"
+
+#: inc/admin.php:1664 inc/admin.php:1960 templates/exclude.php:95
+#: templates/timeout.php:96
+msgid "Home Page"
+msgstr "Halaman Beranda"
+
+#: templates/exclude.php:89 templates/timeout.php:91
+msgid "If REQUEST_URI"
+msgstr "Jika REQUEST_URI"
+
+#: templates/exclude.php:66
+msgid "Exclude Page Wizard"
+msgstr "Kecualikan Panduan Halaman"
+
+#: templates/updatepost.php:53
+msgid "Clear Cache of Post / Page"
+msgstr "Hapus Cache Artikel / Halaman"
+
+#: templates/updatepost.php:29
+msgid "What do you want to happen after update a post or a page?"
+msgstr "Apa yang Anda inginkan terjadi setelah memperbarui artikel atau halaman?"
+
+#: inc/admin.php:1261 templates/updatepost.php:18
+msgid "Update Post"
+msgstr "Perbarui Artikel"
+
+#: templates/newpost.php:68 templates/updatepost.php:64
+msgid "OK"
+msgstr "baik"
+
+#: templates/newpost.php:58
+msgid "Clear Cache of Pagination"
+msgstr "Hapus Cache Paginasi"
+
+#: templates/newpost.php:57 templates/updatepost.php:55
+msgid "Clear Cache of Post Tags"
+msgstr "Hapus Cache dari Tag Artikel"
+
+#: templates/newpost.php:56 templates/updatepost.php:54
+msgid "Clear Cache of Post Categories"
+msgstr "Hapus Cache dari Kategori Artikel"
+
+#: inc/admin-toolbar.php:60 inc/admin-toolbar.php:96 inc/admin.php:1622
+#: templates/newpost.php:51 templates/updatepost.php:49
+msgid "Clear All Cache"
+msgstr "Hapus Semua Cache"
+
+#: templates/newpost.php:29
+msgid "What do you want to happen after publishing the new post?"
+msgstr "Apa yang Anda inginkan terjadi setelah memublikasikan artikel baru?"
+
+#: inc/admin.php:1254 templates/newpost.php:18
+msgid "New Post"
+msgstr "Artikel Baru"
+
+#: templates/update_now.php:9
+msgid "Please Update"
+msgstr "Mohon perbarui"
+
+#: templates/lazy_load.php:9
+msgid "Lazy Load Settings"
+msgstr "Pengaturan Lazy Load"
+
+#: wpFastestCache.php:2321
+msgid "Once Every 15 Days"
+msgstr "Setiap 15 Hari Sekali"
+
+#: wpFastestCache.php:2309
+msgid "Once Every 7 Days"
+msgstr "Setiap 7 Hari Sekali"
+
+#: wpFastestCache.php:2303
+msgid "Once Every 3 Days"
+msgstr "Setiap 3 Hari Sekali"
+
+#. Author of the plugin
+#: wpFastestCache.php
+msgid "Emre Vona"
+msgstr "Emre Vona"
+
+#. Description of the plugin
+#: wpFastestCache.php
+msgid "The simplest and fastest WP Cache system"
+msgstr "Sistem WP Cache paling sederhana dan tercepat"
+
+#. Plugin URI of the plugin
+#: wpFastestCache.php
+msgid "http://wordpress.org/plugins/wp-fastest-cache/"
+msgstr "https://id.wordpress.org/plugins/wp-fastest-cache/"
+
+#. Plugin Name of the plugin
+#: wpFastestCache.php
+msgid "WP Fastest Cache"
+msgstr "WP Fastest Cache"
+
+#: wpFastestCache.php:2333
+msgid "Once a Year"
+msgstr "Sekali Setahun"
+
+#: wpFastestCache.php:2327
+msgid "Once a Month"
+msgstr "Sekali Sebulan"
+
+#: wpFastestCache.php:2315
+msgid "Once Every 10 Days"
+msgstr "Setiap 10 Hari Sekali"
+
+#: wpFastestCache.php:2297
+msgid "Once a Day"
+msgstr "Sekali Sehari"
+
+#: wpFastestCache.php:2291
+msgid "Once Every 10 Hours"
+msgstr "Setiap 10 Jam Sekali"
+
+#: wpFastestCache.php:2285
+msgid "Once Every 9 Hours"
+msgstr "Setiap 9 Jam Sekali"
+
+#: wpFastestCache.php:2279
+msgid "Once Every 8 Hours"
+msgstr "Setiap 8 Jam Sekali"
+
+#: wpFastestCache.php:2273
+msgid "Once Every 7 Hours"
+msgstr "Setiap 7 Jam Sekali"
+
+#: wpFastestCache.php:2267
+msgid "Once Every 6 Hours"
+msgstr "Setiap 6 Jam Sekali"
+
+#: wpFastestCache.php:2261
+msgid "Once Every 5 Hours"
+msgstr "Setiap 5 Jam Sekali"
+
+#: wpFastestCache.php:2255
+msgid "Once Every 4 Hours"
+msgstr "Setiap 4 Jam Sekali"
+
+#: wpFastestCache.php:2249
+msgid "Once Every 3 Hours"
+msgstr "Setiap 3 Jam Sekali"
+
+#: wpFastestCache.php:2243
+msgid "Once Every 2 Hours"
+msgstr "Setiap 2 Jam Sekali"
+
+#: wpFastestCache.php:2237
+msgid "Once an Hour"
+msgstr "Sekali Sejam"
+
+#: wpFastestCache.php:2231
+msgid "Twice an Hour"
+msgstr "Dua Kali Sejam"
+
+#: wpFastestCache.php:2225
+msgid "Once Every 15 Minutes"
+msgstr "Setiap 15 Menit Sekali"
+
+#: wpFastestCache.php:2219
+msgid "Once Every 5 Minutes"
+msgstr "Setiap 5 Menit Sekali"
+
+#: wpFastestCache.php:2213
+msgid "Once Every 1 Minute"
+msgstr "Setiap 1 Menit Sekali"

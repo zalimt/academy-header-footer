@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/en/category/faqs/your-funds/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/en</link>
+	<description></description>
+	<lastBuildDate>Thu, 18 Sep 2025 14:52:29 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/en</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://www.oneroyal.academy/en/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Wed, 30 Jul 2025 09:51:17 +0000</pubDate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Log in to your Client Portal &#8211; on the left of the screen, click on Funds &#8211;&#62; Withdraw Funds. Next, select the Wallet you wish to make a withdrawal from. All your available wallets will be listed in the select menu. If you are part of a bonus promotion, this account(s) will be also be [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Log in to your Client Portal &#8211; on the left of the screen, click on <strong>Funds</strong> &#8211;&gt; <strong>Withdraw Funds.</strong></p>
+<p>Next, select the <strong>Wallet</strong> you wish to make a withdrawal from. All your available wallets will be listed in the select menu.</p>
+<p>If you are part of a bonus promotion, this <strong>account(s)</strong> will be also be listed here and you may withdraw directly from the trading account &#8211; note bonus promotions usually have TCs with criteria you must fulfil to make a withdrawal.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Click the icon of the chosen Withdrawal method, and click continue.</p>
+<p>Depending on your withdrawal method, you may be required to upload its details and have (the method) approved first.</p>
+<p><em>Finally, add the desired withdrawal amount and confirm.</em></p>
+<p>You will receive email notification confirming the withdrawal request.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>To <span style="text-decoration: underline;">withdraw from your trading account(s)</span>, use the same parent menu <strong>Funds</strong> &#8211;&gt; <strong>Transfer Funds</strong></p>
+<p>Select the trading account from the select menu, from which you want to transfer you available funds.</p>
+<p>Select the recipient account &#8211; either another trading account or a wallet &#8211; and confirm the amount to transfer.</p>
+<p>The transfer is immediate.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://www.oneroyal.academy/en/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Wed, 30 Jul 2025 09:43:18 +0000</pubDate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>Please find below the steps to find the relevant bank transfer details in the Client Portal.</p>
+<p>&#8211;&gt; <strong>Login</strong> to the <strong>Client Portal</strong><br />
+&#8211;&gt; As shown below, click on <strong>Funds</strong> &#8211;&gt; <strong>Deposit Funds</strong> &#8211;&gt; <strong>Bank Transfer</strong> to see the relevant account details to send a deposit via bank transfer.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Smart Contract Wallet Guidance</title>
+		<link>https://www.oneroyal.academy/en/faqs/smart-contract-wallet-guidance/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Tue, 10 Jun 2025 06:53:52 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=1399</guid>
+
+					<description><![CDATA[Smart Contract Wallets Understanding Smart Contracts and Wallet Compatibility What is a smart contract wallet? A smart contract wallet is a type of crypto wallet built using a programmed contract on the blockchain. These wallets offer advanced functions but may not be compatible with all payment providers. How do I know if my wallet address [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2>Smart Contract Wallets</h2>
+<p>Understanding Smart Contracts and Wallet Compatibility</p>
+<ol>
+<li>
+<h3><strong>What is a smart contract wallet?</strong></h3>
+<p>A smart contract wallet is a type of crypto wallet built using a programmed contract on the blockchain. These wallets offer advanced functions but may not be compatible with all payment providers.</li>
+<li>
+<h3><strong>How do I know if my wallet address is a smart contract?</strong></h3>
+<p>You can use blockchain explorers (like Etherscan) to check. Enter your wallet address and look for a label such as &#8220;Contract&#8221;. If it’s labelled as a &#8220;Contract&#8221;, it is not a standard wallet.</li>
+<li>
+<h3><strong>Why might my smart contract wallet deposit be rejected?</strong></h3>
+<p>While OneRoyal accepts deposits from smart contract wallets, some third-party crypto payment providers do not support such transactions. As a result, deposits made via smart contract wallets may be delayed, rejected, or not properly credited. For this reason, we recommend using a standard wallet address to ensure smooth and timely processing.</li>
+<li>
+<h3><strong>What should I do if I’ve sent funds using a smart contract wallet?</strong></h3>
+<p>Contact our support team immediately. You will be asked to provide a standard (non-smart contract) wallet address to which we can refund your funds. Please note that refunds may take up to 5 business days.</li>
+<li>
+<h3><strong>What wallet types are accepted?</strong></h3>
+<p>We recommend using:</p>
+<ol>
+<li>Metamask (non-contract address)</li>
+<li>Trust Wallet</li>
+<li>Binance Chain Wallet</li>
+<li>Any wallet that uses a regular public address and not a contract-based one</li>
+</ol>
+</li>
+<li>
+<h3><strong>How can I move my funds from a smart contract wallet to a regular one?</strong></h3>
+<p>To ensure compatibility, you can transfer your funds from the smart contract wallet to a standard wallet one that is not contract-based and is fully controlled by you. Simply send the funds to a regular wallet address (such as a non-contract address in MetaMask, Trust Wallet, or Binance Chain Wallet) before initiating a deposit to OneRoyal.</li>
+</ol>
+<h3>Steps for Successful Deposits</h3>
+<p><strong>Before Depositing:</strong></p>
+<ol>
+<li>Check your wallet address on a blockchain explorer (e.g., Etherscan.io).</li>
+<li>Confirm it is not labelled as a “Contract.”</li>
+<li>If it is, set up or use a compatible wallet.</li>
+</ol>
+<p><strong>How to Deposit Successfully:</strong></p>
+<ol>
+<li>Use a regular wallet address.</li>
+<li>Double-check that the network selected (e.g., ERC20, BEP20) matches the network displayed on your deposit instructions.</li>
+<li>Avoid sending from exchanges or smart contract addresses.</li>
+</ol>
+<p><strong>If Your Deposit Was Sent Using a Smart Contract:</strong></p>
+<ol>
+<li>Contact support immediately.</li>
+<li>Provide your transaction ID (TXID) and a refund wallet address.</li>
+<li>Wait for refund processing (up to 5 business days).</li>
+</ol>
+<p>If you need any further assistance, please contact Customer Support at <a href="mailto:support@OneRoyal.com">support@OneRoyal.com</a> or via Live Chat.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the minimum Deposit?</title>
+		<link>https://www.oneroyal.academy/en/faqs/what-is-the-minimum-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:37:16 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=343</guid>
+
+					<description><![CDATA[Classic Accounts ECN Accounts Minimum Deposit $50 or equivalent $50 or equivalent More information about our Account Types can be found here.]]></description>
+										<content:encoded><![CDATA[<table class="fr-alternate-rows" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3333%; background-color: #000000;"></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong>Classic Accounts</strong></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong dir="ltr">ECN Accounts</strong></td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 33.3333%;"><strong>Minimum Deposit<br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 or equivalent</span><br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 or equivalent</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p>More information about our <a href="https://www.OneRoyal.com/en/accounts">Account Types</a> can be found here.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How do you ensure the safety of my funds?</title>
+		<link>https://www.oneroyal.academy/en/faqs/how-do-you-ensure-the-safety-of-my-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:32:41 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=341</guid>
+
+					<description><![CDATA[OneRoyal takes the safety of client funds very seriously. For this reason, all client funds are fully segregated from the company’s own funds and kept in separate bank accounts in major European and International banks. This ensures that client funds cannot be used for any other purpose. Furthermore, clients of Royal Financial Trading (CY) Ltd [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal takes the safety of client funds very seriously. For this reason, all client funds are fully segregated from the company’s own funds and kept in separate bank accounts in major European and International banks. This ensures that client funds cannot be used for any other purpose.</p>
+<p>Furthermore, clients of Royal Financial Trading (CY) Ltd are protected by the Investor Compensation Fund for Customers of Cypriot Investment Firms (CIFs) which protects customer’s funds up to a specific amount in the case of the company’s insolvency. For more information, please visit <a href="https://www.cysec.gov.cy/en-GB/investor-protection/tae/information/" target="_blank" rel="noopener">CySEC’s website</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the status of my Deposit/Withdrawal?</title>
+		<link>https://www.oneroyal.academy/en/faqs/what-is-the-status-of-my-deposit-withdrawal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:31:51 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=339</guid>
+
+					<description><![CDATA[Deposits In most cases, deposits are instantly applied except Bank/Wire. Bank Transfers: 1 &#8211; 5 working days Credit/Debit Cards: Instant e-Wallets: Instant Crypto: Instant (Pending network confirmation) Withdrawals Withdrawals are processed by OneRoyal within the same working day and no longer than 24 working hours after the withdrawal request. Bank Transfer: 1 &#8211; 5 working [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><strong>Deposits</strong></p>
+<p>In most cases, deposits are instantly applied except Bank/Wire.</p>
+<ul>
+<li>Bank Transfers: 1 &#8211; 5 working days</li>
+<li>Credit/Debit Cards: Instant</li>
+<li>e-Wallets: Instant</li>
+<li>Crypto: Instant (Pending network confirmation)</li>
+</ul>
+<p><strong>Withdrawals</strong></p>
+<p>Withdrawals are processed by OneRoyal within the same working day and no longer than 24 working hours after the withdrawal request.</p>
+<ul>
+<li>Bank Transfer: 1 &#8211; 5 working days</li>
+<li>Credit/Debit Cards: 3 &#8211; 5 working days</li>
+<li>e-Wallets: Instant (Up to 1 working day)</li>
+<li>Crypto: Instant (Pending network confirmation)</li>
+</ul>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Withdrawals?</title>
+		<link>https://www.oneroyal.academy/en/faqs/how-much-do-you-charge-for-withdrawals/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:30:53 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=337</guid>
+
+					<description><![CDATA[We do not charge a fee for any withdrawals. Please note however that any withdrawal via Crypto will be subject to a network fee as per the below: Bitcoin 0.0005 BTC Ethereum 0.0035 ETH Ripple 0.02 XRP USDT ERC20 25 USDTERC20 USDT TRC20 2.5 USDTTRC2]]></description>
+										<content:encoded><![CDATA[<p>We do not charge a fee for any withdrawals.</p>
+<p>Please note however that any withdrawal via Crypto will be subject to a network fee as per the below:</p>
+<table style="width: 32%; margin-right: calc(68%);">
+<tbody>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Bitcoin</td>
+<td style="width: 60.7246%;">0.0005 BTC</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Ethereum</td>
+<td style="width: 60.7246%;">0.0035 ETH</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Ripple</td>
+<td style="width: 60.7246%;">0.02 XRP</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT ERC20</td>
+<td style="width: 60.7246%;">25 USDTERC20</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT TRC20</td>
+<td style="width: 60.7246%;">2.5 USDTTRC2</td>
+</tr>
+</tbody>
+</table>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Deposits?</title>
+		<link>https://www.oneroyal.academy/en/faqs/how-much-do-you-charge-for-deposits/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:28:56 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=335</guid>
+
+					<description><![CDATA[We do not charge a fee on any deposits. The amount that you have deposited is the amount that will be credited to your trading account. However, you might be charged by your bank, or the payment service provider (i.e. Skrill, Neteller, Visa, MasterCard, etc.). Please note that this is beyond our control. Some payment [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>We do not charge a fee on any deposits. The amount that you have deposited is the amount that will be credited to your trading account.</p>
+<p>However, you might be charged by your bank, or the payment service provider (i.e. Skrill, Neteller, Visa, MasterCard, etc.). Please note that this is beyond our control.</p>
+<p><em><strong>Some payment methods may not be available depending on your country of residence.</strong></em></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to make a Deposit?</title>
+		<link>https://www.oneroyal.academy/en/faqs/how-to-make-a-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Mon, 14 Apr 2025 13:27:37 +0000</pubDate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=333</guid>
+
+					<description><![CDATA[Depositing into your account is easy. All you have to do is log in to the Client Portal and click on Funds, followed by: Deposit Funds Select Account Choose your preferred payment method Click on Continue Follow the onscreen instructions to complete your deposit, after which you will receive a confirmation email. Please note that [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Depositing into your account is easy. All you have to do is log in to the Client Portal and click on Funds, followed by:</p>
+<ol>
+<li>Deposit Funds</li>
+<li>Select Account</li>
+<li>Choose your preferred payment method</li>
+<li>Click on Continue</li>
+</ol>
+<p>Follow the onscreen instructions to complete your deposit, after which you will receive a confirmation email.</p>
+<p><em>Please note that we do not accept payments from any third parties due to Anti-money Laundering Regulations. The same applies to withdrawals; we can only send money back to the depositing person.</em></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

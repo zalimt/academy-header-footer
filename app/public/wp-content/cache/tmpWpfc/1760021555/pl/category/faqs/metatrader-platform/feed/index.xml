@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>MetaTrader Platform &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/pl/category/faqs/metatrader-platform/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/pl</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 17:25:24 +0000</lastbuilddate>
+	<language>pl-PL</language>
+	<sy:updateperiod>
+	co godzinę	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>MetaTrader Platform &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/pl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Change MT4/5 Investor Password</title>
+		<link>https://www.oneroyal.academy/pl/faqs/accounts/change-mt4-5-investor-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:32:21 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1620</guid>
+
+					<description><![CDATA[In order to change your MT4/5 investor password, please login to your Client Portal and then click on Accounts &#8211;&#62; Accounts Overview, and then click on the MT4/5 account that you wish to change the password for. To the right of the Investor Password section, click on the Change button. Now click on Continue to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Aby zmienić hasło inwestora MT4/5, należy zalogować się do Portalu Klienta, a następnie kliknąć przycisk <strong>Konta</strong> -&gt; <strong>Przegląd kont</strong>, a następnie kliknij konto MT4/5, dla którego chcesz zmienić hasło.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-01.png" width="759" height="386" /></p>
+<p>Po prawej stronie <strong>Hasło inwestora</strong> kliknij sekcję <strong>Zmiana</strong> przycisk.<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-02.png" width="815" height="420" /></p>
+<p>Teraz kliknij <strong>Kontynuuj</strong> aby otrzymać wiadomość e-mail z instrukcjami dotyczącymi resetowania hasła.<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-03.png" width="1103" height="194" /></p>
+<p>Postępuj zgodnie z instrukcjami zawartymi w otrzymanej wiadomości e-mail, aby zakończyć proces zmiany hasła inwestora MT4/5.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-04.png" width="1079" height="392" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Change MT4/5 Password</title>
+		<link>https://www.oneroyal.academy/pl/faqs/metatrader-platform/change-mt4-5-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:24:15 +0000</pubdate>
+				<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1618</guid>
+
+					<description><![CDATA[In order to change your MT4/5 password, please login to your Client Portal and then click on Accounts &#8211;&#62; Accounts Overview, and then click on the MT4/5 account that you wish to change the password for. To the right of the Trading Platform Password section, click on the Change button. Now click on Continue to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Aby zmienić hasło do konta MT4/5, należy zalogować się do Portalu Klienta, a następnie kliknąć przycisk <strong>Konta</strong> -&gt; <strong>Przegląd kont</strong>, a następnie kliknij konto MT4/5, dla którego chcesz zmienić hasło.<br />
+<img loading="lazy" decoding="async" class="aligncenter size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-01.png" width="759" height="386" /></p>
+<p>Po prawej stronie <strong>Hasło do platformy transakcyjnej</strong> kliknij sekcję <strong>Zmiana</strong> przycisk.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-02.png" width="814" height="412" /></p>
+<p>Teraz kliknij <strong>Kontynuuj</strong> aby otrzymać wiadomość e-mail z instrukcjami dotyczącymi resetowania hasła.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-03.png" width="1103" height="194" /></p>
+<p>Postępuj zgodnie z instrukcjami zawartymi w otrzymanej wiadomości e-mail, aby zakończyć proces zmiany hasła MT4/5.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-04.png" width="1079" height="392" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing MetaTrader 4 (MT4)</title>
+		<link>https://www.oneroyal.academy/pl/learn-to-trade/introducing-metatrader-4-mt4/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 09:55:46 +0000</pubdate>
+				<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=520</guid>
+
+					<description><![CDATA[MetaTrader 4 (MT4) is the world’s most popular trading platform, trusted by millions o traders for its reliability and advanced features. Here’s why MT4 is the go-to choice: ✅ User-Friendly Interface – Easy to navigate, even for beginners, with customizable charts and layouts. ✅ Powerful Tools – Access 30+ built-in indicators, expert advisors (EAs), and [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>MetaTrader 4 (MT4) to najpopularniejsza platforma transakcyjna na świecie, której zaufały miliony traderów ze względu na jej niezawodność i zaawansowane funkcje. Oto dlaczego MT4 jest najlepszym wyborem:</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Przyjazny dla użytkownika interfejs</strong> - Łatwa nawigacja, nawet dla początkujących, z konfigurowalnymi wykresami i układami.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Potężne narzędzia</strong> - Dostęp do ponad 30 wbudowanych wskaźników, doradców eksperckich (EA) i zautomatyzowanych strategii handlowych.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Szybkie wykonanie</strong> - Handluj z bardzo niskim opóźnieniem i realizuj zlecenia jednym kliknięciem, aby zapewnić płynny handel.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Dostęp do wielu urządzeń</strong> - Handluj na komputerze, stronie internetowej lub telefonie komórkowym (iOS/Android) w dowolnym miejscu i czasie.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Bezpieczeństwo i stabilność</strong> - Sprawdzona platforma z solidnymi zabezpieczeniami i nieprzerwaną wydajnością.</p>
+<p>Dzięki OneRoyal otrzymujesz pełną integrację MT4, konkurencyjne spready i dedykowane wsparcie, aby zmaksymalizować swoje doświadczenie handlowe.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f517.png" alt="🔗" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Download MT4 Now and start trading like a pro!</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing MetaTrader 5 (MT5)</title>
+		<link>https://www.oneroyal.academy/pl/learn-to-trade/introducing-metatrader-5-mt5/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 09:52:51 +0000</pubdate>
+				<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=517</guid>
+
+					<description><![CDATA[Take your trading to the next level with MetaTrader 5 (MT5), the superior successor to MT4, offering enhanced features for advanced traders. Here’s why MT5 stands out: ✅ More Markets – Trade Forex, stocks, commodities, indices, and even cryptocurrencies on a single platform. ✅ Advanced Technical Analysis – Access 21 timeframes, 80+ indicators, and built-in [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Przenieś swój handel na wyższy poziom dzięki MetaTrader 5 (MT5), lepszemu następcy MT4, oferującemu ulepszone funkcje dla zaawansowanych inwestorów. Oto dlaczego MT5 się wyróżnia:</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Więcej rynków</strong> - Handluj na rynku Forex, akcjami, towarami, indeksami, a nawet kryptowalutami na jednej platformie.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Zaawansowana analiza techniczna</strong> - Dostęp do 21 ram czasowych, ponad 80 wskaźników i wbudowanych kalendarzy ekonomicznych.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Szybsza realizacja</strong> - Korzystaj z ulepszonego przetwarzania zleceń i mniejszych opóźnień dla precyzyjnego handlu.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Handel algorytmiczny</strong> - Rozwijaj i wdrażaj Expert Advisors (EA) z MQL5 dla zautomatyzowanych strategii.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Głębokość rynku (DOM)</strong> - Uzyskaj wgląd w płynność i ruchy cen w czasie rzeczywistym.</p>
+<p>Platforma MT5 OneRoyal zapewnia bardzo wąskie spready, wysoką płynność i płynny handel na wszystkich urządzeniach.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f517.png" alt="🔗" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Start Trading on MT5 Today!</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Not Enough Money&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-does-the-not-enough-money-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:55 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=491</guid>
+
+					<description><![CDATA[Ten błąd oznacza, że nie masz wystarczającej ilości dostępnych środków, aby pokryć wymagany depozyt zabezpieczający dla transakcji, którą próbujesz zawrzeć.]]></description>
+										<content:encoded><![CDATA[<p>Ten błąd oznacza, że nie masz wystarczającej ilości dostępnych środków, aby pokryć wymagany depozyt zabezpieczający dla transakcji, którą próbujesz zawrzeć.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Market Closed&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-does-the-market-closed-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:38 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=489</guid>
+
+					<description><![CDATA[Ten błąd wskazuje, że próbujesz handlować poza godzinami handlu, co oznacza, że nie ma prawidłowych cen, po których możesz handlować.]]></description>
+										<content:encoded><![CDATA[<p>Ten błąd wskazuje, że próbujesz handlować poza godzinami handlu, co oznacza, że nie ma prawidłowych cen, po których możesz handlować.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Old Version&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-does-the-old-version-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:21 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=487</guid>
+
+					<description><![CDATA[Ten błąd występuje, gdy platforma nie jest aktualna i nie jest już kompatybilna z naszymi serwerami. Musisz zaktualizować swoją platformę, pobierając jej najnowszą wersję.]]></description>
+										<content:encoded><![CDATA[<p>Ten błąd występuje, gdy platforma nie jest aktualna i nie jest już kompatybilna z naszymi serwerami. Musisz zaktualizować swoją platformę, pobierając jej najnowszą wersję.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Off Quotes&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-does-the-off-quotes-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:02 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=485</guid>
+
+					<description><![CDATA[Ten błąd pojawia się, gdy terminal nagle traci połączenie z Internetem podczas składania, modyfikowania lub zamykania zamówienia.]]></description>
+										<content:encoded><![CDATA[<p>Ten błąd pojawia się, gdy terminal nagle traci połączenie z Internetem podczas składania, modyfikowania lub zamykania zamówienia.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Trade Context is Busy&#8217; error mean?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-does-the-trade-context-is-busy-error-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:10:44 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=483</guid>
+
+					<description><![CDATA[This error is a problem that arises on your terminal, not on OneRoyal servers. The main reason behind this error is that you&#8217;re trying to send more than one signal simultaneously to our servers. This can be caused by multiple mouse clicks or orders. The platform can only process one order at a time, so [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Ten błąd jest problemem występującym na terminalu użytkownika, a nie na serwerach OneRoyal. Głównym powodem tego błędu jest próba wysłania więcej niż jednego sygnału jednocześnie do naszych serwerów. Może to być spowodowane wielokrotnymi kliknięciami myszą lub zleceniami.</p>
+<p>Platforma może przetwarzać tylko jedno zamówienie na raz, więc ten błąd będzie wyświetlany, dopóki terminal nie przetworzy wszystkich zamówień w kolejce. Ponowne uruchomienie platformy może również rozwiązać ten błąd.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why is my platform not working?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/why-is-my-platform-not-working/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:09:49 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=481</guid>
+
+					<description><![CDATA[The connection green bars in the bottom right-hand corner of the platform are an indication of a successful login. Green bars indicate you&#8217;ve logged in successfully, while red bars indicate you&#8217;re not logged in. Try to rescan the servers by left-clicking on the bottom left corner and clicking on &#8216;Rescan Servers&#8217; so that the system [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Zielone paski połączenia w prawym dolnym rogu platformy oznaczają pomyślne zalogowanie. Zielone paski oznaczają pomyślne zalogowanie, podczas gdy czerwone paski oznaczają brak zalogowania. Spróbuj ponownie przeskanować serwery, klikając lewym przyciskiem myszy w lewym dolnym rogu i klikając "Rescan Servers", aby system mógł przeskanować serwery o najsilniejszej łączności, z których możesz wybrać. Jeśli w prawym dolnym rogu pojawi się błąd "Nieprawidłowe konto", oznacza to, że nazwa użytkownika lub hasło zostały wprowadzone nieprawidłowo lub wybrano niewłaściwy typ serwera.</p>
+<p>Aby uzyskać pomoc, kliknij "<strong>Czat na żywo</strong>" w prawym dolnym rogu ekranu, aby skontaktować się z jednym z naszych przedstawicieli pomocy technicznej w dowolnym momencie 24/5 od poniedziałku do piątku.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

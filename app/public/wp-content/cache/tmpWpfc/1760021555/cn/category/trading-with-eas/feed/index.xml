@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/category/trading-with-eas/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Fri, 02 May 2025 09:25:00 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Choose the Right Expert Advisor (EA) for You</title>
+		<link>https://www.oneroyal.academy/cn/trading-with-eas/how-to-choose-the-right-expert-advisor-ea-for-you/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:33:33 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=549</guid>
+
+					<description><![CDATA[Let’s face it automated trading can feel like a gold rush. Everywhere you turn, someone’s promising a plug-and-play EA that’ll have you sipping cocktails on a beach while your MetaTrader account fills up. The truth? Most of those EAs are more snake oil than silver bullet. But don’t worry—I’ve been around the block, and I’m [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>面对现实吧，自动交易就像淘金热。无论你走到哪里，都会有人向你承诺一款即插即用的 EA，让你在 MetaTrader 账户满载而归的同时，还能在海滩上品尝鸡尾酒。事实呢？大多数 EA 都是 "蛇油 "而非 "银弹"。不过别担心，我已经走遍了整个街区，在这里我将帮助你从嘈杂的声音中筛选出最适合你的 EA。 <em>对</em> 专家顾问 <em>你</em>.</p>
+<h2>先说第一件事：什么是 EA？</h2>
+<p>专家顾问是一款运行在 MetaTrader 平台（MT4 或 MT5）上的软件，可根据预先设定的规则代表您进行交易。可以把它想象成您的数字交易助手，它从不睡觉，不会感情用事，也不会因为看了新闻而对设置进行猜疑。</p>
+<p>但就像任何助手一样，它的好坏取决于编程的人。因此，选择一款产品不仅要看它的华丽效果，更要看它是否适合自己。</p>
+<h2>第一步：了解自己的交易性格</h2>
+<p>在了解 EA 之前，先问自己几个问题：</p>
+<ul>
+<li>您是剥头皮交易者还是波段交易者？</li>
+<li>您能承受长期缩水吗？</li>
+<li>您是想要全自动系统，还是更喜欢半自动系统？</li>
+</ul>
+<p>了解自己的风险承受能力、交易目标和偏好的策略，可以立即帮你排除 70% 种不符合你风格的 EA。</p>
+<p>专业提示：如果你是一个保守的交易者，使用激进的 EA，那么你基本上就是把油和水混在一起了。这不会有好结果。</p>
+<h2>步骤 2：不要被背部测试催眠</h2>
+<p>我们都见过那些光彩夺目的股票曲线，直线直奔月球，99.9%的建模质量，零亏损交易。这很有诱惑力，但背面测试可能会误导人。</p>
+<p>你想要的是</p>
+<ul>
+<li><strong>前向测试</strong> 真实账户或模拟账户的结果。</li>
+<li>至少 <strong>6-12 个月</strong> 性能始终如一。</li>
+<li><strong>经核实的跟踪记录</strong>请考虑 Myfxbook、FX Blue 或其他信誉良好的平台。</li>
+</ul>
+<h2>步骤 3：提出棘手的问题</h2>
+<p>在评估 EA 时，完全进入侦探模式。以下是需要调查的内容：</p>
+<ul>
+<li><strong>交易逻辑</strong> - 是否透明？如果卖家连个大概都不告诉你，那就跑吧。</li>
+<li><strong>风险管理</strong> - 它使用止损吗？还是变相的马丁格尔？</li>
+<li><strong>缩编统计</strong> - 如果 EA 要冒 40% 的风险才能获得 5% 的收益，那么 5% 的收益就毫无意义。</li>
+<li><strong>经纪人兼容性</strong> - 有些 EA 需要低点差和低延迟。不要将剥头皮 EA 与点差大、执行速度慢的经纪商配对使用。</li>
+</ul>
+<h2>步骤 4：信任之前先测试</h2>
+<p>永远不要，我的意思是永远不要，在未运行模拟之前就将 EA 放到真实账户上。给它几个星期的时间。了解它的节奏。观察它在不同市场条件下的表现。你不仅仅是在测试结果，也是在测试你对其交易方式的舒适度。</p>
+<h2>步骤 5：更新和支持事项</h2>
+<p>好的 EA 会有可靠的售后支持。市场条件在变化。经纪商更新规则。MetaTrader 推出新版本。您的 EA 也应与时俱进。</p>
+<ul>
+<li>开发者是否活跃？</li>
+<li>他们会发布更新吗？</li>
+<li>他们会回答问题和修复漏洞吗？</li>
+</ul>
+<p>否则，一旦发生故障，你就可能得不偿失。</p>
+<h3>底线</h3>
+<p>正确的 EA 就像一双正确的靴子：可靠、舒适，适合您行走的地形。它应该符合你的交易风格，来源透明可靠，在真实市场中表现出色，而不仅仅是在回溯测试中。</p>
+<p>虽然没有灵丹妙药，但只要方法得当，EA 就能成为你交易武器库中的一件利器。 <em>睁大眼睛，放低期望值，加强尽职调查。</em>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What Are Expert Advisors (EAs)?</title>
+		<link>https://www.oneroyal.academy/cn/trading-with-eas/what-are-expert-advisors-eas/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:30:27 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=547</guid>
+
+					<description><![CDATA[Expert Advisors (EAs) are automated trading systems that execute trades on your behalf based on predefined rules and algorithms. These powerful tools run on MetaTrader platforms (MT4/MT5) and allow traders to implement strategies 24/5 without manual intervention. Key Features of EAs: Algorithmic Trading: Follows exact entry/exit rules without emotions Backtesting Capability: Test strategies on historical [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>智能交易系统（EA）是根据预定义规则和算法代表您执行交易的自动交易系统。这些功能强大的工具在 MetaTrader 平台（MT4/MT5）上运行，允许交易者全天候执行策略，无需人工干预。</p>
+<h2>EAs 的主要特点：</h2>
+<ul>
+<li><strong>算法交易</strong>:不带感情色彩地严格遵守进出规则</li>
+<li><strong>回溯测试能力</strong>:在进行实时交易前根据历史数据测试策略</li>
+<li><strong>全天候市场监测</strong>:不错过任何交易机会</li>
+<li><strong>多任务执行</strong>:可同时管理多个货币对</li>
+</ul>
+<h2>环境影响评估的类型：</h2>
+<ol>
+<li><strong>趋势跟踪</strong> - 利用持续的价格波动</li>
+<li><strong>缩放</strong> - 利用高频率的微小价格变化</li>
+<li><strong>套利</strong> - 利用经纪人之间的价格差异</li>
+<li><strong>新闻交易</strong> - 对发布的经济数据做出即时反应</li>
+</ol>
+<h2>使用 EAs 的好处：</h2>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Eliminates emotional trading decisions</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Enables precise strategy execution</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Allows diversification across markets</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Saves time with automated processes</p>
+<h3>重要考虑因素：</h3>
+<ul>
+<li>需要适当的测试和优化</li>
+<li>需要定期监测和更新</li>
+<li>绩效随市场条件而变化</li>
+</ul>
+<p>如果使用得当，智能交易系统可以成为强大的工具。无论是购买商业 EA 还是开发自己的 EA，适当的风险管理都是长期成功的关键。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f527.png" alt="🔧" class="wp-smiley" style="height: 1em; max-height: 1em;" /><em> 今天就开始探索自动交易！ </em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

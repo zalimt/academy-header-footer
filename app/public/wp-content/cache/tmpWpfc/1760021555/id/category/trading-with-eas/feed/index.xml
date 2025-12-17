@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/id/category/trading-with-eas/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/id</link>
+	<description></description>
+	<lastbuilddate>Fri, 02 May 2025 09:25:00 +0000</lastbuilddate>
+	<language>id</language>
+	<sy:updateperiod>
+	per jam	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/id</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Choose the Right Expert Advisor (EA) for You</title>
+		<link>https://www.oneroyal.academy/id/trading-with-eas/how-to-choose-the-right-expert-advisor-ea-for-you/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:33:33 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=549</guid>
+
+					<description><![CDATA[Let’s face it automated trading can feel like a gold rush. Everywhere you turn, someone’s promising a plug-and-play EA that’ll have you sipping cocktails on a beach while your MetaTrader account fills up. The truth? Most of those EAs are more snake oil than silver bullet. But don’t worry—I’ve been around the block, and I’m [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Mari kita akui bahwa trading otomatis bisa terasa seperti demam emas. Ke mana pun Anda pergi, seseorang menjanjikan EA plug-and-play yang akan membuat Anda menyeruput koktail di pantai sementara akun MetaTrader Anda terisi. Benarkah? Sebagian besar EA tersebut lebih merupakan minyak ular daripada peluru perak. Tapi jangan khawatir-saya sudah berpengalaman, dan saya di sini untuk membantu Anda menyaring kebisingan dan menemukan <em>benar</em> Penasihat Ahli untuk <em>Anda</em>.</p>
+<h2>Hal-hal pertama yang utama: Apakah yang dimaksud dengan EA?</h2>
+<p>Jika Anda baru mengenalnya, Expert Advisor adalah perangkat lunak yang berjalan di platform MetaTrader (MT4 atau MT5), yang menempatkan trade atas nama Anda berdasarkan aturan yang sudah ditetapkan sebelumnya. Anggap saja seperti asisten trading digital Anda yang tidak pernah tidur, tidak emosional, dan tidak menebak-nebak trade karena menonton berita.</p>
+<p>Tetapi, seperti halnya asisten apa pun, asisten ini hanya sebagus orang yang memprogramnya. Jadi, memilihnya bukan hanya tentang hasil yang mencolok-ini tentang kecocokan.</p>
+<h2>Langkah 1: Kenali Kepribadian Trading Anda</h2>
+<p>Sebelum Anda melihat EA, tanyakan pada diri Anda beberapa pertanyaan:</p>
+<ul>
+<li>Apakah Anda seorang scalper atau swing trader?</li>
+<li>Dapatkah Anda melakukan penarikan dalam waktu lama?</li>
+<li>Apakah Anda menginginkan otomatisasi penuh, atau Anda lebih menyukai sistem semi-otomatis yang membantu, tetapi membiarkan Anda mengambil bidikan terakhir?</li>
+</ul>
+<p>Memahami toleransi risiko, tujuan trading, dan strategi pilihan Anda akan langsung membantu Anda mengeliminasi 70% EA di luar sana yang tidak sesuai dengan gaya Anda.</p>
+<p>Kiat pro: Jika Anda seorang trader konservatif yang menggunakan EA agresif, pada dasarnya Anda mencampurkan minyak dan air. Ini tidak akan berakhir dengan baik.</p>
+<h2>Langkah 2: Jangan Terhipnotis oleh Tes Kembali</h2>
+<p>Kita semua pernah melihat kurva ekuitas yang indah itu, garis lurus ke bulan, kualitas pemodelan 99.9%, perdagangan tanpa kerugian. Memang menggoda, tapi tes balik bisa menyesatkan.</p>
+<p>Apa yang Anda inginkan adalah:</p>
+<ul>
+<li><strong>Pengujian ke depan</strong> hasil pada akun live atau demo.</li>
+<li>Setidaknya <strong>6-12 bulan</strong> kinerja yang konsisten.</li>
+<li><strong>Rekam jejak terverifikasi</strong>seperti Myfxbook, FX Blue, atau platform terkemuka lainnya.</li>
+</ul>
+<h2>Langkah 3: Ajukan Pertanyaan Sulit</h2>
+<p>Saat mengevaluasi EA, gunakan mode detektif penuh. Inilah yang harus diperhatikan:</p>
+<ul>
+<li><strong>Logika perdagangan</strong> - Apakah transparan? Jika penjual bahkan tidak mau memberi Anda gambaran umum, tinggalkan saja.</li>
+<li><strong>Manajemen risiko</strong> - Apakah menggunakan stop loss? Atau apakah itu martingale yang menyamar?</li>
+<li><strong>Statistik penarikan</strong> - Keuntungan 5% tidak ada artinya jika EA mempertaruhkan 40% untuk mendapatkannya.</li>
+<li><strong>Kompatibilitas broker</strong> - Beberapa EA membutuhkan spread yang ketat dan latensi rendah. Jangan memasangkan EA scalper dengan broker dengan spread tinggi dan eksekusi lambat.</li>
+</ul>
+<h2>Langkah 4: Uji Sebelum Anda Percaya</h2>
+<p>Jangan pernah, dan maksud saya jangan pernah, menjatuhkan EA di akun live Anda tanpa menjalankannya di demo terlebih dahulu. Berikan waktu beberapa minggu. Pelajari ritmenya. Perhatikan bagaimana perilakunya dalam kondisi pasar yang berbeda. Anda tidak hanya menguji hasilnya, tetapi juga menguji tingkat kenyamanan Anda dengan cara tradingnya.</p>
+<h2>Langkah 5: Pembaruan dan Masalah Dukungan</h2>
+<p>EA yang baik dilengkapi dengan dukungan purna jual yang solid. Kondisi pasar berubah. Pialang memperbarui aturan mereka. MetaTrader meluncurkan versi baru. EA Anda juga harus berevolusi.</p>
+<ul>
+<li>Apakah pengembangnya aktif?</li>
+<li>Apakah mereka merilis pembaruan?</li>
+<li>Apakah mereka menjawab pertanyaan dan memperbaiki bug?</li>
+</ul>
+<p>Jika tidak, Anda mungkin akan kesulitan memegang tas saat terjadi kerusakan.</p>
+<h3>Intinya</h3>
+<p>EA yang tepat sama seperti sepasang sepatu bot yang tepat: dapat diandalkan, nyaman, dan sesuai dengan medan yang Anda lalui. EA harus sesuai dengan gaya trading Anda, berasal dari sumber yang transparan dan dapat diandalkan, serta berkinerja baik di pasar riil, bukan hanya di arena uji coba.</p>
+<p>Tidak ada peluru ajaib, tetapi dengan pendekatan yang tepat, EA dapat menjadi alat yang ampuh dalam gudang perdagangan Anda. <em>Jaga agar mata Anda tetap terbuka, ekspektasi Anda tetap tinggi, dan uji tuntas Anda tetap kuat</em>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What Are Expert Advisors (EAs)?</title>
+		<link>https://www.oneroyal.academy/id/trading-with-eas/what-are-expert-advisors-eas/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:30:27 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=547</guid>
+
+					<description><![CDATA[Expert Advisors (EAs) are automated trading systems that execute trades on your behalf based on predefined rules and algorithms. These powerful tools run on MetaTrader platforms (MT4/MT5) and allow traders to implement strategies 24/5 without manual intervention. Key Features of EAs: Algorithmic Trading: Follows exact entry/exit rules without emotions Backtesting Capability: Test strategies on historical [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Expert Advisor (EA) adalah sistem trading otomatis yang mengeksekusi trade atas nama Anda berdasarkan aturan dan algoritme yang telah ditentukan. Perangkat canggih ini berjalan di platform MetaTrader (MT4/MT5) dan memungkinkan trader menerapkan strategi 24/5 tanpa intervensi manual.</p>
+<h2>Fitur Utama EA:</h2>
+<ul>
+<li><strong>Perdagangan Algoritmik</strong>: Mengikuti aturan masuk/keluar yang tepat tanpa emosi</li>
+<li><strong>Kemampuan Backtesting</strong>: Menguji strategi pada data historis sebelum melakukan trading live</li>
+<li><strong>Pemantauan Pasar 24/7</strong>: Jangan pernah melewatkan peluang perdagangan</li>
+<li><strong>Eksekusi Multi-Tugas</strong>: Dapat mengelola beberapa pasangan mata uang secara bersamaan</li>
+</ul>
+<h2>Jenis-jenis EA:</h2>
+<ol>
+<li><strong>Mengikuti Tren</strong> - Memanfaatkan pergerakan harga yang berkelanjutan</li>
+<li><strong>Scalping</strong> - Mengeksploitasi perubahan harga yang kecil dengan frekuensi tinggi</li>
+<li><strong>Arbitrase</strong> - Mengambil keuntungan dari perbedaan harga di seluruh broker</li>
+<li><strong>Perdagangan Berita</strong> - Bereaksi secara instan terhadap rilis data ekonomi</li>
+</ol>
+<h2>Manfaat Menggunakan EA:</h2>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Eliminates emotional trading decisions</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Enables precise strategy execution</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Allows diversification across markets</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Saves time with automated processes</p>
+<h3>Pertimbangan Penting:</h3>
+<ul>
+<li>Membutuhkan pengujian dan pengoptimalan yang tepat</li>
+<li>Membutuhkan pemantauan dan pembaruan rutin</li>
+<li>Kinerja bervariasi dengan kondisi pasar</li>
+</ul>
+<p>Expert Advisor dapat menjadi alat yang ampuh jika digunakan dengan benar. Baik Anda membeli EA komersial atau mengembangkan EA sendiri, manajemen risiko yang tepat sangat penting untuk kesuksesan jangka panjang.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f527.png" alt="🔧" class="wp-smiley" style="height: 1em; max-height: 1em;" /><em> Mulailah menjelajahi trading otomatis hari ini! </em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>OneRoyal Academy</title>
+	<atom:link href="https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/feed/" rel="self" type="application/rss+xml" />
+	<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>OneRoyal Academy</title>
+	<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[为了加快账户验证过程，我们建议您将验证选项更改为 POI 和自拍。为此，请登录您的客户门户，如下图所示导航至 "个人资料"-&gt;"请求验证"，将 "经典验证 "切换为 "智能验证"。为了验证您的 [...]]]></description>
+										<content:encoded><![CDATA[<p>为了加快验证账户的过程，我们建议您将验证选项更改为 POI 和 Selfie。</p>
+<p>为此，请登录客户门户网站并导航至 <strong>简介</strong>-&gt;<strong>请求核查</strong> 如下图所示，从 <strong>经典验证</strong> 至 <strong>智能验证</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>要验证您的账户，只需上传您的身份证、驾驶执照或护照的照片，并上传一张自拍照（您自己的照片），以便验证系统快速批准您的账户。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Fibonacci Retracement</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/understanding-indicators/understanding-indicators-fibonacci-retracement/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:05:51 +0000</pubdate>
+				<category><![CDATA[Understanding Indicators]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=669</guid>
+
+					<description><![CDATA[如果市场看起来难以预测，甚至混乱不堪，那么斐波那契回调就像是在黑暗的房间里打开了一盏灯。突然之间，你就会发现价格可能会暂停、反弹甚至反转。这不是魔术，而是数学。几十年来，它一直在帮助交易者理解价格走势。什么是斐波那契回撤？其核心是[...]]]></description>
+										<content:encoded><![CDATA[<p>如果市场看起来难以预测，甚至混乱不堪，那么斐波那契回调就像是在黑暗的房间里打开了一盏灯。突然之间，你就会发现价格可能会暂停、反弹甚至反转。这不是魔术，而是数学。几十年来，它一直在帮助交易者理清价格走势。</p>
+<h3>什么是斐波那契回调？</h3>
+<p>斐波那契回调法的核心是一种工具，用于衡量市场从近期走势中回调了多远。它以一个显著的高点和一个显著的低点为基准，绘制出介于两者之间的关键水平，通常为 23.6%、38.2%、50%、61.8% 和 78.6%。这些百分比代表价格可能作出反应的潜在支撑或阻力区。<br />
+把它看作是市场在决定是继续推进还是掉头之前的喘息。</p>
+<h3>交易者为何使用它？</h3>
+<p>市场很少直线波动。它们暴涨、回调、再暴涨，有时甚至完全逆转。关键在于发现这些潜在的转折点。这正是斐波那契回调法的优势所在。<br />
+假设您发现了一个强劲的上升趋势。与其追逐价格，交易者可能会等待价格回撤至 38.2% 或 61.8% 回撤水平。如果价格持稳并转向，这就是一个潜在的进场点，风险明确，回报丰厚。</p>
+<h3>与确认配对</h3>
+<p>费波纳奇水平是指南，不是福音。不要孤立地使用它们。将它们与价格走势、趋势线、支撑位/阻力位或 RSI 等指标相结合。当多个信号一致时？这就是信心上升的时候。</p>
+<h3>最后的思考</h3>
+<p>斐波那契回调法为您提供了一种结构，使您能够应对经常感觉到的市场噪音。而在交易中，结构会带来更好的决策。明智地、耐心地、有纪律地使用它，它会成为你交易工具箱中的一个强大部分。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Trading the Asian Session: What To Watch Out For</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/build-your-strategy/trading-the-asian-session-what-to-watch-out-for/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:05:37 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<category><![CDATA[Learn the Markets]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=563</guid>
+
+					<description><![CDATA[当格林尼治标准时间晚上 11 点过后，太阳开始从东京上空升起时，亚洲交易时段便开始了新一轮的市场活动。与伦敦和纽约的剧烈波动相比，亚洲交易时段往往被忽视，但它蕴含着大量机会，前提是您 [...]]]></description>
+										<content:encoded><![CDATA[<p>当格林尼治标准时间晚上 11 点过后，太阳开始从东京上空升起时，亚洲交易时段便开始了新一轮的市场活动。与伦敦和纽约的剧烈波动相比，亚洲交易时段往往被忽视，但它蕴藏着大量机会，但前提是您必须知道该注意什么。</p>
+<p>让我们来具体分析一下。</p>
+<p>1.预期波动性降低--并据此制定计划</p>
+<p>交易者注意到亚洲时段的第一件事就是它往往比较安静。除非该地区发布重大经济数据，否则不太可能出现巨大的价格波动。主要参与者？日本、澳大利亚、中国，有时还有韩国和新西兰。</p>
+<p>那么，这对你意味着什么呢？好吧，如果你是突破型交易者，这可能不是你理想的交易场所。但是，如果你喜欢区间震荡策略或均值回归策略，这个时段可能会是你的菜。市场通常会在此期间盘整，经验丰富的交易员会利用这一点来发挥自己的优势。</p>
+<p>2.关注日元、澳元和新西兰元货币对</p>
+<p>本交易时段受当地新闻和经济数据的影响较大，尤其是来自日本和澳大利亚的数据。请密切关注经济日历上的公告，如澳大利亚储备银行（RBA）声明或日本国内生产总值（GDP）数据。</p>
+<p>如果日本央行的政策发生变化，日元货币对（如美元/日元）就会出现大幅波动，而澳元和新西兰元由于与中国有贸易联系，通常会对商品价格和中国经济指标做出反应。</p>
+<p>3.流动性逐渐增加--尤其是在初期</p>
+<p>亚洲交易时段初期，尤其是悉尼开市期间的流动性通常很低。价差可能会扩大，价格走势似乎也不稳定。不过，随着东京开市，日本的交易员开始执行订单，交易时段就会找到自己的节奏。</p>
+<p>如果您正在剥头皮或使用短期策略，请谨慎行事，不要过早介入。等待东京流动性回升后再进行交易。</p>
+<p>4.查找先前行动的延续或用尽情况</p>
+<p>亚洲时段有时是暴风雨之后（或之前）的平静。如果美国时段结束时势头强劲，那么亚洲时段要么会延续这一趋势，要么会出现衰竭和逆转的迹象。</p>
+<p>利用这段时间评估大趋势。寻找盘整、回调或失败的突破。这些线索可以为您在波动较大的伦敦时段进行交易做好准备。</p>
+<p>5.不要过度交易--让市场来找你</p>
+<p>亚洲时段最大的陷阱可能就是无聊交易。当价格缓慢波动时，许多交易者会试图强行交易一些并不存在的交易。这是一条将辛苦赚来的点数拱手相让的捷径。</p>
+<p>要有耐心。如果设置不干净，那就放手。严于律己是交易者与迅速倦怠的交易者的区别所在。</p>
+<p>最终想法</p>
+<p>亚洲时段的交易与肾上腺素无关，而是与精确度、耐心以及了解亚洲时段与其他时段的不同之处有关。掌握亚洲时段不仅能为您带来新的机会，还能强化您的整体交易纪律。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Build your Strategy- Building a Traders Journal</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/build-your-strategy/build-your-strategy-building-a-traders-journal/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:05:06 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=848</guid>
+
+					<description><![CDATA[如果说有什么习惯能将严谨的交易者与其他交易者区分开来，那就是写日记。然而，尽管写日记很简单，但大多数交易者要么完全忽视它，要么使用它的方式毫无实际价值。一本正确的交易者日志不仅仅是一个记满数字的笔记本，它还是个人进步的蓝图。为什么 [...]]]></description>
+										<content:encoded><![CDATA[<p>如果说有什么习惯能将严谨的交易者与其他交易者区分开来，那就是写日记。然而，尽管写日记很简单，但大多数交易者要么完全忽视它，要么使用它的方式毫无实际价值。一本合适的交易者日志不仅仅是一个记满数字的笔记本，它还是个人的进步蓝图。</p>
+<h3>为什么要写日记？</h3>
+<p>交易一部分是策略，一部分是心理。日记可以让你同时追踪这两方面。它能告诉你什么有效，什么无效，最重要的是为什么有效。不仅在市场中，而且在你的决策中，模式都会开始出现。这些洞察力的价值远远超过任何一笔交易。</p>
+<h3>包括哪些内容</h3>
+<p>好期刊不在于数量，而在于相关性。这里有一个简单有效的结构：</p>
+<p><strong>- 日期和时间</strong>:有助于识别市场状况（是伦敦开盘，还是纽约收盘？）</p>
+<p><strong>- 交易工具：</strong> 具体包括欧元/美元、纳斯达克、比特币等。</p>
+<p><strong>- 交易设置：</strong> 你的理由是什么？是突破、趋势延续还是反转？</p>
+<p><strong>- 出入口：</strong> 如有可能，请附上价格水平和截图。</p>
+<p><strong>- 仓位大小与风险：</strong> 你冒了多大风险？你的目标是什么？</p>
+<p><strong>- 结果（盈/亏）：</strong> 记录结果，但不要纠结于此。</p>
+<p><strong>- 情感/想法：</strong> 你当时焦虑吗？自信？猜疑？这就是你发现真金的地方。</p>
+<h3>最佳格式：数码还是手动？</h3>
+<p>两者都有好处。手工记账（纸笔）能增强记忆。数字工具（如 Excel、Notion 或 Edgework 或 Trader Vue 等应用程序）提供分类、过滤和分析功能。最好的选择是你能坚持使用的。</p>
+<h3>评论周刊</h3>
+<p>日志不仅是用来写的，也是用来回顾的。每周回顾一次你的交易。寻找重复出现的错误、过度交易、犹豫不决或被忽视的设置。问自己："下周我能改进什么？</p>
+<h3>最后的话</h3>
+<p>交易不仅与图表有关，还与自我意识有关。一本保存完好的交易日志会将每笔交易都变成一堂课，随着时间的推移，这些课程会不断累积。把它当成你自己的私人交易教练，一次记一笔。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[要重置客户门户网站密码，请访问登录页面并单击 "忘记密码"。输入您的电子邮件地址，然后点击 "继续"。您将收到一封电子邮件，内含重置密码的 PIN 码。输入 PIN 码，然后点击继续。现在输入两次新密码，然后点击 "继续"[...]]]></description>
+										<content:encoded><![CDATA[<p>要重置客户门户网站密码，请访问 <strong>登录页面</strong> 并点击 <strong>忘记密码</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>输入您的 <strong>电子邮件地址</strong> 并点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>您将收到一封电子邮件，其中包含重置密码的 PIN 码。 <strong>输入密码</strong> 并点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>现在 <strong>输入新密码两次</strong> 并点击 <strong>继续</strong> 以完成该过程。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>请务必检查您的垃圾邮件文件夹，以防发送错误。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[要开立新的真实账户，请登录您的客户门户，进入账户-&gt;开立真实账户。选择您希望创建 MT4 还是 MT5 账户。按照屏幕提示选择您喜欢的账户类型、杠杆和货币，然后点击继续创建模拟账户。]]></description>
+										<content:encoded><![CDATA[<p>要开设新的 Live 帐户，请登录您的 <strong>客户门户网站</strong> 并前往 <strong>账户</strong>-&gt;<strong>开设真实账户</strong>.</p>
+<p>选择是否要创建 <strong>MT4</strong> 或 <strong>MT5</strong> 账户</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>按照屏幕上的说明选择您喜欢的 <strong>账户类型</strong>, <strong>杠杆作用</strong> 和 <strong>货币</strong> 然后点击 <strong>继续</strong> 创建模拟账户。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>周三, 30 七月 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[要开立新的模拟账户，请登录您的客户门户，进入账户-&gt;开立模拟账户。选择您希望创建 MT4 还是 MT5 账户。按照屏幕提示选择您喜欢的账户类型、杠杆、货币和初始余额，然后点击继续创建您的模拟账户。]]></description>
+										<content:encoded><![CDATA[<p>要开设新的模拟账户，请登录您的 <strong>客户门户网站 </strong>并前往 <strong>账户</strong>-&gt;<strong>开设模拟账户</strong>.</p>
+<p>选择是否要创建 <strong>MT4</strong> 或 <strong>MT5</strong> 账户<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>按照屏幕上的说明选择您喜欢的 <strong>账户类型</strong>, <strong>杠杆作用</strong>, <strong>货币</strong> 和 <strong>初始余额</strong> 然后点击 <strong>继续</strong> 创建模拟账户。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[要申请更改账户杠杆，只需登录客户门户网站并导航至 "账户和钱包"。然后点击您希望更新的账户，如下图所示。现在点击申请新杠杆按钮。然后选择您喜欢的杠杆，点击提交。您的申请将被 [...]]]></description>
+										<content:encoded><![CDATA[<p>要申请更改您的账户杠杆，只需登录您的 <strong>客户门户网站</strong> 并导航至 <strong>账户和钱包</strong>.然后点击要更新的账户，如下图所示。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>现在点击 <strong>申请新杠杆</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>那么 <strong>选择您喜欢的杠杆</strong> 并点击 <strong>提交</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>我们的团队将对您的申请进行审核，审核完成后，您将收到一封确认电子邮件。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[要申请伊斯兰/无隔夜利息账户，请登录您的客户门户，然后点击账户 -&gt; 账户和钱包，再点击您希望申请成为无隔夜利息账户的账户。有关无掉期条件和资格，请点击此处。无掉期（伊斯兰账户）右侧 [...]]]></description>
+										<content:encoded><![CDATA[<p>为了申请 <strong>伊斯兰/无交换账户</strong>请登录客户门户，然后点击 <strong>账户</strong> -&gt; <strong>账户和钱包</strong>然后点击您希望申请成为无隔夜利息账户的账户。</p>
+<p>对于 <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">掉包 <strong>条件和资格</strong>请点击此处</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>右侧 <strong>自由掉期（伊斯兰账户）</strong> 部分，点击 <strong>申请</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>阅读申请的相关条款和条件，然后点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>申请获批后，您将收到一封电子邮件确认函。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://ec2-13-42-169-100.eu-west-2.compute.amazonaws.com/cn/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[登录客户门户 - 在屏幕左侧，点击资金 -&gt; 提取资金。然后，选择您要取款的钱包。您所有可用的钱包都会列在选择菜单中。如果您参加了奖金促销活动，该账户也将 [...] 显示。]]></description>
+										<content:encoded><![CDATA[<p>登录客户门户网站 - 点击屏幕左侧的 <strong>资金</strong> -&gt; <strong>提取资金。</strong></p>
+<p>下一步，选择 <strong>钱包</strong> 您想提款的钱包。您所有可用的钱包都会列在选择菜单中。</p>
+<p>如果您参加了奖金促销活动，这 <strong>账户</strong> 您可以直接从交易账户中取款--请注意，奖金促销活动通常都有 TC，您必须符合标准才能取款。</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>点击所选提款方式的图标，然后点击继续。</p>
+<p>根据您的提款方式，您可能需要先上传详细资料并获得批准。</p>
+<p><em>最后，添加所需的提款金额并确认。</em></p>
+<p>您将收到确认提款申请的电子邮件通知。</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>至 <span style="text-decoration: underline;">从您的交易账户中提款</span>，使用相同的父菜单 <strong>资金</strong> -&gt; <strong>资金转账</strong></p>
+<p>从选择菜单中选择要转入可用资金的交易账户。</p>
+<p>选择收款账户（另一个交易账户或钱包）并确认转账金额。</p>
+<p>转移是即时的。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

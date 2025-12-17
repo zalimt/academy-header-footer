@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/es/category/trading-with-eas/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/es</link>
+	<description></description>
+	<lastbuilddate>Fri, 02 May 2025 09:25:00 +0000</lastbuilddate>
+	<language>es</language>
+	<sy:updateperiod>
+	por hora	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/es</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Choose the Right Expert Advisor (EA) for You</title>
+		<link>https://www.oneroyal.academy/es/trading-with-eas/how-to-choose-the-right-expert-advisor-ea-for-you/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:33:33 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=549</guid>
+
+					<description><![CDATA[Let’s face it automated trading can feel like a gold rush. Everywhere you turn, someone’s promising a plug-and-play EA that’ll have you sipping cocktails on a beach while your MetaTrader account fills up. The truth? Most of those EAs are more snake oil than silver bullet. But don’t worry—I’ve been around the block, and I’m [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Admitámoslo, el trading automatizado puede parecer la fiebre del oro. Dondequiera que mires, alguien te promete un EA plug-and-play que te hará tomar cócteles en la playa mientras tu cuenta de MetaTrader se llena. ¿Y la verdad? La mayoría de esos EAs son más aceite de serpiente que bala de plata. Pero no se preocupe, yo he estado alrededor de la cuadra, y estoy aquí para ayudarle a tamizar a través del ruido y encontrar la <em>derecha</em> Asesor experto para <em>usted</em>.</p>
+<h2>Lo primero es lo primero: ¿Qué es un EA?</h2>
+<p>En caso de que seas nuevo en la fiesta, un Asesor Experto es una pieza de software que se ejecuta en las plataformas MetaTrader (MT4 o MT5), colocando operaciones en su nombre sobre la base de reglas preestablecidas. Piense en él como su asistente de trading digital que nunca duerme, no se emociona, y no cuestiona una configuración porque vio las noticias.</p>
+<p>Pero, como cualquier asistente, sólo es tan bueno como la persona que lo ha programado. Así que elegir uno no es solo cuestión de resultados llamativos: es cuestión de adaptación.</p>
+<h2>Paso 1: Conozca su personalidad comercial</h2>
+<p>Antes incluso de considerar un EA, hágase algunas preguntas:</p>
+<ul>
+<li>¿Es usted un scalper o un swing trader?</li>
+<li>¿Puedes soportar largas caídas?</li>
+<li>¿Desea una automatización total o prefiere sistemas semiautomáticos que le asistan pero le permitan efectuar el disparo final?</li>
+</ul>
+<p>Comprender su propia tolerancia al riesgo, sus objetivos de negociación y sus estrategias preferidas le ayudará instantáneamente a eliminar 70% de EAs que simplemente no se alinean con su estilo.</p>
+<p>Consejo profesional: Si eres un operador conservador que utiliza un EA agresivo, básicamente estás mezclando agua y aceite. No acabará bien.</p>
+<h2>Paso 2: No te dejes hipnotizar por la prueba de la espalda</h2>
+<p>Todos hemos visto esas gloriosas curvas de equidad líneas rectas hacia la luna, calidad de modelado 99,9%, cero operaciones perdedoras. Es seductor, pero las pruebas retrospectivas pueden ser engañosas.</p>
+<p>Lo que quieres es:</p>
+<ul>
+<li><strong>Pruebas de avance</strong> resultados en una cuenta real o demo.</li>
+<li>Por lo menos <strong>6-12 meses</strong> de rendimiento constante.</li>
+<li><strong>Historial verificado</strong>Piense en Myfxbook, FX Blue u otras plataformas de confianza.</li>
+</ul>
+<h2>Paso 3: Haz las preguntas difíciles</h2>
+<p>Cuando evalúe un EA, póngase en modo detective. Esto es lo que hay que investigar:</p>
+<ul>
+<li><strong>Lógica comercial</strong> - ¿Es transparente? Si el vendedor ni siquiera te da una idea general, huye.</li>
+<li><strong>Gestión de riesgos</strong> - ¿Utiliza stop losses? ¿O es martingala disfrazada?</li>
+<li><strong>Estadísticas de detracción</strong> - Una ganancia de 5% no significa nada si el EA arriesga 40% para conseguirla.</li>
+<li><strong>Compatibilidad de los intermediarios</strong> - Algunos EAs necesitan spreads estrechos y baja latencia. No empareje un EA scalper con un bróker de spread alto y ejecución lenta.</li>
+</ul>
+<h2>Paso 4: Probar antes de confiar</h2>
+<p>Nunca, y quiero decir nunca, deje caer un EA en su cuenta real sin ejecutarlo primero en demo. Dale unas semanas. Aprenda su ritmo. Observe cómo se comporta en diferentes condiciones de mercado. No sólo está probando los resultados, está probando su nivel de comodidad con la forma en que opera.</p>
+<h2>Paso 5: Las actualizaciones y la asistencia son importantes</h2>
+<p>Un buen EA viene con un sólido soporte post-venta. Las condiciones del mercado cambian. Los brokers actualizan sus reglas. MetaTrader lanza nuevas versiones. Su EA debe evolucionar también.</p>
+<ul>
+<li>¿Está activo el promotor?</li>
+<li>¿Publican actualizaciones?</li>
+<li>¿Responden a las preguntas y solucionan los errores?</li>
+</ul>
+<p>De lo contrario, podría quedarse con las manos vacías cuando algo se rompa.</p>
+<h3>Conclusión</h3>
+<p>El EA adecuado es como un buen par de botas: fiable, cómodo y adaptado al terreno por el que se camina. Debe coincidir con tu estilo de trading, proceder de una fuente transparente y fiable, y funcionar bien en el mercado real, no solo en el terreno de las pruebas retrospectivas.</p>
+<p>No existe una fórmula mágica, pero con el enfoque adecuado, un EA puede ser una poderosa herramienta en su arsenal de trading. <em>Mantenga los ojos bien abiertos, las expectativas bien fundadas y la diligencia debida.</em>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What Are Expert Advisors (EAs)?</title>
+		<link>https://www.oneroyal.academy/es/trading-with-eas/what-are-expert-advisors-eas/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:30:27 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=547</guid>
+
+					<description><![CDATA[Expert Advisors (EAs) are automated trading systems that execute trades on your behalf based on predefined rules and algorithms. These powerful tools run on MetaTrader platforms (MT4/MT5) and allow traders to implement strategies 24/5 without manual intervention. Key Features of EAs: Algorithmic Trading: Follows exact entry/exit rules without emotions Backtesting Capability: Test strategies on historical [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Los Asesores Expertos (EA) son sistemas de trading automatizados que ejecutan operaciones en su nombre basándose en reglas y algoritmos predefinidos. Estas potentes herramientas se ejecutan en plataformas MetaTrader (MT4/MT5) y permiten a los operadores implementar estrategias 24/5 sin intervención manual.</p>
+<h2>Características principales de los EA:</h2>
+<ul>
+<li><strong>Negociación algorítmica</strong>: Sigue las reglas exactas de entrada y salida sin emociones</li>
+<li><strong>Capacidad de backtesting</strong>: Pruebe estrategias con datos históricos antes de operar en directo</li>
+<li><strong>Seguimiento del mercado 24/7</strong>: No pierda nunca oportunidades de negociación</li>
+<li><strong>Ejecución multitarea</strong>: Puede gestionar varios pares de divisas simultáneamente</li>
+</ul>
+<h2>Tipos de EA:</h2>
+<ol>
+<li><strong>Seguimiento de tendencias</strong> - Capitaliza los movimientos sostenidos de los precios</li>
+<li><strong>Scalping</strong> - Aprovecha las pequeñas variaciones de precios con alta frecuencia</li>
+<li><strong>Arbitraje</strong> - Aprovecha las diferencias de precios entre corredores</li>
+<li><strong>Comercio de noticias</strong> - Reacciona al instante a la publicación de datos económicos</li>
+</ol>
+<h2>Ventajas del uso de EA:</h2>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Eliminates emotional trading decisions</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Enables precise strategy execution</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Allows diversification across markets</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Saves time with automated processes</p>
+<h3>Consideraciones importantes:</h3>
+<ul>
+<li>Requiere pruebas y optimización adecuadas</li>
+<li>Necesita seguimiento y actualizaciones periódicas</li>
+<li>El rendimiento varía en función de las condiciones del mercado</li>
+</ul>
+<p>Los Asesores Expertos pueden ser herramientas poderosas cuando se utilizan correctamente. Tanto si compras un EA comercial como si desarrollas uno propio, una gestión adecuada del riesgo es esencial para el éxito a largo plazo.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f527.png" alt="🔧" class="wp-smiley" style="height: 1em; max-height: 1em;" /><em> ¡Empieza a explorar el trading automatizado hoy mismo! </em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

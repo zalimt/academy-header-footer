@@ -1,0 +1,546 @@
+# Translation of Plugins - WP Fastest Cache - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - WP Fastest Cache - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-09-10 05:23:28+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - WP Fastest Cache - Stable (latest release)\n"
+
+#: templates/toolbar_settings.php:71
+msgid "Save"
+msgstr "ذخيره"
+
+#: templates/toolbar_settings.php:68
+msgid "Cancel"
+msgstr "لغو"
+
+#: inc/admin-toolbar.php:123 templates/toolbar_settings.php:20
+msgid "Toolbar Settings"
+msgstr "تنظیمات نوار ابزار"
+
+#: inc/admin-toolbar.php:77 inc/admin-toolbar.php:113
+msgid "Clear Cache of All Sites"
+msgstr "حذف کش از تمامی سایت‌ها"
+
+#: wpFastestCache.php:439
+msgid "<a href=\"%s\">Settings</a>"
+msgstr "<a href=\"%s\">تنظیمات</a>"
+
+#: inc/admin.php:1103 inc/admin.php:1614 inc/column.php:15
+msgid "Clear Cache"
+msgstr "پاکسازی کش"
+
+#: inc/admin.php:1390 inc/admin.php:1396 inc/admin.php:1403
+msgid "Eliminate render-blocking JavaScript resources"
+msgstr "برطرف کردن مشکل Eliminate render-blocking JavaScript resources"
+
+#: inc/admin.php:1380
+msgid "Disable Emojis"
+msgstr "غیرفعال کردن اموجی ها"
+
+#: inc/admin.php:1110
+msgid "Exclude"
+msgstr "عدم تاثیر بر"
+
+#: inc/admin.php:1992
+msgid "Exclude Pages"
+msgstr "عدم اعمال در برگه های"
+
+#: inc/admin.php:2028
+msgid "Exclude Cookies"
+msgstr "عدم اعمال بر کوکی های"
+
+#: inc/admin.php:2066
+msgid "Exclude JS"
+msgstr "عدم اعمال بر فایل های جاوااسکریپت"
+
+#: inc/admin.php:2009
+msgid "Exclude User-Agents"
+msgstr "عدم اعمال بر User-Agents"
+
+#: inc/admin.php:1211
+msgid "Don't show the cached version for logged-in users"
+msgstr "عدم نمایش حالت کش شده برای کاربران وارد شده"
+
+#: inc/admin.php:1216
+msgid "Don't show the cached version for desktop to mobile devices"
+msgstr "عدم نمایش کش دسکتاپ برای موبایل"
+
+#: templates/exclude.php:66
+msgid "Exclude Page Wizard"
+msgstr "عدم فعال سازی در برگه های"
+
+#: inc/admin.php:1664 inc/admin.php:1960 templates/exclude.php:95
+#: templates/timeout.php:96
+msgid "Home Page"
+msgstr "صفحه اصلی"
+
+#: templates/preload.php:102
+msgid "Homepage"
+msgstr "صفحه نخست"
+
+#: inc/admin.php:1665 inc/admin.php:1967 templates/exclude.php:105
+#: templates/timeout.php:97
+msgid "Starts With"
+msgstr "شروع می شود با"
+
+#: inc/admin.php:1666 inc/admin.php:1968 templates/exclude.php:106
+#: templates/timeout.php:99
+msgid "Contains"
+msgstr "شامل"
+
+#: templates/timeout.php:124
+msgid "Then"
+msgstr "سپس"
+
+#: templates/timeout.php:189
+msgid "Server Time"
+msgstr "زمان سرور"
+
+#: templates/preload.php:215
+msgid "Restart After Completed"
+msgstr "ریستارت بعد از تکمیل"
+
+#: inc/admin.php:1961 templates/exclude.php:96 templates/preload.php:110
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+#: inc/admin.php:1973 templates/exclude.php:113
+msgid "has Google Analytics Parameters"
+msgstr "دارای پارامتر های گوگل آنالیتیک"
+
+#: inc/admin.php:1975 templates/exclude.php:115
+msgid "has Woocommerce Items in Cart"
+msgstr "دارای محصول در سبد خرید"
+
+#: inc/admin.php:1381
+msgid "You can remove the emoji inline css and wp-emoji-release.min.js"
+msgstr "حذف سی اس اس های مرتبط و wp-emoji-release.min.js"
+
+#: inc/admin-toolbar.php:60 inc/admin-toolbar.php:96 inc/admin.php:1622
+#: templates/newpost.php:51 templates/updatepost.php:49
+msgid "Clear All Cache"
+msgstr "حذف تمام کش"
+
+#: templates/newpost.php:56 templates/updatepost.php:54
+msgid "Clear Cache of Post Categories"
+msgstr "حذف کش دسته بندی پست ها"
+
+#: inc/admin.php:1262
+msgid "Clear cache files when a post or page is updated"
+msgstr "حذف کش در صورت بروز رسانی برگه و پست"
+
+#: inc/admin.php:1255
+msgid "Clear cache files when a post or page is published"
+msgstr "حذف کش در صورت انتشار پست و برگه"
+
+#: templates/newpost.php:57 templates/updatepost.php:55
+msgid "Clear Cache of Post Tags"
+msgstr "حذف کش تگ های پست ها"
+
+#: templates/updatepost.php:53
+msgid "Clear Cache of Post / Page"
+msgstr "حذف کش پست ها و برگه ها"
+
+#: templates/newpost.php:58
+msgid "Clear Cache of Pagination"
+msgstr "حذف کش Pagination"
+
+#: inc/admin.php:1343 inc/admin.php:1350 inc/admin.php:1356
+msgid "Combine Js Plus"
+msgstr "ترکیب کردن قوی تر فایل های JS"
+
+#: inc/admin.php:1336
+msgid "Combine Js"
+msgstr "ترکیب کردن فایل های JS"
+
+#: inc/admin.php:1311
+msgid "Combine Css"
+msgstr "ترکیب فایل های CSS"
+
+#: templates/newpost.php:68 templates/updatepost.php:64
+msgid "OK"
+msgstr "تایید"
+
+#: templates/timeout.php:68
+msgid "Cache Timeout Wizard"
+msgstr "تایم بندی کش"
+
+#: inc/admin.php:1656
+msgid "Timeout Rules"
+msgstr "تایم بندی فایل های کش"
+
+#: templates/preload.php:132
+msgid "Custom Taxonomies"
+msgstr "تکسونومی های سفارشی"
+
+#: inc/admin.php:490 inc/admin.php:493
+msgid "Options have been saved"
+msgstr "تنظیمات ذخیره شدند"
+
+#: templates/lazy_load.php:9
+msgid "Lazy Load Settings"
+msgstr "تنظیمات Lazy Load"
+
+#: inc/admin.php:2103
+msgid "CDN Settings"
+msgstr "تنظیمات CDN"
+
+#: inc/admin.php:1102
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: inc/admin.php:1640
+msgid "All cache files will be removed as well"
+msgstr "تمامی فایل های کش حذف خواهد شد"
+
+#: inc/admin.php:1221 inc/admin.php:1247
+msgid "Mobile Theme"
+msgstr "تم موبایل"
+
+#: templates/updatepost.php:29
+msgid "What do you want to happen after update a post or a page?"
+msgstr "بعد از بروزرسانی برگه ها و پست ها چه عملی مایل هستید انجام شود؟"
+
+#: templates/newpost.php:29
+msgid "What do you want to happen after publishing the new post?"
+msgstr "بعد از انتشار پست جدید چه عملی میخواهید انجام شود؟"
+
+#: inc/admin.php:1667 inc/admin.php:1969 templates/exclude.php:107
+#: templates/timeout.php:98
+msgid "Is Equal To"
+msgstr "برابر با"
+
+#: inc/admin.php:1965 templates/exclude.php:99 templates/preload.php:114
+msgid "Pages"
+msgstr "برگه‌ها"
+
+#: templates/preload.php:210
+msgid "pages per minute"
+msgstr "برگه در دقیقه"
+
+#: inc/admin.php:1261 templates/updatepost.php:18
+msgid "Update Post"
+msgstr "بروزرسانی پست"
+
+#: inc/admin.php:1962 templates/exclude.php:97 templates/preload.php:118
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+#: inc/admin.php:1271
+msgid "You can decrease the size of page"
+msgstr "باعث کاهش حجم برگه ها میشود"
+
+#: inc/admin.php:1278 inc/admin.php:1283
+msgid "More powerful minify html"
+msgstr "باعث کاهش بیشتر حجم و فشرده سازی بیشتر می شود"
+
+#: inc/admin.php:1963 templates/exclude.php:100
+msgid "Archives"
+msgstr "بایگانی ها"
+
+#: inc/admin.php:1337 inc/admin.php:1345 inc/admin.php:1351 inc/admin.php:1357
+msgid "Reduce HTTP requests through combined js files"
+msgstr "با فعال کردن این قسمت تعداد درخواست های HTTP کاهش می یابد"
+
+#: inc/admin.php:1312
+msgid "Reduce HTTP requests through combined css files"
+msgstr "با فعال کردن این قسمت تعداد درخواست های HTTP کاهش می یابد"
+
+#: inc/admin.php:1104
+msgid "Image Optimization"
+msgstr "بهینه‌سازی تصاویر"
+
+#: inc/admin.php:1826
+msgid "Optimize Image Tool"
+msgstr "بهینه سازی تصاویر"
+
+#: templates/exclude.php:89 templates/timeout.php:91
+msgid "If REQUEST_URI"
+msgstr "اگر لینک درخواستی برابر"
+
+#: inc/admin.php:1178
+msgid "Create the cache of all the site automatically"
+msgstr "ایجاد اتوماتیک کش تمامی قسمت های سایت"
+
+#: inc/admin.php:1222 inc/admin.php:1248
+msgid "Create cache for mobile theme"
+msgstr "ایجاد کش برای موبایل"
+
+#: inc/admin.php:1701 inc/admin.php:1773 inc/admin.php:1996 inc/admin.php:2013
+#: inc/admin.php:2032 inc/admin.php:2050 inc/admin.php:2070
+msgid "Add New Rule"
+msgstr "افزودن قانون جدید"
+
+#: inc/admin.php:1574
+msgid "Cache Statistics"
+msgstr "آمار کش"
+
+#: inc/admin.php:1254 templates/newpost.php:18
+msgid "New Post"
+msgstr "پست جدید"
+
+#: templates/preload.php:127
+msgid "Custom Post Types"
+msgstr "پست تایپ های سفارشی"
+
+#: inc/admin.php:1177
+msgid "Preload"
+msgstr "پیش‌بارگذاری"
+
+#: inc/admin.php:1966 templates/exclude.php:101 templates/preload.php:122
+msgid "Attachments"
+msgstr "پیوست‌ها"
+
+#: inc/admin.php:1148 inc/admin.php:1154 inc/admin.php:1161 inc/admin.php:1168
+msgid "Widget Cache"
+msgstr "کش ابزارک ها"
+
+#: inc/admin.php:1374
+msgid "Browser Caching"
+msgstr "کش مرورگر"
+
+#: inc/admin.php:1210
+msgid "Logged-in Users"
+msgstr "کاربران وارد شده"
+
+#: inc/admin.php:1375
+msgid "Reduce page load times for repeat visitors"
+msgstr "کاهش زمان لود برای کاربران تکراری"
+
+#: inc/admin.php:1363
+msgid "Reduce the size of files sent from your server"
+msgstr "کاهش حجم فایل های ارسالی از سمت سرور"
+
+#: inc/admin.php:1149 inc/admin.php:1155 inc/admin.php:1162 inc/admin.php:1169
+msgid "Reduce the number of SQL queries"
+msgstr "کاهش تعداد کوئری های دیتابیس"
+
+#: templates/timeout.php:141
+msgid "Choose One"
+msgstr "یکی را انتخاب کن"
+
+#: templates/disable_wp_cron.php:20
+msgid "Warning"
+msgstr "هشدار"
+
+#: inc/admin.php:1663 templates/timeout.php:95
+msgid "All"
+msgstr "همه"
+
+#: inc/admin.php:1964 templates/exclude.php:98 templates/preload.php:106
+msgid "Posts"
+msgstr "نوشته‌ها"
+
+#: inc/admin.php:1215
+msgid "Mobile"
+msgstr "موبایل"
+
+#: templates/update_success.php:9
+msgid "Success"
+msgstr "موفقیت آمیز"
+
+#: templates/update_now.php:9
+msgid "Please Update"
+msgstr "لطفا بروزرسانی کنید"
+
+#: inc/admin.php:1445 inc/admin.php:1467
+msgid "Load images and iframes when they enter the browsers viewport"
+msgstr "لود تصاویر و آی فریم ها با قرار گرفتن در حالت دید کاربر"
+
+#: inc/admin.php:1416 inc/admin.php:1422 inc/admin.php:1429
+msgid "Load Google Fonts asynchronously"
+msgstr "لود فونت های گوگل بصورت asynchronously"
+
+#: inc/admin.php:1138
+msgid "Cache System"
+msgstr "فعال کردن کش"
+
+#: inc/admin.php:1389 inc/admin.php:1395 inc/admin.php:1402
+msgid "Render Blocking Js"
+msgstr "فعال کردن Render Blocking Js"
+
+#: templates/nginx_gzip.php:9
+msgid "Enable Gzip"
+msgstr "فعال کردن Gzip"
+
+#: inc/admin.php:1139
+msgid "Enable"
+msgstr "فعال کردن"
+
+#: inc/admin.php:1300 inc/admin.php:1305
+msgid "More powerful minify css"
+msgstr "فشرده سازی بیشتر و قوی تر فایل های CSS"
+
+#: inc/admin.php:1320 inc/admin.php:1325 inc/admin.php:1331
+msgid "You can decrease the size of js files"
+msgstr "فشرده سازی و کاهش حجم فایل های جاوا اسکریپت"
+
+#: inc/admin.php:1291
+msgid "You can decrease the size of css files"
+msgstr "فشرده سازی و کاهش حجم فایل های CSS"
+
+#: inc/admin.php:1277 inc/admin.php:1282
+msgid "Minify HTML Plus"
+msgstr "فشرده سازی قویتر HTML"
+
+#: inc/admin.php:1299 inc/admin.php:1304
+msgid "Minify Css Plus"
+msgstr "فشرده سازی قویتر CSS"
+
+#: inc/admin.php:1319 inc/admin.php:1324 inc/admin.php:1330
+msgid "Minify Js"
+msgstr "فشرده سازی JS"
+
+#: inc/admin.php:1270
+msgid "Minify HTML"
+msgstr "فشرده سازی HTML"
+
+#: inc/admin.php:1290
+msgid "Minify Css"
+msgstr "فشرده سازی CSS"
+
+#: inc/admin.php:1415 inc/admin.php:1421 inc/admin.php:1428
+msgid "Google Fonts"
+msgstr "فونت‌های گوگل"
+
+#: inc/admin.php:1362
+msgid "Gzip"
+msgstr "GZip"
+
+#: inc/admin.php:1639
+msgid "If you modify any css file, you have to delete minified css files"
+msgstr "در صورت تغییر در فایل های سی اس اس، باید کش و فایل‌های فشرده را حذف کنید"
+
+#: inc/admin.php:1626
+msgid "You can delete all cache files"
+msgstr "حذف تمامی فایل‌های کش"
+
+#: templates/timeout.php:169
+msgid "delete the files"
+msgstr "حذف فایل‌ها"
+
+#: inc/admin.php:1567 inc/admin.php:2239 inc/admin.php:2454
+msgid "Only available in Premium version"
+msgstr "فقط در نسخه پریمیوم در دسترس است."
+
+#: inc/admin.php:1627 inc/admin.php:1641 inc/admin.php:1642
+msgid "Target folder"
+msgstr "پوشه هدف"
+
+#: inc/admin.php:2212
+msgid "Database Cleanup"
+msgstr "پاکسازی پایگاه‌داده"
+
+#: inc/admin.php:2046
+msgid "Exclude CSS"
+msgstr "عدم اعمال بر فایل‌های سی اس اس"
+
+#: wpFastestCache.php:2309
+msgid "Once Every 7 Days"
+msgstr "یکبار هر 7 روز"
+
+#: wpFastestCache.php:2321
+msgid "Once Every 15 Days"
+msgstr "یکبار هر 15 روز"
+
+#: wpFastestCache.php:2303
+msgid "Once Every 3 Days"
+msgstr "یکبار هر 3 روز"
+
+#. Plugin Name of the plugin
+#: wpFastestCache.php
+msgid "WP Fastest Cache"
+msgstr "سریعترین کش وردپرس"
+
+#. Description of the plugin
+#: wpFastestCache.php
+msgid "The simplest and fastest WP Cache system"
+msgstr "ساده ترین و سریعترین پلاگین کش وردپرس"
+
+#: wpFastestCache.php:2333
+msgid "Once a Year"
+msgstr "یکبار در سال"
+
+#: wpFastestCache.php:2297
+msgid "Once a Day"
+msgstr "یکبار در روز"
+
+#: wpFastestCache.php:2213
+msgid "Once Every 1 Minute"
+msgstr "یکبار در هر دقیقه"
+
+#: wpFastestCache.php:2219
+msgid "Once Every 5 Minutes"
+msgstr "یکبار در هر 5 دقیقه"
+
+#: wpFastestCache.php:2327
+msgid "Once a Month"
+msgstr "یکبار در ماه"
+
+#: wpFastestCache.php:2225
+msgid "Once Every 15 Minutes"
+msgstr "یکبار در 15 دقیقه"
+
+#: wpFastestCache.php:2231
+msgid "Twice an Hour"
+msgstr "هرساعت دوبار"
+
+#: wpFastestCache.php:2237
+msgid "Once an Hour"
+msgstr "هرساعت یکبار"
+
+#: wpFastestCache.php:2267
+msgid "Once Every 6 Hours"
+msgstr "هر 6 ساعت یکبار"
+
+#. Plugin URI of the plugin
+#: wpFastestCache.php
+msgid "http://wordpress.org/plugins/wp-fastest-cache/"
+msgstr "http://wordpress.org/plugins/wp-fastest-cache/"
+
+#: wpFastestCache.php:2291
+msgid "Once Every 10 Hours"
+msgstr "یکبار هر 10 ساعت"
+
+#: wpFastestCache.php:2285
+msgid "Once Every 9 Hours"
+msgstr "یکبار هر 9 ساعت"
+
+#: wpFastestCache.php:2279
+msgid "Once Every 8 Hours"
+msgstr "یکبار هر 8 ساعت"
+
+#: wpFastestCache.php:2273
+msgid "Once Every 7 Hours"
+msgstr "یکبار هر 7 ساعت"
+
+#: wpFastestCache.php:2261
+msgid "Once Every 5 Hours"
+msgstr "یکبار هر 5 ساعت"
+
+#: wpFastestCache.php:2255
+msgid "Once Every 4 Hours"
+msgstr "یکبار هر 4 ساعت"
+
+#: wpFastestCache.php:2249
+msgid "Once Every 3 Hours"
+msgstr "یکبار هر 3 ساعت"
+
+#: wpFastestCache.php:2243
+msgid "Once Every 2 Hours"
+msgstr "یکبار هر 2 ساعت"
+
+#: wpFastestCache.php:2315
+msgid "Once Every 10 Days"
+msgstr "یکبار هر 10 روز"
+
+#. Author of the plugin
+#: wpFastestCache.php
+msgid "Emre Vona"
+msgstr "Emre Vona"

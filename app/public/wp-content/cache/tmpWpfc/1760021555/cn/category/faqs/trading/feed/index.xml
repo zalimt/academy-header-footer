@@ -1,0 +1,1091 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/category/faqs/trading/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 16:18:55 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>周三, 30 七月 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[要开立新的模拟账户，请登录您的客户门户，进入账户-&gt;开立模拟账户。选择您希望创建 MT4 还是 MT5 账户。按照屏幕提示选择您喜欢的账户类型、杠杆、货币和初始余额，然后点击继续创建您的模拟账户。]]></description>
+										<content:encoded><![CDATA[<p>要开设新的模拟账户，请登录您的 <strong>客户门户网站 </strong>并前往 <strong>账户</strong>-&gt;<strong>开设模拟账户</strong>.</p>
+<p>选择是否要创建 <strong>MT4</strong> 或 <strong>MT5</strong> 账户<br />
+<img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>按照屏幕上的说明选择您喜欢的 <strong>账户类型</strong>, <strong>杠杆作用</strong>, <strong>货币</strong> 和 <strong>初始余额</strong> 然后点击 <strong>继续</strong> 创建模拟账户。<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://www.oneroyal.academy/cn/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[要申请更改账户杠杆，只需登录客户门户网站并导航至 "账户和钱包"。然后点击您希望更新的账户，如下图所示。现在点击申请新杠杆按钮。然后选择您喜欢的杠杆，点击提交。您的申请将被 [...]]]></description>
+										<content:encoded><![CDATA[<p>要申请更改您的账户杠杆，只需登录您的 <strong>客户门户网站</strong> 并导航至 <strong>账户和钱包</strong>.然后点击要更新的账户，如下图所示。<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>现在点击 <strong>申请新杠杆</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>那么 <strong>选择您喜欢的杠杆</strong> 并点击 <strong>提交</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>我们的团队将对您的申请进行审核，审核完成后，您将收到一封确认电子邮件。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How Does Dynamic Leverage Work?</title>
+		<link>https://www.oneroyal.academy/cn/learn-to-trade/how-does-dynamic-leverage-work/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Tue, 15 Apr 2025 05:41:36 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=493</guid>
+
+					<description><![CDATA[Leverage Information OneRoyal uses dynamic leverage for various financial instruments (FX majors, FX minors, metals, indices, oil) to maximise your trading potential. FX Majors: 1:1,000 FX Minors: 1:500 Metals: 1:500 Indices: 1:200 Oil: 1:100 Dynamic Leverage Dynamic leverage model allows for the leverage to adapt based on your trading positions. Dynamic leverage is applied on [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2>利用信息</h2>
+<p>OneRoyal 对各种金融工具（主要外汇、次要外汇、金属、指数、石油）使用动态杠杆，最大限度地发挥您的交易潜力。</p>
+<blockquote><p><strong>FX 专业</strong> 1:1,000<br />
+<strong>FX Minors：</strong> 1:500<br />
+<strong>金属</strong> 1:500<br />
+<strong>指数：</strong> 1:200<br />
+<strong>石油</strong> 1:100</p></blockquote>
+<h3>动态杠杆</h3>
+<p>动态杠杆模式允许根据您的交易仓位调整杠杆。动态杠杆以每种工具为基础，随着交易量的增加，杠杆会自动降低。这使交易者能够最大限度地发挥其交易潜力，同时确保负责任的风险管理战略始终到位。例如，如果您交易 5 手欧元兑美元和 5 手英镑兑美元，那么这两个头寸的杠杆率将保持为 1:1000。但是，如果您在欧元兑美元上交易 10 手，那么前 5 手将以 1:1000 的杠杆计算，而其余 5 手将以 1:500 的杠杆计算。</p>
+<div class="margin-section">
+<h2>外汇保证金要求</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>拍品</th>
+<th>保证金要求</th>
+<th>最大杠杆作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 5</td>
+<td>0.1%</td>
+<td>1:1,000</td>
+</tr>
+<tr>
+<td>5 &#8211; 50</td>
+<td>0.2%</td>
+<td>1:500</td>
+</tr>
+<tr>
+<td>50 &#8211; 100</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>100 &#8211; 200</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>200-300</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>300 &#8211; 500</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>500 &#8211; 1,000</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="fx"><button class="tablinks active" data-target="fxexample1">示例 1</button><br />
+<button class="tablinks" data-target="fxexample2">示例 2</button><br />
+<button class="tablinks" data-target="fxexample3">示例 3</button></div>
+<div id="fxexample1" class="tabcontent active"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>考虑一个美元账户，3 手美元兑日元（买入或卖出）</em></p>
+<div class="table_component">
+<table>
+<caption>FX 示例 1</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>0.1%</td>
+<td>3（批次）* 100,000 / 1000（杠杆率）</td>
+<td>300 美元</td>
+</tr>
+<tr>
+<td><b>3</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>300 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="fxexample2" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 150 手美元兑日元（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>FX 示例 2</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.1%</td>
+<td>5（手数）*100,000 / 1000（杠杆率）</td>
+<td>500 美元</td>
+</tr>
+<tr>
+<td>45</td>
+<td>0.2%</td>
+<td>45（手数）*100,000 / 500（杠杆率）</td>
+<td>9,000 美元</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.5%</td>
+<td>50（手数）*100,000 / 200（杠杆率）</td>
+<td>25,000 美元</td>
+</tr>
+<tr>
+<td>50</td>
+<td>1%</td>
+<td>50（手数）*100,000/100（杠杆率）</td>
+<td>50,000 美元</td>
+</tr>
+<tr>
+<td><b>150</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>84,500 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="fxexample3" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 500 手美元兑日元（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>FX 示例 3</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.1%</td>
+<td>5（手数）*100,000 / 1000（杠杆率）</td>
+<td>500 美元</td>
+</tr>
+<tr>
+<td>45</td>
+<td>0.2%</td>
+<td>45（手数）*100,000 / 500（杠杆率）</td>
+<td>9,000 美元</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.5%</td>
+<td>50（手数）*100,000 / 200（杠杆率）</td>
+<td>25,000 美元</td>
+</tr>
+<tr>
+<td>100</td>
+<td>1%</td>
+<td>100（手数）*100,000/100（杠杆率）</td>
+<td>100,000 美元</td>
+</tr>
+<tr>
+<td>100</td>
+<td>2%</td>
+<td>100（手数）*100,000 / 50（杠杆率）</td>
+<td>200,000 美元</td>
+</tr>
+<tr>
+<td>200</td>
+<td>5%</td>
+<td>200（手数）*100,000/20（杠杆率）</td>
+<td>1,000,000 美元</td>
+</tr>
+<tr>
+<td><b>500</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>1,334,500 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>金属保证金要求</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>拍品</th>
+<th>保证金要求</th>
+<th>最大杠杆作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 5</td>
+<td>0.2%</td>
+<td>1:500</td>
+</tr>
+<tr>
+<td>5 &#8211; 20</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>20 &#8211; 100</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>100 &#8211; 200</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>200 &#8211; 400</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>400 &#8211; 500</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="metals"><button class="tablinks active" data-target="mtexample1">示例 1</button><br />
+<button class="tablinks" data-target="mtexample2">示例 2</button><br />
+<button class="tablinks" data-target="mtexample3">示例 3</button></div>
+<div id="mtexample1" class="tabcontent active"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>考虑开设一个 3 手黄金（买入或卖出）的美元账户</em></p>
+<div class="table_component">
+<table>
+<caption>金属 示例 1</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>0.2%</td>
+<td>3（批次）*100 盎司*1,800（价格）/500（杠杆率）</td>
+<td>1,080 美元</td>
+</tr>
+<tr>
+<td><b>3</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>1,080 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="mtexample2" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>考虑一个有 15 手白银的美元账户（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>金属 示例 2</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.2%</td>
+<td>5（批次）*5,000 盎司*25.150（价格）/500（杠杆率）</td>
+<td>1,258 美元</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10（批次）*5,000 盎司*25.150（价格）/200（杠杆率）</td>
+<td>6,288 美元</td>
+</tr>
+<tr>
+<td><b>15</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>7,545 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="mtexample3" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>考虑一个拥有 103 手黄金（买入或卖出）的美元账户。</em></p>
+<div class="table_component">
+<table>
+<caption>金属 示例 3</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.2%</td>
+<td>5（批次）*100 盎司*1,800（价格）/500（杠杆率）</td>
+<td>1,800 美元</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10（批次）*100 盎司*1,800（价格）/200（杠杆率）</td>
+<td>13,500 美元</td>
+</tr>
+<tr>
+<td>80</td>
+<td>1%</td>
+<td>80（批次）*100 盎司*1,800（价格）/100（杠杆率）</td>
+<td>144,000 美元</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2%</td>
+<td>3（批次）*100 盎司*1,800（价格）/50（杠杆率）</td>
+<td>10,800 美元</td>
+</tr>
+<tr>
+<td><b>103</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>170,100 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>现金指数保证金要求</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>拍品</th>
+<th>保证金要求</th>
+<th>最大杠杆作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 200</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>200 &#8211; 500</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>500 &#8211; 1,500</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>1,500 &#8211; 2,000</td>
+<td>3%</td>
+<td>1:33</td>
+</tr>
+<tr>
+<td>2,000 &#8211; 2,500</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>2,500 &#8211; 3,000</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="cash"><button class="tablinks active" data-target="cinexample1">示例 1</button><br />
+<button class="tablinks" data-target="cinexample2">示例 2</button><br />
+<button class="tablinks" data-target="cinexample3">示例 3</button></div>
+<div id="cinexample1" class="tabcontent active"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 100 手 US30，价格为 34,500 美元（买入或卖出均可）。</em></p>
+<div class="table_component">
+<table>
+<caption>指数 示例 1</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>0.5%</td>
+<td>100（批次）*34,500（价格）/200（杠杆率）</td>
+<td>17,250 美元</td>
+</tr>
+<tr>
+<td><b>100</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>17,250 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="cinexample2" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 25 手 DE40，价格为 14,000 美元（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>指数 示例 2</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25</td>
+<td>0.5%</td>
+<td>25（手）*14,000（价格）/200（杠杆）*1.08（欧元兑美元）</td>
+<td>1,890 美元</td>
+</tr>
+<tr>
+<td><b>25</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>1,890 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="cinexample3" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 1,500 手 US30，价格为 34,000（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>指数 示例 3</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>0.50%</td>
+<td>200（批次）*34,000（价格）/200（杠杆率）</td>
+<td>34,000 美元</td>
+</tr>
+<tr>
+<td>300</td>
+<td>1%</td>
+<td>300（批次）*34,000（价格）/100（杠杆率）</td>
+<td>102,000 美元</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>2%</td>
+<td>1,000（批次）*34,000（价格）/50（杠杆率）</td>
+<td>680,000 美元</td>
+</tr>
+<tr>
+<td><b>1,500</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>816,000 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>未来指数保证金要求</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>拍品</th>
+<th>保证金要求</th>
+<th>最大杠杆作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 20</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>20 &#8211; 50</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>50 &#8211; 150</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>150 &#8211; 200</td>
+<td>3%</td>
+<td>1:33</td>
+</tr>
+<tr>
+<td>200 &#8211; 250</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>250 &#8211; 300</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="futures"><button class="tablinks active" data-target="futexample1">示例 1</button><br />
+<button class="tablinks" data-target="futexample2">示例 2</button><br />
+<button class="tablinks" data-target="futexample3">示例 3</button></div>
+<div id="futexample1" class="tabcontent active"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 10 手 US30，价格为 34,500 美元（买入或卖出均可）。</em></p>
+<div class="table_component">
+<table>
+<caption>期货实例 1</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10（批次）*10*34,500（价格）/200（杠杆率）</td>
+<td>17,250 美元</td>
+</tr>
+<tr>
+<td><b>10</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>17,250 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="futexample2" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 1 手价格为 14,000 的 DE40（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>期货实例 2</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.5%</td>
+<td>1（手）*25*14,000（价格）/200（杠杆）*1.08（欧元兑美元）</td>
+<td>1,890 美元</td>
+</tr>
+<tr>
+<td><b>1</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>1,890 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="futexample3" class="tabcontent"><strong>客户账户杠杆 - 1:1000</strong><br />
+<em>假设一个美元账户有 150 手 US30，价格为 34,000 美元（买入或卖出）。</em></p>
+<div class="table_component">
+<table>
+<caption>期货实例 3</caption>
+<thead>
+<tr>
+<th>拍品</th>
+<th>适用保证金</th>
+<th>保证金计算</th>
+<th>所需保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>0.50%</td>
+<td>20（批次）*10*34,000（价格）/200（杠杆率）</td>
+<td>34,000 美元</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1%</td>
+<td>30（批次）*10*34,000（价格）/100（杠杆率）</td>
+<td>102,000 美元</td>
+</tr>
+<tr>
+<td>100</td>
+<td>2%</td>
+<td>100（批次）*10*34,000（价格）/50（杠杆率）</td>
+<td>680,000 美元</td>
+</tr>
+<tr>
+<td><b>150</b></td>
+<td></td>
+<td><b>账户货币保证金要求</b></td>
+<td><b>816,000 美元</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Trading Glossary</title>
+		<link>https://www.oneroyal.academy/cn/faqs/trading-glossary/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:34:00 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=412</guid>
+
+					<description><![CDATA[Ask price The buy price. The price you pay when buying a financial instrument Aussie The nickname of the Australian Dollar (AUD) Balance The funds in your trading account, not including any open positions Base Currency The currency at which a price is quoted against. For example, the Euro is the base currency in the [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h3>询问价格</h3>
+<p>买入价。购买金融工具时支付的价格</p>
+<h3>澳大利亚人</h3>
+<p>澳大利亚元（AUD）的昵称</p>
+<h3>平衡</h3>
+<p>您交易账户中的资金，不包括任何未结头寸</p>
+<h3>基准货币</h3>
+<p>报价的基准货币。例如，欧元是欧元兑美元货币对中的基准货币。基准货币总是货币对中的第一种货币</p>
+<h3>基点</h3>
+<p>0.01%</p>
+<h3>熊市</h3>
+<p>价格下降超过 20% 的市场</p>
+<h3>投标价格</h3>
+<p>卖出价。出售金融工具时您将获得的价格。</p>
+<h3>蓝筹股</h3>
+<p>知名度高、信誉好的大公司股票</p>
+<h3>布林带</h3>
+<p>布林线是技术分析中使用的波动指标，用于衡量与价格走势相关的高价和低价</p>
+<h3>经纪人</h3>
+<p>在买方和卖方之间促成交易的中间人</p>
+<h3>牛市</h3>
+<p>价格涨幅超过 20% 的市场</p>
+<h3>购买限额</h3>
+<p>以指定价格或低于指定价格买入的指令</p>
+<h3>买入止损</h3>
+<p>以高于市场的指定价格买入的指令</p>
+<h3>电缆</h3>
+<p>英镑兑美元货币对的昵称。这是由于过去汇率是通过（水下）电缆横跨大西洋传输的。</p>
+<h3>蜡烛图</h3>
+<p>烛台图是一种绘制价格走势的方法，已被当代交易者广泛采用。起源于日本。</p>
+<h3>图表</h3>
+<p>市场数据可视化</p>
+<h3>图表模式</h3>
+<p>在技术分析中，图表形态是交易者试图识别的某些形式化形状</p>
+<h3>差价合约</h3>
+<p>差价合约（CFD）是一种无需实际购买相关工具的市场交易方式。</p>
+<h3>委员会</h3>
+<p>经纪人执行订单时收取的费用。通常，佣金按交易量的百分比计算</p>
+<h3>商品</h3>
+<p>石油、天然气、铂金和咖啡等产品。</p>
+<h3>消费价格指数</h3>
+<p>跟踪消费者通常购买的商品和服务价格变化的月度经济指标</p>
+<h3>货币对</h3>
+<p>货币的价值总是相对的。例如，英镑兑美元。在这种情况下，英镑被称为基准货币，而美元被称为可变货币</p>
+<h3>日间交易员</h3>
+<p>在一个交易日内买入或卖出金融工具的人</p>
+<h3>欧洲中央银行</h3>
+<p>欧洲中央银行（ECB）是采用欧元的 19 个欧盟国家的中央银行。</p>
+<h3>ETF</h3>
+<p>交易所交易基金（ETF）是一种跟踪指数或一篮子资产的证券，可在证券交易所买卖</p>
+<h3>入境顺序</h3>
+<p>入市订单是指当资产价格达到预定水平时建立头寸的订单。</p>
+<h3>指数移动平均线 (EMA)</h3>
+<p>指数移动平均线追踪资产在一定时期内的平均价格，对近期价格给予更多权重</p>
+<h3>公平</h3>
+<p>净值是您的余额加上任何未结利润，或者，如果您正在亏损，您的净值是您的余额加上任何未结亏损</p>
+<h3>斐波那契回调</h3>
+<p>是一种确定支撑位和阻力位的技术分析方法</p>
+<h3>浮动损失</h3>
+<p>未结头寸的未实现损失</p>
+<h3>浮动利润</h3>
+<p>未平仓合约的未实现利润</p>
+<h3>外汇市场</h3>
+<p>外汇市场（外汇交易市场的简称）是世界上最大的金融市场。每天的交易量约为 12 万亿美元，是全球股票市场总和的十倍，而且每周五天、每天 24 小时开放。</p>
+<h3>自由保证金</h3>
+<p>自由保证金是您账户中不涉及任何未结头寸的资金，可用来进行新的交易。</p>
+<h3>基本面分析</h3>
+<p>基本面分析包括研究 "基本面"，以寻找有利可图的交易。基本面包括从公司财务报表到行业新闻和更广泛的经济形势的方方面面。</p>
+<h3>期货</h3>
+<p>允许买方和卖方就资产价格达成一致，并在以后特定日期进行交换的合同</p>
+<h3>古比</h3>
+<p>日元（JPY）的昵称</p>
+<h3>套期保值</h3>
+<p>对冲是一种策略，包括持有一个以上的头寸以降低风险。例如，如果您买入欧元兑美元，您可以考虑同时卖出欧元兑澳元</p>
+<h3>一目均衡云</h3>
+<p>日本用于发现价格趋势的先进指标</p>
+<h3>索引</h3>
+<p>衡量股票投资组合变化的指标</p>
+<h3>奇异果</h3>
+<p>新西兰元（NZD）的昵称</p>
+<h3>杠杆作用</h3>
+<p>所谓杠杆，就是为您提供更多资金以进行更大规模的交易--让您获得更大的潜在利润，但也造成更大的损失。</p>
+<h3>流动性</h3>
+<p>如果一种金融工具具有流动性，就意味着它可以快速、方便地买卖</p>
+<h3>多头头寸</h3>
+<p>每次买入一种金融工具都被视为持有多头头寸</p>
+<h3>地段</h3>
+<p>标准交易单位。其价值相当于 100 000 欧元</p>
+<h3>卢尼</h3>
+<p>卢尼（Loonie）是加元（CAD）的市场昵称</p>
+<h3>MACD</h3>
+<p>MACD 是一种常用的技术指标，用于显示相关资产价格走势的动量、方向和持续时间的变化。</p>
+<h3>保证金</h3>
+<p>您的经纪人开立和持有交易所需的金额</p>
+<h3>追加保证金</h3>
+<p>追加保证金是指经纪商要求交易者向其交易账户存入资金，以继续保证未平仓合约。</p>
+<h3>保证金水平</h3>
+<p>交易者可用于进一步开仓的保证金。以百分比表示，即净值与已用保证金的比率</p>
+<h3>市场订单</h3>
+<p>以当前市场价格买入或卖出金融工具的指令</p>
+<h3>微型地块</h3>
+<p>在外汇交易中，一手代表 1,000 个单位的基本货币对。</p>
+<h3>迷你地段</h3>
+<p>迷你手是手数的十分之一，在外汇交易中，迷你手代表一对货币对中 10,000 个单位的基础货币。</p>
+<h3>动力</h3>
+<p>动量是指价格加速的速度，可以是正向加速，也可以是负向加速。</p>
+<h3>非农就业人数 - NFP</h3>
+<p>NFP 是美国发布的一项经济指标，跟踪就业人数的变化。</p>
+<h3>开放位置</h3>
+<p>已开仓且仍在市场上的交易</p>
+<h3>选项</h3>
+<p>期权是一种金融工具，它赋予人们在特定日期以特定价格买入或卖出特定资产的权利（但不是义务）。</p>
+<h3>订购</h3>
+<p>订单是交易员向经纪人发出的买入或卖出特定证券的指令</p>
+<h3>振荡器</h3>
+<p>将指标输出绘制在两个极端值之间的指标称为振荡器。交易者利用震荡指标来识别超买和超卖情况</p>
+<h3>抛物面合成孔径雷达</h3>
+<p>一种技术指标，在趋势市场中用于确定潜在的进入和退出点，也用于设置追踪止损点</p>
+<h3>待处理订单</h3>
+<p>挂单是以尚未达到的指定价格买入或卖出金融工具的指令</p>
+<h3>期间</h3>
+<p>在交易中，"周期 "是用于监测资产的标准化时间单位。根据时间框架的不同，通常分别指 1 分钟、5 分钟、15 分钟或 30 分钟、1 小时或 4 小时、1 天、1 周和 1 个月。</p>
+<h3>Pip</h3>
+<p>点是货币对的最小计量单位</p>
+<h3>Pip 值</h3>
+<p>点值与特定交易中每个点的价值有关，点值转换为交易者的账户货币</p>
+<h3>支点</h3>
+<p>枢轴点是用于预测价格短期走势的技术指标</p>
+<h3>投资组合</h3>
+<p>投资组合是指投资者持有的一组不同的金融资产</p>
+<h3>生产者价格指数 - PPI</h3>
+<p>这是一个领先的经济指标，每月跟踪生产者出售的商品和服务的价格变化情况</p>
+<h3>价格走势</h3>
+<p>价格走势只是描述图表上价格在特定时期内走势的术语</p>
+<h3>价格渠道</h3>
+<p>价格通道是发生在图表上两条平行线之间的价格走势</p>
+<h3>集结</h3>
+<p>反弹指价格大幅上扬</p>
+<h3>阻力水平</h3>
+<p>阻力位是指市场触及难以突破的天花板的水平。</p>
+<h3>回调</h3>
+<p>当价格走势与主流趋势相反时，就被视为回调。</p>
+<h3>风险资本</h3>
+<p>交易者准备在交易或交易账户中损失的资金数额</p>
+<h3>翻转</h3>
+<p>隔夜利息是指隔夜未结算的头寸，导致交易者和经纪人之间的利息转移（掉期）。</p>
+<h3>RSI（相对强弱指数）</h3>
+<p>技术分析中非常常用的动量震荡指标，用于判断资产是否超买或超卖。</p>
+<h3>缩放</h3>
+<p>交易者通过快速开仓和平仓大量头寸，从微小的价格变化中获利的策略。</p>
+<h3>卖出限额</h3>
+<p>以指定价格或高于指定价格出售金融工具的指令</p>
+<h3>卖出止损</h3>
+<p>以指定价格或低于指定价格卖出一种金融工具的指令</p>
+<h3>情绪</h3>
+<p>情绪是指围绕特定金融工具、市场或经济的普遍且往往是无形的感觉</p>
+<h3>空仓/卖出</h3>
+<p>出售金融工具</p>
+<h3>信号</h3>
+<p>信号是交易时指示买入或卖出位置的术语。</p>
+<h3>简单移动平均线 (SMA)</h3>
+<p>简单移动平均线表示资产在一定时期内的平均价格</p>
+<h3>斯派克</h3>
+<p>尖峰是价格走势中相对较大的正向或负向波动，虽然持续时间较短。</p>
+<h3>即期汇率</h3>
+<p>在外汇交易中，即期汇率是买入或卖出特定货币对的当前汇率。</p>
+<h3>传播</h3>
+<p>出价和报价之间的差额</p>
+<h3>随机振荡器</h3>
+<p>是技术分析中用于跟踪看涨和看跌背离以及超卖和超买情况的指标</p>
+<h3>库存</h3>
+<p>股票又称股份或股本，是一种可交易的证券，它赋予购买者对公司一部分股份的所有权</p>
+<h3>止损</h3>
+<p>在指定价格平仓以限制损失的指令</p>
+<h3>支持级别</h3>
+<p>支撑位是市场发现的难以击穿的底线水平</p>
+<h3>交换</h3>
+<p>隔夜转仓时支付或赚取的利息</p>
+<h3>波段交易</h3>
+<p>波段交易是一种相对短期的投资风格，试图利用可能持续数天的短期趋势。</p>
+<h3>瑞士</h3>
+<p>Swissy 是瑞士法郎 (CHF) 的市场昵称</p>
+<h3>获利</h3>
+<p>在给定价格平仓以实现利润的指令</p>
+<h3>技术分析</h3>
+<p>观察图表、分析形态和趋势以预测未来价格走势的艺术。由于技术分析需要大量查看图表，因此使用技术分析的交易者通常被称为 "图表分析师"。</p>
+<h3>贸易平衡</h3>
+<p>跟踪货物和服务进出口价值差额月度变化的经济指标</p>
+<h3>跟踪止损</h3>
+<p>跟踪止损是动态止损订单，可对相关价格的变化做出反应</p>
+<h3>趋势</h3>
+<p>趋势是指某一资产或市场的主导走向</p>
+<h3>趋势线</h3>
+<p>在上升趋势下方和下降趋势上方绘制趋势线，以标记各自的支撑位和阻力位</p>
+<h3>可变货币</h3>
+<p>价格波动的货币。例如，美元是欧元兑美元货币对中的可变货币</p>
+<h3>波动性</h3>
+<p>波动率是衡量任何给定时间内价格变化快慢的指标。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why is it that CFD Futures charts on MT4 only go back a short period of time?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/why-is-it-that-cfd-futures-charts-on-mt4-only-go-back-a-short-period-of-time/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:27:04 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=410</guid>
+
+					<description><![CDATA[鉴于差价合约期货合约按月或按季度到期，您只能回溯查看当前差价合约符号从开始交易时起的价格变动历史。]]></description>
+										<content:encoded><![CDATA[<p>鉴于差价合约期货合约按月或按季度到期，您只能回溯查看当前差价合约符号从开始交易时起的价格变动历史。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why was my Take Profit not executed?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/why-was-my-take-profit-not-executed/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:26:35 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=408</guid>
+
+					<description><![CDATA[A Take Profit is usually not executed for two possible reasons: 1. When there is not enough liquidity in the market to fill your order. As you may already know, a Take Profit is a Limit Order and by nature it cannot be executed at a worse price. However, when the market is extremely volatile [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>通常不执行止盈有两个可能的原因：</p>
+<p><strong>1.当市场上没有足够的流动性来满足您的订单时。</strong></p>
+<p>您可能已经知道，止盈是一种限价订单，其性质决定了它不能以更差的价格执行。</p>
+<p>但是，当市场剧烈波动或/和执行时流动性不足时，您的订单有可能被部分执行或根本不执行。</p>
+<p>这种情况很少见，因为它主要涉及大额交易，而且发生在流动性差的时候。</p>
+<p>不过，如果市场情况异常，也有可能影响较小的交易。</p>
+<p><strong>2.市场尚未达到您的止盈水平（尽管您可以在图表上看到价格）。</strong></p>
+<p>在这种情况下，您的订单必须是卖出订单。</p>
+<p>卖出订单以买入价打开，以卖出价关闭。</p>
+<p>不过，也有可能您可以在图表上看到您的 TP 水平，但当时的 ASK 价格更高。</p>
+<p>要找到 ASK 价格，必须加上当时存在的价差，但在任何情况下，ASK 价格都会高于 BID 价格。</p>
+<p>根据您在图表上看到的情况确定 ASK 价格的简单方法是加上平均差价。这样就能知道 ASK 价格是否达到了您的 TP。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why was my Buy Limit Order not executed?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/why-was-my-buy-limit-order-not-executed/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:26:03 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=406</guid>
+
+					<description><![CDATA[The most obvious reason would be the Spread. As you may already know, Buy Orders open on the ASK price while Sell Orders open on the BID price. What you see on the Chart, is the BID price and even though your Buy Limit Price might be visible on the chart, it doesn’t necessarily mean [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>最明显的原因就是 "价差"。</p>
+<p>您可能已经知道，买入订单以 ASK 价格打开，而卖出订单以 BID 价格打开。</p>
+<p>您在图表上看到的是买入价，即使您的买入限价可以在图表上看到，也不一定意味着卖出价也达到了这个水平。</p>
+<p>要找到 ASK 价格，必须加上当时存在的价差，但在任何情况下，ASK 价格都会高于 BID 价格。</p>
+<p>根据您在图表上看到的情况确定 ASK 价格的简单方法是加上平均价差。这将显示 ASK 价格是否达到您的买入限价水平。</p>
+<p>您可以在这里找到我们的平均价差。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why was my swap charged higher than the daily rate shown on the website?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/why-was-my-swap-charged-higher-than-the-daily-rate-shown-on-the-website/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:25:37 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=404</guid>
+
+					<description><![CDATA[A Swap is a fee for keeping a position overnight. It represents the difference in credit interest rates for currencies used in trades, therefore Swap rates may vary from time to time depending on the rate. The triple Swap, or 3-day Swap occurs on Wednesdays, because most instruments need two business days (T+2) to be [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>掉期是一种隔夜持仓费用。它代表了交易中使用的货币的信贷利率差，因此掉期利率可能会因利率的不同而时常变化。</p>
+<p>三重掉期或 3 天掉期发生在周三，因为大多数工具需要两个工作日（T+2）才能结算（完成所有金融交易）。</p>
+<p>如果您将周三的头寸转至周四，掉期利率也会考虑将头寸转至周末的情况，因此会出现三倍利率。</p>
+<p>您可以查看每种工具的掉期计算方法、 <a href="https://www.OneRoyal.com/en/markets/instrument/EURUSD">这里</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How do I calculate pip profit &#038; loss?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-do-i-calculate-pip-profit-loss/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:24:56 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=402</guid>
+
+					<description><![CDATA[Every pip movement &#8211; whether up or down &#8211; will result in a profit or loss (P&#38;L) &#8211; depending on the direction of your trade. P&#38;L per pip is calculated based on the counter currency since you&#8217;re always trading your base currency against it. If you&#8217;re buying EUR against the USD, any profit or loss [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>每一个点的变动--无论是向上还是向下--都会导致利润或亏损（P&amp;L）--这取决于您的交易方向。每个点的损益都是根据交易货币计算的，因为您总是在用您的基础货币进行交易。</p>
+<p>如果您买入的是欧元兑美元，那么交易中的任何盈亏都将基于欧元兑美元的兑换率。因此，这笔交易的损益会实时转换为美元。点数的损益总是基于交易规模/交易量和点数的大小。</p>
+<p><em>让我们举个例子：</em></p>
+<p>点数盈亏 = 交易量 x 点数大小</p>
+<p>因此，在计算欧元兑美元时：1 点 = 100,000 x 0.0001 = 10 美元</p>
+<p>这意味着，如果您的交易量为 100,000 欧元，那么价格每上涨或下跌一个点，就会带来 10 美元的利润或损失。</p>
+<p>查看我们的 <a href="https://OneRoyal.academy/calculators">外汇交易计算器</a> 更多信息</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How is margin level calculated?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-is-margin-level-calculated/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:23:54 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=400</guid>
+
+					<description><![CDATA[The Margin Level is calculated as follows: Margin Level = (Equity / Margin) x 100% When an account reaches or drops below a certain level, it gets stopped out.]]></description>
+										<content:encoded><![CDATA[<p>保证金水平的计算方法如下</p>
+<p><strong>保证金水平 = (净值/保证金) x 100%</strong></p>
+<p>当账户达到或低于某一水平时，就会被止损。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

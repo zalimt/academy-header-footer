@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Safety &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/pl/category/faqs/safety/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/pl</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 17:24:03 +0000</lastbuilddate>
+	<language>pl-PL</language>
+	<sy:updateperiod>
+	co godzinę	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Safety &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/pl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://www.oneroyal.academy/pl/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[Aby przyspieszyć proces weryfikacji konta, zalecamy zmianę opcji weryfikacji na POI i Selfie. Aby to zrobić, zaloguj się do Portalu Klienta i przejdź do Profil-&gt;Poproś o weryfikację, jak pokazano poniżej, aby przełączyć się z Weryfikacji klasycznej na Weryfikację inteligentną. Aby zweryfikować [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby przyspieszyć proces weryfikacji konta, zalecamy zmianę opcji weryfikacji na POI i Selfie.</p>
+<p>W tym celu należy zalogować się do Portalu Klienta i przejść do sekcji <strong>Profil</strong>-&gt;<strong>Wniosek o weryfikację</strong> jak pokazano poniżej, aby przełączyć się z <strong>Weryfikacja klasyczna</strong> do <strong>Inteligentna weryfikacja</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>Aby zweryfikować swoje konto, wystarczy przesłać zdjęcie dowodu osobistego, prawa jazdy lub paszportu, a także selfie (zdjęcie siebie), aby system weryfikacji mógł szybko zatwierdzić konto.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://www.oneroyal.academy/pl/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[Aby zresetować hasło do portalu klienta, przejdź do strony logowania i kliknij opcję Zapomniałem hasła. Wprowadź swój adres e-mail i kliknij Kontynuuj. Otrzymasz wiadomość e-mail z numerem PIN do zresetowania hasła. Wprowadź kod PIN i kliknij Kontynuuj. Teraz wprowadź dwukrotnie nowe hasło i kliknij Kontynuuj, aby [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby zresetować hasło do portalu klienta, przejdź do sekcji <strong>strona logowania</strong> i kliknij <strong>Nie pamiętam hasła</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>Wprowadź swój <strong>adres e-mail</strong> i kliknij <strong>Kontynuuj</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>Otrzymasz wiadomość e-mail z numerem PIN do zresetowania hasła. <strong>Wprowadź kod PIN</strong> i kliknij <strong>Kontynuuj</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>Teraz <strong>wprowadź nowe hasło dwukrotnie</strong> i kliknij <strong>Kontynuuj</strong> aby zakończyć proces.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>Prosimy o sprawdzenie folderu spam/śmieci na wypadek, gdyby wiadomość została tam wysłana przez pomyłkę.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Enable 2FA</title>
+		<link>https://www.oneroyal.academy/pl/faqs/safety/how-to-enable-2fa/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:40:40 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1623</guid>
+
+					<description><![CDATA[In order to add Two-Factor Authentication (2FA) to your account, please take the following steps: Download Google Authenticator If you do not have the Google Authenticator app installed, please download and install it from the appropriate link for your device: Google Play Apple Store Once installed, you can proceed with the steps outlined below to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Aby dodać uwierzytelnianie dwuskładnikowe (2FA) do swojego konta, wykonaj następujące kroki:</p>
+<h2>Pobierz Google Authenticator</h2>
+<p>Jeśli nie masz zainstalowanej aplikacji Google Authenticator, pobierz i zainstaluj ją z odpowiedniego łącza dla swojego urządzenia:<br />
+<a href="http://url9213.OneRoyal.com/ls/click?upn=u001.uKW29bND-2BNyi7gQhDOp0QosHKtOigjCNSzCbc9CGdz6lpKlq-2FRfpiDCDu8mKYWhsWfwKcNT-2F8y-2BCN2eqNzEstMPm-2BXMS16bBcY8i6hmxsqKKDsCIbSQGD5XIlgkX9yrfBJ0hj5p5WtvMy5jOZV5S4DpMDCHAAqIeJhjOlI2OSqn8Pw8XzvTPm2qLljrarLZ69gg-2FVDScYKnOZxQ1Ea0vJO4TFC5E7KJbQGwRHFPiTmc-3DcZFa_3g-2Fv1PlNF6j9pTo14QqJqLrOEyLgylMguwzjgq7gvNJW7aBncZdXsVaUwI-2Fxy-2B7UK0650wWjuueYrQvIcr8puOEUU93-2Fvyjj9zOQfLCAif9ROeHWGwokDVT1t0-2F1Cv1nNq5WMGYqMmbPQISpj3fuA-2BY-2FDNUkjLlSW21QOHBHZEJOVDXMyQs6NBdTdpVTJjXgOe5u2ldJDBua4hviT2NgIwEIAKQbD-2B6ujp99K-2F8KozWMfLOy-2F9p2-2Brh0IBknsAzz" target="_blank" rel="noopener">Google Play</a><br />
+<a href="http://url9213.OneRoyal.com/ls/click?upn=u001.uKW29bND-2BNyi7gQhDOp0QsH9Wp2snvkdf6H7KaBHook1gwXKEddc8v4rRXoNKldOumfS-2FusY-2Buhpzd9qP5LKaRE5cA88h-2Biliay5Z0MlbmgbJsaxQZ-2BTrl6IKk84sBtj5n4C-2BvhJN5B27EpW90-2BhEgE5CaEkfU6Tvv-2BZEq3bBfG1lq6V2gmoLgpS0b-2BV9BSbZixO_3g-2Fv1PlNF6j9pTo14QqJqLrOEyLgylMguwzjgq7gvNJW7aBncZdXsVaUwI-2Fxy-2B7UK0650wWjuueYrQvIcr8puPU6LN-2BHIN-2Bls3YUSeGzDjJXuAI-2BKYMjzZgHoVDLXq1UBChmH-2FKLZkvBEPWyP3shctL9HUro3Y8VDliBwv1WgN0akDcx9mpvrw1-2BCifi8Y1gGDnh1axqbxa3ZFKGq2-2FL6Cs09wrH8r46cCldspMOZFMMJMetMGDgjK1IirmzGfCN" target="_blank" rel="noopener">Apple Store</a></p>
+<p>Po zainstalowaniu możesz wykonać kroki opisane poniżej, aby skonfigurować uwierzytelnianie dwuskładnikowe.</p>
+<h3>Krok 1: Zaloguj się do swojego konta OneRoyal</h3>
+<p>Po zalogowaniu się na swoje konto, przejdź do lewej strony ekranu i kliknij przycisk <strong>Profil</strong> a następnie <strong>Uwierzytelnianie dwuskładnikowe</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-01.png" width="949" height="520" /></p>
+<h3>Krok 2: Włącz uwierzytelnianie dwuskładnikowe</h3>
+<p>Następnie kliknij przycisk oznaczony <strong>Włącz uwierzytelnianie dwuskładnikowe za pomocą Google Authenticator.</strong><br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-02.png" width="946" height="584" /></p>
+<h3>Krok 3: Zeskanuj kod QR</h3>
+<p>Otwórz aplikację Google Authenticator na swoim urządzeniu mobilnym. Za jej pomocą zeskanuj kod QR wyświetlony na ekranie.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-03.png" width="946" height="365" /></p>
+<h3>Krok 4: Wprowadź kod weryfikacyjny</h3>
+<p>Po zeskanowaniu kodu QR w aplikacji Google Authenticator pojawi się 6-cyfrowy kod. Wprowadź ten kod w wyznaczonym polu na stronie konta OneRoyal.</p>
+<h3>Krok 5: Aktywacja 2FA</h3>
+<p>Kliknij przycisk <strong>Włącz</strong> aby zakończyć proces.</p>
+<h3>Krok 6: Potwierdzenie</h3>
+<p>Zobaczysz potwierdzenie, że 2FA jest teraz włączone na Twoim koncie.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-04.png" width="879" height="425" /></p>
+<h3>Krok 7: Tworzenie kopii zapasowych kodów</h3>
+<p>Dla dodatkowego bezpieczeństwa, jeśli kiedykolwiek utracisz dostęp do aplikacji Google Authenticator, możesz wygenerować kody zapasowe. Wystarczy kliknąć przycisk podany na stronie 2FA, aby utworzyć i bezpiecznie przechowywać te kody.</p>
+<h3>Krok 8: Logowanie przy użyciu 2FA</h3>
+<p>Następnym razem, gdy zalogujesz się na swoje konto OneRoyal, zostaniesz poproszony o wprowadzenie kodu wygenerowanego przez aplikację 2FA. Wystarczy otworzyć aplikację Google Authenticator, pobrać kod i wprowadzić go na ekranie logowania, a następnie nacisnąć przycisk <strong>Kontynuuj</strong>. Dla dodatkowej wygody można sprawdzić <strong>Zaufaj temu komputerowi</strong> aby uniknąć wprowadzania kodu za każdym razem, gdy logujesz się z zaufanego urządzenia.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-05.png" width="598" height="373" /><br />
+Postępując zgodnie z tymi krokami, znacznie zwiększysz bezpieczeństwo swojego konta.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Are my personal details secure with you?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/are-my-personal-details-secure-with-you/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:03:08 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=368</guid>
+
+					<description><![CDATA[OneRoyal takes serious precautionary measures to ensure that your personal details are held in absolute confidence. Your passwords are encrypted and your personal details are stored on secure servers and cannot be accessed by anyone, with the exception of a very small number of authorized members of staff.]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal podejmuje poważne środki ostrożności, aby zapewnić, że dane osobowe użytkownika są przechowywane w absolutnej poufności.</p>
+<p>Hasła użytkowników są szyfrowane, a dane osobowe są przechowywane na bezpiecznych serwerach i nikt nie może uzyskać do nich dostępu, z wyjątkiem bardzo niewielkiej liczby upoważnionych członków personelu.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Can I lose more funds than I deposited?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/can-i-lose-more-funds-than-i-deposited/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:02:46 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=366</guid>
+
+					<description><![CDATA[No, here at OneRoyal one only risks the funds deposited into the trading account. If the account goes into negative territory, OneRoyal will zero-out the balance. This action is called Negative Balance Protection and is offered to all OneRoyal retail clients. *The above NBP offering is subject to Terms and Conditions and should never be [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Nie, w OneRoyal ryzykuje się tylko środki zdeponowane na koncie handlowym. Jeśli konto osiągnie wartość ujemną, OneRoyal wyzeruje saldo.</p>
+<p>To działanie jest nazywane <strong>Ochrona przed ujemnym saldem</strong> i jest oferowana wszystkim klientom detalicznym OneRoyal.</p>
+<p>*<em>Powyższa oferta NBP podlega Regulaminowi i nie powinna być nadużywana.</em><br />
+<em>Więcej informacji można znaleźć w naszym Regulaminie.</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

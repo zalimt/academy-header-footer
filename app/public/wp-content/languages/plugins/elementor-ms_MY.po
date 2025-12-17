@@ -1,0 +1,4517 @@
+# Translation of Plugins - Elementor Website Builder &#8211; More Than Just a Page Builder - Stable (latest release) in Malay
+# This file is distributed under the same license as the Plugins - Elementor Website Builder &#8211; More Than Just a Page Builder - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-12-04 13:20:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ms\n"
+"Project-Id-Version: Plugins - Elementor Website Builder &#8211; More Than Just a Page Builder - Stable (latest release)\n"
+
+#: includes/controls/groups/background.php:645
+msgid "Duration"
+msgstr "Durasi"
+
+#: includes/widgets/divider.php:340 modules/shapes/module.php:46
+msgid "Line"
+msgstr "Garisan"
+
+#: includes/widgets/image-gallery.php:44 includes/widgets/image-gallery.php:130
+msgid "Basic Gallery"
+msgstr "Galeri Asas"
+
+#: includes/widgets/divider.php:310
+msgctxt "Shapes"
+msgid "X"
+msgstr "X"
+
+#: includes/widgets/divider.php:667
+msgid "Amount"
+msgstr "Jumlah"
+
+#: includes/widgets/divider.php:496
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:21
+msgid "Add Element"
+msgstr "Tambah Elemen"
+
+#: includes/frontend.php:1416 assets/js/app.js:7115 assets/js/app.js:8795
+#: assets/js/app.js:9738
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1686
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1737
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2017
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2294
+msgid "Next"
+msgstr "Seterusnya"
+
+#: core/document-types/post.php:51
+msgid "Post"
+msgstr "Kiriman"
+
+#: includes/frontend.php:1415 assets/js/app.js:7988 assets/js/app.js:8782
+#: assets/js/app.js:9731
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: includes/controls/groups/background.php:754
+msgid "Out"
+msgstr "Keluar"
+
+#: includes/controls/groups/background.php:753
+msgid "In"
+msgstr "Masuk"
+
+#: includes/settings/tools.php:386
+msgid "Reinstall"
+msgstr "Pasang semula"
+
+#. translators: %s: Path to .htaccess file.
+#: core/debug/classes/htaccess.php:31
+msgid "File Path: %s"
+msgstr "Laluan Fail: %s"
+
+#: includes/controls/media.php:283 includes/controls/media.php:285
+#: assets/js/editor.js:8112
+#: assets/js/packages/editor-controls/editor-controls.js:8
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:4
+#: assets/js/packages/editor-controls/editor-controls.strings.js:27
+msgid "Upload"
+msgstr "Muat Naik"
+
+#: core/editor/editor.php:210
+msgid "Document not found."
+msgstr "Dokumen tidak dijumpai."
+
+#: includes/controls/media.php:192
+msgid "Choose Video"
+msgstr "Pilih Video"
+
+#: includes/managers/icons.php:248
+msgid "All Icons"
+msgstr "Semua Ikon"
+
+#: includes/managers/icons.php:156
+msgid "Font Awesome - Brands"
+msgstr "Font Awesome - Jenama"
+
+#: includes/managers/icons.php:144
+msgid "Font Awesome - Solid"
+msgstr "Font Awesome - Solid"
+
+#: includes/managers/icons.php:132
+msgid "Font Awesome - Regular"
+msgstr "Font Awesome - Biasa"
+
+#: includes/admin-templates/beta-tester.php:37 assets/js/beta-tester.js:64
+msgid "Sign Up"
+msgstr "Daftar"
+
+#: includes/admin-templates/beta-tester.php:32
+msgid "Your Email"
+msgstr "Emel anda"
+
+#: includes/admin-templates/beta-tester.php:29
+msgid "Get Beta Updates"
+msgstr "Dapatkan Kemas Kini Beta"
+
+#: core/experiments/manager.php:664 includes/base/widget-base.php:1019
+msgid "Deprecated"
+msgstr "Digugurkan"
+
+#: includes/template-library/sources/local.php:618
+msgid "Template not exist."
+msgstr "Templat tidak wujud."
+
+#: includes/controls/icons.php:91 includes/controls/icons.php:112
+#: includes/controls/icons.php:198
+msgid "Upload SVG"
+msgstr "Muat naik SVG"
+
+#: includes/controls/icons.php:90 includes/controls/icons.php:116
+#: includes/controls/icons.php:202 assets/js/editor.js:8696
+msgid "Icon Library"
+msgstr "Pustaka Ikon"
+
+#: includes/managers/icons.php:551
+msgid "Hurray! The upgrade process to Font Awesome 5 was completed successfully."
+msgstr "Hurray! Proses peningkatan ke Font Awesome 5 telah berjaya diselesaikan."
+
+#: includes/managers/icons.php:505
+msgid "Upgrade To Font Awesome 5"
+msgstr "Naik Taraf Ke Font Awesome 5"
+
+#: includes/managers/icons.php:479 includes/managers/icons.php:483
+#: includes/managers/icons.php:498
+msgid "Font Awesome Upgrade"
+msgstr "Naik Taraf Font Awesome"
+
+#: core/kits/views/panel.php:12 includes/editor-templates/panel.php:30
+#: includes/editor-templates/panel.php:183
+msgid "Need Help"
+msgstr "Perlukan Bantuan"
+
+#: includes/elements/container.php:548 includes/elements/section.php:453
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:89
+msgid "Hidden"
+msgstr "Tersembunyi"
+
+#: includes/elements/container.php:543 includes/elements/section.php:448
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:91
+msgid "Overflow"
+msgstr "Limpahan"
+
+#: includes/settings/admin-menu-items/get-help-menu-item.php:23
+msgid "Get Help"
+msgstr "Dapatkan Bantuan"
+
+#: includes/elements/container.php:1511 includes/widgets/common-base.php:432
+msgid "Please note!"
+msgstr "Sila ambil perhatian!"
+
+#: includes/settings/controls.php:236
+msgid "Super Admin"
+msgstr "Pentadbir Super"
+
+#: includes/controls/groups/flex-container.php:117
+#: includes/controls/groups/flex-container.php:230
+#: includes/controls/groups/grid-container.php:212
+#: includes/controls/groups/grid-container.php:252
+#: includes/elements/column.php:193 includes/elements/column.php:221
+#: includes/elements/section.php:430
+msgid "Space Evenly"
+msgstr "Ruang Sekalipun"
+
+#: includes/controls/groups/flex-container.php:113
+#: includes/controls/groups/flex-container.php:226
+#: includes/controls/groups/grid-container.php:208
+#: includes/controls/groups/grid-container.php:248
+#: includes/elements/column.php:192 includes/elements/column.php:220
+#: includes/elements/section.php:429
+msgid "Space Around"
+msgstr "Ruang Sekitar"
+
+#: modules/safe-mode/module.php:269
+msgid "Still experiencing issues?"
+msgstr "Masih mengalami masalah?"
+
+#: modules/safe-mode/module.php:253
+msgid "Editor successfully loaded?"
+msgstr "Penyunting berjaya dimuatkan?"
+
+#: includes/controls/media.php:198
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:387
+msgid "Choose File"
+msgstr "Pilih Fail"
+
+#: includes/template-library/sources/local.php:1455
+msgctxt "Template Library"
+msgid "Filter by category"
+msgstr "Tapis mengikut kategori"
+
+#: includes/template-library/sources/local.php:323
+msgctxt "Template Library"
+msgid "All Categories"
+msgstr "Semua Kategori"
+
+#: modules/promotions/admin-menu-items/popups-promotion-item.php:18
+msgid "Get Popup Builder"
+msgstr "Dapatkan Pembina Timbul"
+
+#: includes/template-library/sources/local.php:1733
+#: modules/promotions/admin-menu-items/popups-promotion-item.php:41
+#: modules/promotions/admin-menu-items/popups-promotion-item.php:45
+#: assets/js/app.js:10343
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:2219
+msgid "Popups"
+msgstr "Timbul"
+
+#: app/admin-menu-items/theme-builder-menu-item.php:22
+#: app/modules/site-editor/module.php:31
+#: core/common/modules/finder/categories/general.php:72
+#: includes/template-library/sources/local.php:1732
+#: assets/js/app-packages.js:5890 assets/js/editor.js:49479
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:7
+msgid "Theme Builder"
+msgstr "Pembina Tema"
+
+#: includes/template-library/sources/local.php:322
+msgctxt "Template Library"
+msgid "Category"
+msgstr "Kategori"
+
+#: includes/template-library/sources/local.php:321
+msgctxt "Template Library"
+msgid "Categories"
+msgstr "Kategori"
+
+#: core/admin/menu/main.php:34 core/admin/menu/main.php:35
+#: includes/template-library/sources/local.php:239
+msgctxt "Template Library"
+msgid "Templates"
+msgstr "Templat"
+
+#: includes/widgets/google-maps.php:154
+#: modules/floating-buttons/base/widget-contact-button-base.php:396
+#: modules/floating-buttons/base/widget-contact-button-base.php:956
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:500
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:750
+msgid "Location"
+msgstr "Lokasi"
+
+#: includes/widgets/image-gallery.php:263
+msgid "Order By"
+msgstr "Atur Oleh"
+
+#: includes/widgets/read-more.php:124
+msgid "Read More Text"
+msgstr "Baca Lagi Teks"
+
+#. translators: %s: Current post name.
+#: includes/frontend.php:1551
+msgid "Continue reading %s"
+msgstr "Teruskan membaca %s"
+
+#: includes/frontend.php:1544
+msgid "(more&hellip;)"
+msgstr "(more&hellip;)"
+
+#: includes/widgets/read-more.php:95
+msgid "Continue reading"
+msgstr "Terus membaca"
+
+#: includes/widgets/read-more.php:40 includes/widgets/read-more.php:91
+msgid "Read More"
+msgstr "Baca Lebih Lanjut"
+
+#: includes/widgets/video.php:223
+msgid "External URL"
+msgstr "URL Luaran"
+
+#: modules/safe-mode/module.php:354
+msgid "Enable Safe Mode"
+msgstr "Dayakan Mod Selamat"
+
+#: modules/safe-mode/module.php:352 modules/safe-mode/module.php:364
+msgid "Can't Edit?"
+msgstr "Tidak Boleh Sunting?"
+
+#: modules/safe-mode/module.php:246 modules/safe-mode/module.php:476
+msgid "Disable Safe Mode"
+msgstr "Lumpuhkan Mod Selamat"
+
+#: modules/safe-mode/module.php:244
+msgid "Safe Mode ON"
+msgstr "Mod Selamat HIDUP"
+
+#: modules/safe-mode/module.php:102
+msgid "Cannot enable Safe Mode"
+msgstr "Tidak dapat mengaktifkan Mod Selamat"
+
+#: modules/safe-mode/module.php:42
+msgid "Safe Mode"
+msgstr "Mod Selamat"
+
+#: modules/library/documents/not-supported.php:56
+msgid "Not Supported"
+msgstr "Tidak Disokong"
+
+#: core/common/modules/finder/categories/site.php:82
+msgid "Users"
+msgstr "Pengguna"
+
+#: core/common/modules/finder/categories/site.php:76 assets/js/app.js:10846
+msgid "Plugins"
+msgstr "Pemalam"
+
+#: includes/widgets/video.php:495
+msgid "Any Video"
+msgstr "Mana-mana Video"
+
+#: includes/widgets/video.php:494
+msgid "Current Video Channel"
+msgstr "Saluran Video Semasa"
+
+#: includes/widgets/rating.php:147 includes/widgets/star-rating.php:140
+msgid "Rating Scale"
+msgstr "Skala Penilaian"
+
+#: core/common/modules/connect/apps/base-app.php:87
+msgid "Disconnect"
+msgstr "Putus"
+
+#: core/common/modules/connect/apps/base-app.php:232
+msgid "Disconnected successfully."
+msgstr "Berjaya Diputuskan."
+
+#: core/common/modules/connect/apps/base-app.php:220 assets/js/editor.js:11951
+#: assets/js/editor.js:12016 assets/js/editor.js:12998
+msgid "Connected successfully."
+msgstr "Berjaya Disambungkan."
+
+#: core/common/modules/connect/apps/connect.php:11
+#: core/common/modules/connect/connect-menu-item.php:24
+#: core/common/modules/connect/connect-menu-item.php:28
+#: includes/editor-templates/templates.php:521
+#: modules/cloud-library/module.php:125 assets/js/ai-admin.js:1072
+#: assets/js/ai-admin.js:6399 assets/js/ai-gutenberg.js:2840
+#: assets/js/ai-gutenberg.js:8247 assets/js/ai-layout.js:770
+#: assets/js/ai-layout.js:2492 assets/js/ai-media-library.js:2701
+#: assets/js/ai-media-library.js:8028 assets/js/ai-unify-product-images.js:2701
+#: assets/js/ai-unify-product-images.js:8028 assets/js/ai.js:3486
+#: assets/js/ai.js:9401 assets/js/ai.js:9493 assets/js/editor.js:11901
+msgid "Connect"
+msgstr "Sambung"
+
+#: includes/widgets/image.php:163 includes/widgets/image.php:175
+msgid "Custom Caption"
+msgstr "Sari Kata Tersuai"
+
+#: includes/widgets/image-gallery.php:175 includes/widgets/image.php:162
+msgid "Attachment Caption"
+msgstr "Sari Kata Lampiran"
+
+#: core/base/document.php:1994
+msgid "Future"
+msgstr "Masa depan"
+
+#: includes/editor-templates/hotkeys.php:208
+msgid "Quit"
+msgstr "Berhenti"
+
+#: includes/editor-templates/hotkeys.php:200 assets/js/editor.js:7421
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:16
+msgid "Keyboard Shortcuts"
+msgstr "Pintasan Papan Kekunci"
+
+#: includes/editor-templates/hotkeys.php:107
+msgid "Show / Hide Panel"
+msgstr "Tunjuk / Sembunyikan Panel"
+
+#: includes/editor-templates/hotkeys.php:167
+msgid "Go To"
+msgstr "Pergi Ke"
+
+#: includes/editor-templates/hotkeys.php:32 assets/js/ai-admin.js:12614
+#: assets/js/ai-admin.js:13703 assets/js/ai-gutenberg.js:14462
+#: assets/js/ai-gutenberg.js:15551 assets/js/ai-media-library.js:14243
+#: assets/js/ai-media-library.js:15332
+#: assets/js/ai-unify-product-images.js:14243
+#: assets/js/ai-unify-product-images.js:15332 assets/js/ai.js:15708
+#: assets/js/ai.js:16797
+msgid "Redo"
+msgstr "Buat semula"
+
+#: includes/editor-templates/hotkeys.php:24 assets/js/ai-admin.js:12603
+#: assets/js/ai-admin.js:13692 assets/js/ai-gutenberg.js:14451
+#: assets/js/ai-gutenberg.js:15540 assets/js/ai-media-library.js:14232
+#: assets/js/ai-media-library.js:15321
+#: assets/js/ai-unify-product-images.js:14232
+#: assets/js/ai-unify-product-images.js:15321 assets/js/ai.js:15697
+#: assets/js/ai.js:16786 assets/js/editor.js:11555
+#: assets/js/kit-elements-defaults-editor.js:232
+msgid "Undo"
+msgstr "Kembali ke asal"
+
+#: core/common/modules/finder/template.php:13
+msgid "Type to find anything in Elementor"
+msgstr "Tulis untuk cari apa sahaja di dalam Elementor"
+
+#: includes/editor-templates/hotkeys.php:99 assets/js/admin-top-bar.js:189
+#: assets/js/common.js:4651 assets/js/editor.js:40488
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:18
+msgid "Finder"
+msgstr "Pencari"
+
+#: core/common/modules/finder/categories/site.php:70
+msgid "Customizer"
+msgstr "Penyesuai"
+
+#: core/common/modules/finder/categories/site.php:58
+msgid "Menus"
+msgstr "Menu"
+
+#: core/common/modules/finder/categories/site.php:52
+msgid "Dashboard"
+msgstr "Papan Pemuka"
+
+#: core/common/modules/finder/categories/site.php:46
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:12
+msgid "Homepage"
+msgstr "Laman hadapan"
+
+#: core/common/modules/finder/categories/create.php:27
+#: assets/js/editor.js:10957 assets/js/editor.js:48077
+msgid "Create"
+msgstr "Cipta"
+
+#: includes/widgets/rating.php:122 includes/widgets/star-rating.php:390
+msgid "Unmarked Color"
+msgstr "Warna Tidak Ditandakan"
+
+#: includes/widgets/star-rating.php:319
+msgid "Stars"
+msgstr "Bintang"
+
+#: includes/widgets/star-rating.php:192
+msgid "Outline"
+msgstr "Garisan luar"
+
+#: includes/widgets/star-rating.php:184
+msgid "Unmarked Style"
+msgstr "Gaya Tidak Ditandakan"
+
+#: includes/widgets/rating.php:22 includes/widgets/rating.php:140
+#: includes/widgets/rating.php:164 includes/widgets/star-rating.php:153
+msgid "Rating"
+msgstr "Penilaian"
+
+#: includes/widgets/star-rating.php:45 includes/widgets/star-rating.php:122
+msgid "Star Rating"
+msgstr "Penilaian Bintang"
+
+#: includes/widgets/video.php:597
+msgid "Poster"
+msgstr "Pengirim"
+
+#: core/admin/admin-notices.php:285
+msgid "Hide Notification"
+msgstr "Sembunyikan Pemberitahuan"
+
+#: core/admin/admin-notices.php:279
+msgid "Happy To Help"
+msgstr "Gembira Untuk Membantu"
+
+#: core/admin/admin-notices.php:275
+msgid "Congrats!"
+msgstr "Tahniah!"
+
+#: includes/widgets/video.php:159 includes/widgets/video.php:184
+#: includes/widgets/video.php:208 includes/widgets/video.php:268
+msgid "Enter your URL"
+msgstr "Masukkan URL Anda"
+
+#: includes/widgets/inner-section.php:35 assets/js/editor.js:30094
+msgid "Inner Section"
+msgstr "Bahagian Dalaman"
+
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:36
+msgid "Create Your First Page"
+msgstr "Cipta Halaman Pertama Anda"
+
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:23
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:27
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:52
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:795
+msgid "Getting Started"
+msgstr "Bermula"
+
+#: includes/editor-templates/navigator.php:102
+msgid "Easy Navigation is Here!"
+msgstr "Navigasi Mudah di Sini!"
+
+#: includes/editor-templates/navigator.php:97
+msgid "Empty"
+msgstr "Kosong"
+
+#: includes/editor-templates/library-layout.php:13
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:55
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:56
+#: modules/announcements/module.php:124 assets/js/app-packages.js:2837
+#: assets/js/app.js:3271
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1271
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1490
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1582
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1834
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2008
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2329
+msgid "Skip"
+msgstr "Langkau"
+
+#: includes/widgets/video.php:457
+msgid "Lazy Load"
+msgstr "Muatkan Malasan"
+
+#: includes/widgets/accordion.php:171 includes/widgets/accordion.php:175
+#: includes/widgets/icon-box.php:186 includes/widgets/image-box.php:161
+#: includes/widgets/tabs.php:170 includes/widgets/tabs.php:174
+#: includes/widgets/testimonial.php:124 includes/widgets/text-editor.php:142
+#: includes/widgets/toggle.php:174 includes/widgets/toggle.php:178
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
+msgstr "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
+
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:61
+msgid "Welcome to Elementor"
+msgstr "Selamat datang ke Elementor"
+
+#: includes/settings/admin-menu-items/getting-started-menu-item.php:39
+msgid "Create Your First Post"
+msgstr "Cipta Kiriman Pertama Anda"
+
+#: core/kits/documents/tabs/settings-lightbox.php:76 includes/frontend.php:1412
+#: includes/widgets/google-maps.php:174 assets/js/ai-admin.js:10240
+#: assets/js/ai-admin.js:10243 assets/js/ai-gutenberg.js:12088
+#: assets/js/ai-gutenberg.js:12091 assets/js/ai-media-library.js:11869
+#: assets/js/ai-media-library.js:11872
+#: assets/js/ai-unify-product-images.js:11869
+#: assets/js/ai-unify-product-images.js:11872 assets/js/ai.js:13334
+#: assets/js/ai.js:13337
+msgid "Zoom"
+msgstr "Zum"
+
+#: core/document-types/page-base.php:47
+msgid "Single"
+msgstr "Tunggal"
+
+#: includes/widgets/video.php:429
+msgid "Logo"
+msgstr "Logo"
+
+#: includes/widgets/video.php:402
+msgid "Video Info"
+msgstr "Info Video"
+
+#: includes/managers/elements.php:317
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: app/modules/site-editor/module.php:32
+#: core/common/modules/finder/categories/site.php:26 core/kits/manager.php:437
+#: includes/managers/elements.php:310 modules/admin-bar/module.php:149
+msgid "Site"
+msgstr "Laman"
+
+#: includes/controls/groups/css-filter.php:62
+msgctxt "Filter Control"
+msgid "Blur"
+msgstr "Kabur"
+
+#: includes/controls/groups/background.php:563 includes/widgets/video.php:319
+msgid "Specify an end time (in seconds)"
+msgstr "Tentukan masa tamat (dalam saat)"
+
+#: includes/controls/groups/background.php:561 includes/widgets/video.php:317
+msgid "End Time"
+msgstr "Masa Akhir"
+
+#: includes/controls/groups/background.php:551 includes/widgets/video.php:308
+msgid "Specify a start time (in seconds)"
+msgstr "Tentukan masa mula (dalam saat)"
+
+#: includes/controls/groups/background.php:549 includes/widgets/video.php:306
+msgid "Start Time"
+msgstr "Masa Mula"
+
+#: includes/editor-templates/templates.php:122
+#: includes/editor-templates/templates.php:640
+#: includes/managers/elements.php:292
+#: modules/promotions/widgets/pro-widget-promotion.php:66
+#: assets/js/ai-admin.js:8001 assets/js/ai-gutenberg.js:9849
+#: assets/js/ai-layout.js:3473 assets/js/ai-media-library.js:9630
+#: assets/js/ai-unify-product-images.js:9630 assets/js/ai.js:11095
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3180
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/elements/column.php:447 includes/elements/container.php:844
+#: includes/elements/section.php:715 includes/widgets/heading.php:309
+msgid "Blend Mode"
+msgstr "Mod Campuran"
+
+#: includes/editor-templates/hotkeys.php:41
+#: includes/editor-templates/templates.php:165 assets/js/editor.js:10655
+#: assets/js/editor.js:10669 assets/js/editor.js:32749
+msgid "Copy"
+msgstr "Salin"
+
+#: core/base/providers/social-network-provider.php:216
+#: includes/widgets/video.php:255 includes/widgets/video.php:279
+msgid "URL"
+msgstr "URL"
+
+#: includes/widgets/video.php:141
+msgid "Self Hosted"
+msgstr "Dihoskan Sendiri"
+
+#: includes/widgets/video.php:139
+msgid "Dailymotion"
+msgstr "Dailymotion"
+
+#: includes/widgets/video.php:133
+msgid "Source"
+msgstr "Sumber"
+
+#: includes/widgets/traits/button-trait.php:205
+msgid "Button ID"
+msgstr "ID Butang"
+
+#: includes/widgets/audio.php:193
+msgid "Artwork"
+msgstr "Karya seni"
+
+#: core/admin/admin.php:219 assets/js/admin.js:2058 assets/js/gutenberg.js:147
+msgid "Back to WordPress Editor"
+msgstr "Kembali ke Penyunting WordPress"
+
+#. translators: %s: Document title.
+#: core/documents-manager.php:388
+msgid "Elementor %s"
+msgstr "Elementor %s"
+
+#. translators: %s: Document title.
+#. translators: %s: Template type label.
+#: core/base/document.php:269
+#: core/common/modules/finder/categories/create.php:86
+#: core/document-types/page-base.php:183
+#: includes/template-library/sources/local.php:1416
+msgid "Add New %s"
+msgstr "Tambah Baharu %s"
+
+#: core/kits/documents/tabs/theme-style-images.php:95
+#: core/kits/documents/tabs/theme-style-images.php:166
+#: includes/elements/column.php:416 includes/elements/column.php:490
+#: includes/elements/container.php:798 includes/elements/container.php:912
+#: includes/elements/section.php:669 includes/elements/section.php:773
+#: includes/widgets/image-box.php:429 includes/widgets/image-box.php:464
+#: includes/widgets/image.php:441 includes/widgets/image.php:475
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1010
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1499
+msgid "Opacity"
+msgstr "Aras kabur"
+
+#: includes/widgets/image.php:319
+msgid "Max Width"
+msgstr "Lebar Maksimum"
+
+#: includes/template-library/sources/local.php:232
+#: assets/js/new-template.js:147
+msgid "New Template"
+msgstr "Templat Baharu"
+
+#: includes/controls/groups/background.php:265
+#: includes/controls/groups/background.php:313
+#: includes/controls/groups/box-shadow.php:69
+#: includes/elements/container.php:1524 includes/widgets/common-base.php:444
+#: includes/widgets/common-base.php:1091 includes/widgets/divider.php:766
+#: includes/widgets/divider.php:932 includes/widgets/image-carousel.php:572
+#: includes/widgets/image-carousel.php:636 includes/widgets/tabs.php:184
+#: includes/widgets/traits/button-trait.php:251
+#: modules/floating-buttons/base/widget-floating-bars-base.php:448
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:940
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:995
+#: modules/nested-accordion/widgets/nested-accordion.php:213
+#: modules/nested-tabs/widgets/nested-tabs.php:857
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:39
+#: assets/js/packages/editor-controls/editor-controls.strings.js:108
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:9
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:114
+msgid "Position"
+msgstr "Posisi"
+
+#. translators: 1: Elementor, 2: Link to plugin review
+#: core/admin/admin.php:408
+msgid "Enjoyed %1$s? Please leave us a %2$s rating. We really appreciate your support!"
+msgstr "Teruja %1$s? Sila tinggalkan %2$s rating anda kepada kami. Kami sangat menghargai sokongan anda!"
+
+#: core/common/modules/finder/categories/general.php:67
+msgid "Knowledge Base"
+msgstr "Pangkalan Ilmu"
+
+#: modules/page-templates/module.php:297
+msgid "Page Layout"
+msgstr "Susun Atur Halaman"
+
+#: modules/page-templates/module.php:340
+msgid "No header, no footer, just Elementor"
+msgstr "Tiada pengepala, tiada pengaki, hanya Elementor"
+
+#: modules/page-templates/module.php:352
+msgid "This template includes the header, full-width content and footer"
+msgstr "Templat ini mengandungi pengepala, kandungan paparan penuh dan pengaki"
+
+#: includes/template-library/sources/local.php:1281
+msgid "All"
+msgstr "Semua"
+
+#: includes/template-library/sources/local.php:227
+msgctxt "Template Library"
+msgid "My Templates"
+msgstr "Templat Saya"
+
+#: includes/widgets/counter.php:210
+msgid "Separator"
+msgstr "Pemisah"
+
+#: includes/frontend.php:1414 includes/widgets/video.php:987
+msgid "Play Video"
+msgstr "Mainkan Video"
+
+#: includes/widgets/common-base.php:233 includes/widgets/icon-list.php:126
+#: includes/widgets/icon-list.php:217
+msgid "Inline"
+msgstr "Dalam barisan"
+
+#: includes/admin-templates/new-floating-elements.php:44
+#: includes/admin-templates/new-template.php:109
+msgid "Name your template"
+msgstr "Nama templat anda"
+
+#: includes/admin-templates/new-template.php:66
+msgid "Select the type of template you want to work on"
+msgstr "Pilih jenis templat yang ingin anda kerjakan"
+
+#: includes/admin-templates/new-template.php:64
+msgid "Choose Template Type"
+msgstr "Pilih Jenis Templat"
+
+#: includes/editor-templates/templates.php:310
+#: includes/editor-templates/templates.php:355
+#: includes/editor-templates/templates.php:402
+#: assets/js/packages/editor-global-classes/editor-global-classes.js:6
+#: assets/js/packages/editor-global-classes/editor-global-classes.strings.js:3
+msgid "More actions"
+msgstr "Lebih aksi"
+
+#: core/document-types/page.php:72 modules/library/documents/page.php:61
+#: assets/js/app.js:11125 assets/js/editor.js:10046
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:2191
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:1
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:3
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:7
+msgid "Pages"
+msgstr "Halaman"
+
+#. translators: %s: Document title.
+#. translators: %s: Post type label.
+#: core/base/document.php:1229 core/settings/page/model.php:127
+#: includes/editor-templates/panel.php:80
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:2
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:32
+msgid "%s Settings"
+msgstr "Tetapan %s"
+
+#: core/role-manager/role-manager.php:150
+msgid "Role Excluded"
+msgstr "Peranan Dikecualikan"
+
+#: includes/template-library/sources/local.php:1376
+msgid "Add templates and reuse them across your website. Easily export and import them to any other project, for an optimized workflow."
+msgstr "Tambah templat dan gunakan semula di seluruh laman web anda. Mudah mengeksport dan mengimport mereka ke mana-mana projek lain, untuk aliran kerja yang optimum."
+
+#: core/dynamic-tags/tag.php:115 includes/settings/settings.php:389
+msgid "Fallback"
+msgstr "Sandaran"
+
+#: core/document-types/page-base.php:230
+msgid "Featured Image"
+msgstr "Imej Terencana"
+
+#: core/document-types/page-base.php:124
+msgid "Body Style"
+msgstr "Gaya Badan"
+
+#: core/base/document.php:259
+msgid "Document"
+msgstr "Dokumen"
+
+#: core/common/modules/ajax/module.php:131
+msgid "Token Expired."
+msgstr "Token Tamat Tempoh."
+
+#: core/common/modules/ajax/module.php:165
+msgid "Action not found."
+msgstr "Tindakan tidak dijumpai."
+
+#: core/document-types/page-base.php:182
+#: includes/template-library/sources/admin-menu-items/add-new-template-menu-item.php:23
+#: modules/landing-pages/module.php:284 assets/js/app-packages.js:4592
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:8
+msgid "Add New"
+msgstr "Tambah Baru"
+
+#: includes/editor-templates/global.php:120
+msgid "This tag has no settings."
+msgstr "Teg ini tiada tetapan."
+
+#: core/kits/documents/tabs/global-typography.php:182
+#: modules/promotions/admin-menu-items/custom-fonts-promotion-item.php:15
+#: modules/promotions/admin-menu-items/custom-fonts-promotion-item.php:19
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:211
+#: assets/js/styleguide-app.a6e297c616479b98c03d.bundle.js:235
+msgid "Custom Fonts"
+msgstr "Fon Tersuai"
+
+#: includes/admin-templates/new-template.php:115
+msgid "Create Template"
+msgstr "Cipta Templat"
+
+#: includes/admin-templates/new-floating-elements.php:47
+#: includes/admin-templates/new-template.php:112
+msgid "Enter template name (optional)"
+msgstr "Masukkan nama templat (pilihan)"
+
+#: includes/editor-templates/templates.php:152
+msgid "Search Templates:"
+msgstr "Carian Templat:"
+
+#: core/role-manager/role-manager.php:157
+msgid "No access to editor"
+msgstr "Tiada akses untuk penyunting"
+
+#: core/role-manager/role-manager.php:239
+msgid "Want to give access only to content?"
+msgstr "Berikan akses untuk kandungan sahaja?"
+
+#. translators: %s: Template type label.
+#: includes/template-library/sources/local.php:1409
+msgid "Create Your First %s"
+msgstr "Cipta %s Kali Pertama"
+
+#: includes/admin-templates/new-template.php:57
+msgid "Use templates to create the different pieces of your site, and reuse them with one click whenever needed."
+msgstr "Gunakan templat untuk mencipta lampiran yang berbeza pada Laman sesawang anda, dan bila perlu gunakannya kembali hanya dengan satu klik"
+
+#: core/role-manager/role-manager.php:114
+msgid "Manage What Your Users Can Edit In Elementor"
+msgstr "Urus apa yang Pengguna boleh Sunting dalam Elementor"
+
+#: core/common/modules/finder/categories/general.php:61
+#: core/role-manager/role-manager-menu-item.php:28
+#: core/role-manager/role-manager-menu-item.php:32
+#: core/role-manager/role-manager.php:50
+msgid "Role Manager"
+msgstr "Pengurus Peranan"
+
+#: includes/widgets/image-carousel.php:183
+msgid "Set how many slides are scrolled per swipe."
+msgstr "Tetapkan berapa banyak lungsuran untuk tatalan bagi setiap sapuan."
+
+#: core/admin/admin.php:477
+msgid "Create New Post"
+msgstr "Cipta Kiriman Baharu"
+
+#: includes/controls/groups/background.php:448
+msgid "Note: Attachment Fixed works only on desktop."
+msgstr "Nota: Lampiran Tetap berkesan hanya pada desktop"
+
+#: modules/history/revisions-manager.php:157
+msgid "Current Version"
+msgstr "Versi Semasa"
+
+#: includes/controls/groups/background.php:597 includes/widgets/video.php:444
+msgid "Privacy Mode"
+msgstr "Mod Privasi"
+
+#: includes/widgets/shortcode.php:110
+msgid "Enter your shortcode"
+msgstr "Masukkan kod ringkas anda"
+
+#: includes/widgets/image.php:178
+msgid "Enter your image caption"
+msgstr "Masukkan sari kata imej anda"
+
+#: includes/widgets/html.php:107
+msgid "Enter your code"
+msgstr "Masukkan kod anda"
+
+#: includes/widgets/heading.php:170
+msgid "Add Your Heading Text Here"
+msgstr "Tambah Teks Tajuk Anda Di Sini"
+
+#: includes/widgets/alert.php:150 includes/widgets/icon-box.php:187
+#: includes/widgets/image-box.php:162
+msgid "Enter your description"
+msgstr "Masukkan keterangan anda"
+
+#: includes/widgets/alert.php:137
+msgid "This is an Alert"
+msgstr "Ini adalah Amaran"
+
+#. translators: 1: Editing date, 2: Author display name.
+#: core/base/document.php:1553
+msgid "Last edited on %1$s by %2$s"
+msgstr "Suntingan terakhir pada %1$s oleh %2$s"
+
+#. translators: 1: Saving date, 2: Author display name.
+#: core/base/document.php:1546
+msgid "Draft saved on %1$s by %2$s"
+msgstr "Draf disimpan pada %1$s oleh %2$s"
+
+#: core/base/document.php:1540
+msgctxt "revision date format"
+msgid "M j, H:i"
+msgstr "M j, H:i"
+
+#: core/kits/documents/kit.php:155
+#: modules/history/views/revisions-panel-template.php:64
+msgid "Published"
+msgstr "Diterbitkan"
+
+#: core/common/modules/finder/template.php:19 assets/js/editor.js:13062
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:1879
+msgid "No Results Found"
+msgstr "Tiada Keputusan Dijumpai"
+
+#: includes/editor-templates/templates.php:566 assets/js/app-packages.js:2528
+#: assets/js/app.js:2962
+msgid "Select File"
+msgstr "Pilih Fail"
+
+#: includes/editor-templates/templates.php:565
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2180
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2524
+msgid "or"
+msgstr "atau"
+
+#: includes/editor-templates/templates.php:564
+msgid "Drag & drop your .JSON or .zip template file"
+msgstr "Seret & lepas fail templat .JSON atau .zip anda"
+
+#: includes/editor-templates/templates.php:563
+msgid "Import Template to Your Library"
+msgstr "Import Templat ke Perpustakaan Anda"
+
+#: includes/widgets/traits/button-trait.php:57
+#: modules/atomic-widgets/elements/atomic-button/atomic-button.php:49
+#: assets/js/app.js:6856 assets/js/app.js:7861
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:2536
+msgid "Click here"
+msgstr "Klik sini"
+
+#: includes/editor-templates/templates.php:256
+msgid "Favorite"
+msgstr "Kegemaran"
+
+#: includes/editor-templates/templates.php:153
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:71
+msgid "Search"
+msgstr "Cari"
+
+#: includes/editor-templates/templates.php:103
+msgid "My Favorites"
+msgstr "Kegemaran Saya"
+
+#: includes/editor-templates/templates.php:81
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3811
+msgid "Popular"
+msgstr "Popular"
+
+#: includes/editor-templates/templates.php:79
+msgid "Trend"
+msgstr "Trend"
+
+#: includes/editor-templates/templates.php:77
+#: includes/editor-templates/templates.php:121
+#: includes/editor-templates/templates.php:639
+#: assets/js/atomic-widgets-editor.js:720 assets/js/editor.js:35567
+#: assets/js/editor.js:36065 assets/js/editor.js:50363
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3807
+msgid "New"
+msgstr "Baharu"
+
+#: includes/editor-templates/templates.php:13
+#: includes/editor-templates/templates.php:14
+msgid "Import Template"
+msgstr "Import Templat"
+
+#: core/kits/views/panel.php:40 includes/controls/icons.php:83
+#: includes/controls/icons.php:85 includes/controls/media.php:215
+#: includes/controls/media.php:217 includes/controls/media.php:279
+#: includes/controls/media.php:281 includes/editor-templates/repeater.php:23
+#: modules/promotions/widgets/pro-widget-promotion.php:74
+#: assets/js/ai-admin.js:2311 assets/js/ai-admin.js:7489
+#: assets/js/ai-gutenberg.js:4079 assets/js/ai-gutenberg.js:9337
+#: assets/js/ai-layout.js:2961 assets/js/ai-media-library.js:3940
+#: assets/js/ai-media-library.js:9118 assets/js/ai-unify-product-images.js:3940
+#: assets/js/ai-unify-product-images.js:9118 assets/js/ai.js:4725
+#: assets/js/ai.js:10583
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:919
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:50
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:13
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:39
+msgid "Remove"
+msgstr "Buang"
+
+#: includes/editor-templates/hotkeys.php:73
+#: includes/editor-templates/repeater.php:18 assets/js/editor.js:32734
+#: assets/js/editor.js:53848
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:47
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:20
+msgid "Duplicate"
+msgstr "Duplikasi"
+
+#: includes/editor-templates/repeater.php:12
+msgid "Drag & Drop"
+msgstr "Seret & Lepas"
+
+#: includes/editor-templates/panel.php:151
+#: includes/editor-templates/panel.php:153 assets/js/editor.js:38816
+msgid "Hide Panel"
+msgstr "Sembunyikan Panel"
+
+#: includes/editor-templates/panel.php:137
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:23
+msgid "Save as Template"
+msgstr "Simpan sebagai Templat"
+
+#: includes/editor-templates/panel.php:133
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:24
+msgid "Save Draft"
+msgstr "Simpan Draf"
+
+#: includes/editor-templates/panel.php:119
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:26
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:27
+msgid "Save Options"
+msgstr "Simpan Pilihan"
+
+#: includes/editor-templates/panel.php:102
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:2
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:30
+msgid "Preview Changes"
+msgstr "Pratonton Perubahan"
+
+#: includes/editor-templates/panel-elements.php:74
+msgid "Search Widget:"
+msgstr "Cari Widget"
+
+#: includes/controls/groups/typography.php:185
+msgctxt "Typography Control"
+msgid "Decoration"
+msgstr "Hiasan"
+
+#: core/admin/admin.php:617
+msgid "Blog"
+msgstr "Blog"
+
+#: core/admin/admin.php:532
+msgctxt "Dashboard Overview Widget Recently Date"
+msgid "M jS"
+msgstr "M jS"
+
+#: core/admin/admin.php:524
+msgid "Recently Edited"
+msgstr "Baru Disunting"
+
+#: core/admin/admin.php:474
+msgid "Create New Page"
+msgstr "Cipta Halaman Baharu"
+
+#: core/admin/admin.php:428
+msgid "Elementor Overview"
+msgstr "Gambaran keseluruhan Elementor"
+
+#: core/document-types/page-base.php:215
+msgid "Excerpt"
+msgstr "Petikan"
+
+#: includes/widgets/accordion.php:213 includes/widgets/toggle.php:216
+#: modules/nested-tabs/widgets/nested-tabs.php:137
+msgid "Active Icon"
+msgstr "Ikon Aktif"
+
+#: includes/controls/groups/typography.php:192
+msgctxt "Typography Control"
+msgid "Line Through"
+msgstr "Garis Melalui"
+
+#: includes/editor-templates/templates.php:208
+msgid "Creation Date"
+msgstr "Tarikh Ciptaan"
+
+#: includes/controls/groups/typography.php:191
+msgctxt "Typography Control"
+msgid "Overline"
+msgstr "Garis Atas"
+
+#: includes/editor-templates/templates.php:204
+msgid "Created By"
+msgstr "Dicipta Oleh"
+
+#: core/base/document.php:173 includes/editor-templates/panel.php:114
+#: assets/js/editor.js:27759
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:28
+msgid "Publish"
+msgstr "Terbit"
+
+#: core/experiments/manager.php:547 includes/controls/popover-toggle.php:71
+#: includes/controls/popover-toggle.php:73
+msgid "Back to default"
+msgstr "Kembali kepada lalai"
+
+#: core/admin/admin.php:565
+msgid "News & Updates"
+msgstr "Berita & Kemaskini"
+
+#: core/admin/admin.php:597
+msgid "(opens in a new window)"
+msgstr "(buka pada tetingkap baharu)"
+
+#. translators: %s: Document title.
+#: core/base/document.php:200
+msgid "Hurray! Your %s is live."
+msgstr "Hore! %s anda tersiar langsung."
+
+#: includes/controls/groups/typography.php:190
+msgctxt "Typography Control"
+msgid "Underline"
+msgstr "Bergaris"
+
+#: includes/controls/dimensions.php:148
+msgid "Unlinked values"
+msgstr "Nilai-nilai tidak dipautkan"
+
+#: includes/widgets/video.php:446
+msgid "When you turn on privacy mode, YouTube/Vimeo won't store information about visitors on your website unless they play the video."
+msgstr "Apabila anda menghidupkan mod privasi, YouTube/Vimeo tidak akan menyimpan maklumat tentang pelawat di laman web anda melainkan mereka memainkan video."
+
+#: includes/template-library/sources/local.php:496
+#: includes/template-library/sources/local.php:612
+#: includes/template-library/sources/local.php:762
+#: includes/template-library/sources/local.php:771
+msgid "Access denied."
+msgstr "Akses dinafikan."
+
+#: includes/settings/settings.php:288
+msgid "Disable Default Fonts"
+msgstr "Abaikan Fon Lalai"
+
+#: includes/controls/groups/flex-container.php:105
+#: includes/controls/groups/flex-container.php:141
+#: includes/controls/groups/flex-container.php:218
+#: includes/controls/groups/flex-item.php:63
+#: includes/controls/groups/flex-item.php:89
+#: includes/controls/groups/grid-container.php:143
+#: includes/controls/groups/grid-container.php:171
+#: includes/controls/groups/grid-container.php:200
+#: includes/controls/groups/grid-container.php:240
+#: includes/elements/column.php:218 includes/widgets/accordion.php:427
+#: includes/widgets/common-base.php:416 includes/widgets/counter.php:292
+#: includes/widgets/counter.php:326 includes/widgets/counter.php:400
+#: includes/widgets/counter.php:436 includes/widgets/icon-list.php:585
+#: includes/widgets/image-carousel.php:744 includes/widgets/rating.php:211
+#: includes/widgets/tabs.php:217 includes/widgets/tabs.php:247
+#: includes/widgets/toggle.php:451 includes/widgets/traits/button-trait.php:151
+#: includes/widgets/traits/button-trait.php:295
+#: modules/floating-buttons/base/widget-floating-bars-base.php:586
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1197
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1296
+#: modules/nested-accordion/widgets/nested-accordion.php:181
+#: modules/nested-accordion/widgets/nested-accordion.php:221
+#: modules/nested-tabs/widgets/nested-tabs.php:242
+#: modules/nested-tabs/widgets/nested-tabs.php:284
+#: modules/nested-tabs/widgets/nested-tabs.php:354
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:60
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:129
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:165
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:170
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:175
+msgid "End"
+msgstr "Akhir"
+
+#: includes/controls/groups/flex-container.php:97
+#: includes/controls/groups/flex-container.php:133
+#: includes/controls/groups/flex-container.php:210
+#: includes/controls/groups/flex-item.php:55
+#: includes/controls/groups/flex-item.php:85
+#: includes/controls/groups/grid-container.php:135
+#: includes/controls/groups/grid-container.php:163
+#: includes/controls/groups/grid-container.php:192
+#: includes/controls/groups/grid-container.php:232
+#: includes/elements/column.php:216 includes/widgets/accordion.php:423
+#: includes/widgets/common-base.php:408 includes/widgets/counter.php:288
+#: includes/widgets/counter.php:318 includes/widgets/counter.php:392
+#: includes/widgets/counter.php:428 includes/widgets/icon-list.php:577
+#: includes/widgets/image-carousel.php:736 includes/widgets/rating.php:203
+#: includes/widgets/tabs.php:209 includes/widgets/tabs.php:239
+#: includes/widgets/toggle.php:447 includes/widgets/traits/button-trait.php:147
+#: includes/widgets/traits/button-trait.php:287
+#: modules/floating-buttons/base/widget-floating-bars-base.php:582
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1189
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1292
+#: modules/nested-accordion/widgets/nested-accordion.php:173
+#: modules/nested-accordion/widgets/nested-accordion.php:217
+#: modules/nested-tabs/widgets/nested-tabs.php:234
+#: modules/nested-tabs/widgets/nested-tabs.php:276
+#: modules/nested-tabs/widgets/nested-tabs.php:346
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:58
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:127
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:163
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:168
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:173
+msgid "Start"
+msgstr "Mula"
+
+#: core/debug/classes/inspection-base.php:25
+#: core/debug/loading-inspection-manager.php:44
+msgid "The preview could not be loaded"
+msgstr "Pratonton tidak boleh dimuatkan"
+
+#: core/admin/admin-notices.php:145 core/admin/admin-notices.php:180
+msgid "Update Notification"
+msgstr "Kemaskini Pemberitahuan"
+
+#. Author URI of the plugin
+#: elementor.php
+msgid "https://elementor.com/?utm_source=wp-plugins&utm_campaign=author-uri&utm_medium=wp-dash"
+msgstr "https://elementor.com/?utm_source=wp-plugins&utm_campaign=author-uri&utm_medium=wp-dash"
+
+#. Plugin URI of the plugin
+#: elementor.php
+msgid "https://elementor.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash"
+msgstr "https://elementor.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash"
+
+#: modules/history/views/history-panel-template.php:24
+msgid "No History Yet"
+msgstr "Tiada Sejarah Lagi"
+
+#: modules/history/views/history-panel-template.php:17
+msgid "Switch to Revisions tab for older versions"
+msgstr "Beralih ke tab Semakan untuk versi yang lebih lama"
+
+#: modules/history/views/history-panel-template.php:10
+#: assets/js/editor.js:53578
+msgid "Revisions"
+msgstr "Semakan"
+
+#: includes/editor-templates/hotkeys.php:19
+#: includes/editor-templates/templates.php:211
+#: modules/history/views/history-panel-template.php:9 assets/js/editor.js:53575
+msgid "Actions"
+msgstr "Tindakan"
+
+#: includes/editor-templates/hotkeys.php:144
+#: includes/editor-templates/panel.php:96 assets/js/ai-admin.js:2060
+#: assets/js/ai-gutenberg.js:3828 assets/js/ai-media-library.js:3689
+#: assets/js/ai-unify-product-images.js:3689 assets/js/ai.js:4474
+#: assets/js/editor.js:54170
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:17
+msgid "History"
+msgstr "Sejarah"
+
+#: core/kits/documents/tabs/settings-lightbox.php:152
+#: includes/widgets/video.php:905
+msgid "UI Hover Color"
+msgstr "Warna Apungan UI"
+
+#: core/kits/documents/tabs/settings-lightbox.php:141
+#: includes/widgets/video.php:893
+msgid "UI Color"
+msgstr "Warna UI"
+
+#: includes/widgets/video.php:366
+msgid "Mute"
+msgstr "Bisu"
+
+#: includes/template-library/sources/local.php:1018
+msgid "Choose an Elementor template JSON file or a .zip archive of Elementor templates, and add them to the list of templates available in your library."
+msgstr "Pilih fail JSON templat Elementor atau arkib .zip templat Elementor, dan tambahkannya ke senarai templat yang terdapat di pustaka anda."
+
+#: includes/settings/tools.php:412
+msgid "Beta Tester"
+msgstr "Penguji Beta"
+
+#: core/common/modules/finder/categories/tools.php:77
+#: includes/settings/tools.php:365
+msgid "Version Control"
+msgstr "Kawalan Versi"
+
+#: includes/elements/column.php:906 includes/elements/container.php:1844
+#: includes/elements/section.php:1353 includes/widgets/common-base.php:757
+#: modules/floating-buttons/base/widget-contact-button-base.php:1415
+#: modules/floating-buttons/base/widget-floating-bars-base.php:916
+msgid "Animation Delay"
+msgstr "Kelewatan Animasi"
+
+#: includes/elements/column.php:797 includes/elements/container.php:1748
+#: includes/elements/section.php:1264 includes/widgets/common-base.php:663
+msgid "Z-Index"
+msgstr "Z-Index"
+
+#: core/kits/documents/tabs/settings-layout.php:101
+#: includes/elements/column.php:237
+msgid "Widgets Space"
+msgstr "Ruang Widget"
+
+#: includes/controls/url.php:116
+msgid "Add nofollow"
+msgstr "Tambah nofollow"
+
+#: includes/controls/url.php:103
+msgid "Link Options"
+msgstr "Tetapan Pautan"
+
+#: core/kits/documents/tabs/theme-style-form-fields.php:137
+#: core/kits/documents/tabs/theme-style-images.php:203
+#: includes/base/element-base.php:1262
+#: includes/controls/groups/background.php:673 includes/elements/column.php:361
+#: includes/elements/column.php:521 includes/elements/column.php:629
+#: includes/elements/container.php:721 includes/elements/container.php:935
+#: includes/elements/container.php:1095 includes/elements/section.php:617
+#: includes/elements/section.php:804 includes/elements/section.php:911
+#: includes/widgets/alert.php:446 includes/widgets/common-base.php:823
+#: includes/widgets/common-base.php:938 includes/widgets/google-maps.php:252
+#: includes/widgets/heading.php:385 includes/widgets/icon-box.php:475
+#: includes/widgets/icon-box.php:710 includes/widgets/icon-list.php:471
+#: includes/widgets/icon-list.php:698 includes/widgets/image-box.php:482
+#: includes/widgets/image-box.php:610 includes/widgets/image.php:501
+#: includes/widgets/text-editor.php:389
+#: includes/widgets/traits/button-trait.php:450
+#: modules/floating-buttons/base/widget-contact-button-base.php:1492
+#: modules/floating-buttons/base/widget-contact-button-base.php:2231
+#: modules/nested-tabs/widgets/nested-tabs.php:609
+#: modules/shapes/widgets/text-path.php:460
+#: modules/shapes/widgets/text-path.php:638
+msgid "Transition Duration"
+msgstr "Tempoh Peralihan"
+
+#. Translators: %s: Element Name.
+#. Translators: %s: Element name.
+#. translators: %s: Element type title.
+#: core/document-types/page-base.php:184 assets/js/atomic-widgets-editor.js:854
+#: assets/js/editor.js:32529 assets/js/editor.js:32721
+#: assets/js/editor.js:35145 assets/js/editor.js:35615
+#: assets/js/editor.js:35716 assets/js/editor.js:36042
+#: assets/js/editor.js:39410 assets/js/editor.js:50497
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:15
+msgid "Edit %s"
+msgstr "Kemas kini %s"
+
+#: includes/settings/tools.php:396
+msgid "Become a Beta Tester"
+msgstr "Jadi seorang Penguji Beta"
+
+#: includes/settings/tools.php:381
+msgid "Rollback Version"
+msgstr "Versi Gulung Balik"
+
+#: core/common/modules/finder/categories/settings.php:54
+#: includes/settings/settings.php:304
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:2
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:5
+msgid "Integrations"
+msgstr "Penyepaduan"
+
+#. translators: %s: Elementor version.
+#: includes/settings/tools.php:372
+msgid "Experiencing an issue with Elementor version %s? Rollback to a previous version before the issue appeared."
+msgstr "Mengalami masalah dengan versi Elementor %s? Gulung semula ke versi terdahulu sebelum isu itu muncul."
+
+#: includes/rollback.php:165 includes/settings/tools.php:193
+#: includes/settings/tools.php:368 assets/js/admin.js:2252
+msgid "Rollback to Previous Version"
+msgstr "Kembali ke Versi Sebelumnya"
+
+#: includes/controls/url.php:112
+msgid "Open in new window"
+msgstr "Buka ke tetingkap baharu"
+
+#: includes/controls/groups/box-shadow.php:72
+msgctxt "Box Shadow Control"
+msgid "Outline"
+msgstr "Garisluar"
+
+#: includes/settings/settings.php:341
+msgid "Switch Editor Loader Method"
+msgstr "Tukar Kaedah Pemuat Peyunting"
+
+#: core/kits/documents/tabs/settings-layout.php:118
+msgid "Sets the default space between widgets (Default: 20px)"
+msgstr "Tetapkan ruang lalai antara widgets (Lalai: 20px)"
+
+#: includes/settings/settings.php:418
+msgid "External File"
+msgstr "Fail Luaran"
+
+#: includes/settings/settings.php:412
+msgid "CSS Print Method"
+msgstr "Kaedah Cetak CSS"
+
+#: includes/settings/settings.php:349
+msgid "For troubleshooting server configuration conflicts."
+msgstr "Untuk menyelesaikan masalah percanggahan konfigurasi pelayan."
+
+#: core/debug/inspector.php:55 includes/settings/settings.php:347
+#: includes/settings/settings.php:359 includes/settings/settings.php:370
+#: includes/settings/settings.php:434 includes/settings/settings.php:451
+#: includes/settings/settings.php:463 includes/settings/tools.php:418
+#: modules/generator-tag/module.php:81
+#: modules/nested-tabs/widgets/nested-tabs.php:382
+#: modules/safe-mode/module.php:48 assets/js/admin.js:294
+#: assets/js/ai-admin.js:64 assets/js/ai-gutenberg.js:1693
+#: assets/js/ai-media-library.js:1693 assets/js/ai-unify-product-images.js:1693
+#: assets/js/ai.js:1693 assets/js/app-packages.js:2833 assets/js/app.js:3267
+#: assets/js/common.js:2146 assets/js/editor.js:42290
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:68
+msgid "Enable"
+msgstr "Dayakan"
+
+#: core/base/document.php:2000 modules/ai/preferences.php:67
+#: assets/js/element-manager-admin.js:2282
+#: assets/js/element-manager-admin.js:2359
+msgid "Status"
+msgstr "Status"
+
+#: core/debug/inspector.php:54 includes/settings/settings.php:346
+#: includes/settings/settings.php:358 includes/settings/settings.php:371
+#: includes/settings/settings.php:435 includes/settings/settings.php:452
+#: includes/settings/settings.php:464 includes/settings/tools.php:417
+#: modules/element-cache/module.php:133 modules/generator-tag/module.php:82
+#: modules/nested-tabs/widgets/nested-tabs.php:381
+#: modules/safe-mode/module.php:47
+msgid "Disable"
+msgstr "Lumpuh"
+
+#: includes/widgets/common-base.php:1196 includes/widgets/spacer.php:130
+#: includes/widgets/text-editor.php:503
+msgid "Space"
+msgstr "Ruang"
+
+#: core/kits/documents/tabs/settings-layout.php:143
+msgid "Elementor lets you hide the page title. This works for themes that have \"h1.entry-title\" selector. If your theme's selector is different, please enter it above."
+msgstr "Elementor membolehkan anda menyembunyikan tajuk halaman. Ini berfungsi untuk tema yang mempunyai pemilih \"h1.entry-title\". Jika pemilih tema anda berbeza, sila masukkannya di atas."
+
+#: core/kits/documents/tabs/settings-layout.php:139
+msgid "Page Title Selector"
+msgstr "Pemilih Tajuk Halaman"
+
+#: includes/admin-templates/new-template.php:75
+#: includes/settings/controls.php:155
+msgid "Select"
+msgstr "Pilih"
+
+#: core/common/modules/finder/categories/edit.php:118 assets/js/editor.js:12703
+#: assets/js/editor.js:21403
+msgid "Template"
+msgstr "Templat"
+
+#: core/document-types/page-base.php:96
+msgid "Hide Title"
+msgstr "Sembunyi Tajuk"
+
+#: includes/maintenance-mode.php:283
+msgid "Maintenance Mode ON"
+msgstr "Hidupkan Mod Penyelenggaraan "
+
+#: includes/maintenance-mode.php:251
+msgid "Choose Template"
+msgstr "Pilih Templat"
+
+#: includes/maintenance-mode.php:370
+msgid "To enable maintenance mode you have to set a template for the maintenance mode page."
+msgstr "Untuk mendayakan mod penyelenggaraan anda perlu menetapkan templat untuk halaman mod penyelenggaraan."
+
+#: includes/maintenance-mode.php:292 includes/maintenance-mode.php:369
+#: includes/template-library/sources/local.php:231 assets/js/app.js:9600
+msgid "Edit Template"
+msgstr "Sunting Templat"
+
+#: includes/maintenance-mode.php:243
+msgid "Roles"
+msgstr "Peranan"
+
+#: includes/maintenance-mode.php:237
+msgid "Logged In"
+msgstr "Log Masuk"
+
+#: includes/maintenance-mode.php:231
+msgid "Who Can Access"
+msgstr "Siapa Boleh Capai"
+
+#: includes/maintenance-mode.php:223
+msgid "Maintenance Mode returns HTTP 503 code, so search engines know to come back a short time later. It is not recommended to use this mode for more than a couple of days."
+msgstr "Mod Penyelenggaraan mengembalikan kod HTTP 503, jadi enjin carian tahu akan kembali beberapa ketika kemudian. Ia tidak disyorkan untuk menggunakan mod ini lebih daripada beberapa hari."
+
+#: includes/maintenance-mode.php:220
+msgid "Choose between Coming Soon mode (returning HTTP 200 code) or Maintenance Mode (returning HTTP 503 code)."
+msgstr "Pilih antara mod Akan Datang (mengembalikan kod HTTP 200) atau Mod Penyelenggaraan (mengembalikan kod HTTP 503)."
+
+#: includes/maintenance-mode.php:226
+msgid "Coming Soon returns HTTP 200 code, meaning the site is ready to be indexed."
+msgstr "Akan Datang mengembalikan kod HTTP 200, yang bermaksud laman web ini siap untuk diindeks."
+
+#: includes/maintenance-mode.php:217
+msgid "Maintenance"
+msgstr "Penyelenggaraan"
+
+#: includes/maintenance-mode.php:216
+msgid "Coming Soon"
+msgstr "Akan Datang"
+
+#: core/kits/documents/kit.php:154 includes/maintenance-mode.php:215
+#: assets/js/editor.js:53847
+msgid "Disabled"
+msgstr "Dilumpuhkan"
+
+#: includes/maintenance-mode.php:210
+msgid "Choose Mode"
+msgstr "Pilih Mod"
+
+#: core/common/modules/finder/categories/tools.php:62
+#: includes/maintenance-mode.php:201 includes/maintenance-mode.php:205
+msgid "Maintenance Mode"
+msgstr "Mod Penyelenggaraan"
+
+#: includes/maintenance-mode.php:206
+msgid "Set your entire website as MAINTENANCE MODE, meaning the site is offline temporarily for maintenance, or set it as COMING SOON mode, meaning the site is offline until it is ready to be launched."
+msgstr "Tetapkan seluruh laman sesawang anda dalam MODE SELENGGARA, bermaksud laman ini ditutup sementara untuk penyelenggaraan, atau tetapkan ia sebagai AKAN DATANG, bermaksud laman ini ditutup sehinggalah ianya siap sedia untuk dilancarkan."
+
+#: includes/widgets/text-editor.php:148 includes/widgets/text-editor.php:410
+msgid "Drop Cap"
+msgstr "Drop Cap"
+
+#: includes/elements/container.php:1320 includes/elements/section.php:1115
+msgid "Bring to Front"
+msgstr "Bawa ke Hadapan"
+
+#: core/kits/documents/tabs/settings-lightbox.php:18
+#: includes/widgets/image-carousel.php:366
+#: includes/widgets/image-gallery.php:200 includes/widgets/image.php:225
+#: includes/widgets/video.php:721 includes/widgets/video.php:869
+msgid "Lightbox"
+msgstr "Kotak cahaya"
+
+#: includes/controls/groups/flex-container.php:109
+#: includes/controls/groups/flex-container.php:222
+#: includes/controls/groups/grid-container.php:204
+#: includes/controls/groups/grid-container.php:244
+#: includes/elements/column.php:191 includes/elements/column.php:219
+#: includes/elements/section.php:428 includes/widgets/icon-list.php:238
+#: includes/widgets/toggle.php:317
+msgid "Space Between"
+msgstr "Ruang Antara"
+
+#: includes/widgets/icon-list.php:230
+msgid "List"
+msgstr "Senarai"
+
+#: includes/shapes.php:212
+msgctxt "Shapes"
+msgid "Book"
+msgstr "Buku"
+
+#: includes/shapes.php:208
+msgctxt "Shapes"
+msgid "Split"
+msgstr "Pisah"
+
+#: includes/shapes.php:204
+msgctxt "Shapes"
+msgid "Arrow"
+msgstr "Anak Panah"
+
+#: includes/shapes.php:200
+msgctxt "Shapes"
+msgid "Waves Pattern"
+msgstr "Corak Gelombang"
+
+#: includes/shapes.php:196
+msgctxt "Shapes"
+msgid "Waves Brush"
+msgstr "Berus Gelombang"
+
+#: includes/shapes.php:191
+msgctxt "Shapes"
+msgid "Waves"
+msgstr "Gelombang"
+
+#: includes/shapes.php:182
+msgctxt "Shapes"
+msgid "Curve"
+msgstr "Lengkung"
+
+#: includes/shapes.php:170
+msgctxt "Shapes"
+msgid "Tilt"
+msgstr "Kecondongan"
+
+#: includes/shapes.php:161
+msgctxt "Shapes"
+msgid "Triangle"
+msgstr "Segi Tiga"
+
+#: includes/shapes.php:156
+msgctxt "Shapes"
+msgid "Pyramids"
+msgstr "Piramid"
+
+#: includes/shapes.php:153 includes/widgets/divider.php:189
+#: includes/widgets/divider.php:319
+msgctxt "Shapes"
+msgid "Zigzag"
+msgstr "Zigzag"
+
+#: includes/shapes.php:147
+msgctxt "Shapes"
+msgid "Clouds"
+msgstr "Awan"
+
+#: includes/shapes.php:137
+msgctxt "Shapes"
+msgid "Mountains"
+msgstr "Gunung"
+
+#: includes/elements/container.php:1307 includes/elements/section.php:1102
+msgid "Invert"
+msgstr "Terbalik"
+
+#: includes/elements/container.php:1293 includes/elements/section.php:1088
+msgid "Flip"
+msgstr "Selak"
+
+#: includes/shapes.php:186
+msgctxt "Shapes"
+msgid "Curve Asymmetrical"
+msgstr "Lengkung Tidak Simetri"
+
+#: includes/shapes.php:165
+msgctxt "Shapes"
+msgid "Triangle Asymmetrical"
+msgstr "Asimetrikal Tigasegi"
+
+#: includes/shapes.php:175
+msgctxt "Shapes"
+msgid "Tilt Opacity"
+msgstr "Kecondongan Gelap"
+
+#: includes/widgets/tabs.php:275
+msgid "Navigation Width"
+msgstr "Lebar Navigasi"
+
+#: includes/elements/column.php:818 includes/elements/container.php:1769
+#: includes/elements/section.php:1285 includes/widgets/common-base.php:683
+#: includes/widgets/traits/button-trait.php:214
+#: modules/floating-buttons/base/widget-contact-button-base.php:3097
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1505
+#: modules/nested-accordion/widgets/nested-accordion.php:138
+#: modules/nested-tabs/widgets/nested-tabs.php:160
+msgid "Add your custom id WITHOUT the Pound key. e.g: my-id"
+msgstr "Tambah id tersuai anda TANPA kunci tanda pagar. contoh: my-id"
+
+#: core/kits/documents/tabs/theme-style-buttons.php:166
+#: core/kits/documents/tabs/theme-style-images.php:134
+#: core/kits/documents/tabs/theme-style-typography.php:148
+#: includes/base/element-base.php:881 includes/elements/column.php:346
+#: includes/elements/column.php:475 includes/elements/column.php:594
+#: includes/elements/container.php:706 includes/elements/container.php:887
+#: includes/elements/container.php:1048 includes/elements/section.php:602
+#: includes/elements/section.php:758 includes/elements/section.php:876
+#: includes/widgets/alert.php:429 includes/widgets/common-base.php:808
+#: includes/widgets/common-base.php:903 includes/widgets/google-maps.php:237
+#: includes/widgets/heading.php:367 includes/widgets/icon-box.php:433
+#: includes/widgets/icon-box.php:687 includes/widgets/icon-list.php:451
+#: includes/widgets/icon-list.php:679 includes/widgets/icon.php:256
+#: includes/widgets/image-box.php:449 includes/widgets/image-box.php:587
+#: includes/widgets/image.php:468 includes/widgets/text-editor.php:371
+#: includes/widgets/traits/button-trait.php:392
+#: modules/floating-buttons/base/widget-contact-button-base.php:1251
+#: modules/floating-buttons/base/widget-contact-button-base.php:2010
+#: modules/floating-buttons/base/widget-contact-button-base.php:2492
+#: modules/floating-buttons/base/widget-contact-button-base.php:2672
+#: modules/floating-buttons/base/widget-floating-bars-base.php:690
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1394
+#: modules/nested-accordion/widgets/nested-accordion.php:663
+#: modules/nested-accordion/widgets/nested-accordion.php:726
+#: modules/nested-tabs/widgets/nested-tabs.php:545
+#: modules/nested-tabs/widgets/nested-tabs.php:773
+#: modules/nested-tabs/widgets/nested-tabs.php:954
+#: modules/shapes/widgets/text-path.php:433
+#: modules/shapes/widgets/text-path.php:572
+msgid "Hover"
+msgstr "Apung"
+
+#: includes/elements/column.php:809 includes/elements/container.php:1760
+#: includes/elements/section.php:1276 includes/widgets/common-base.php:674
+#: modules/floating-buttons/base/widget-contact-button-base.php:3088
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1496
+#: modules/nested-accordion/widgets/nested-accordion.php:129
+#: modules/nested-tabs/widgets/nested-tabs.php:151
+msgid "CSS ID"
+msgstr "ID CSS"
+
+#: includes/controls/groups/background.php:230
+msgctxt "Background Control"
+msgid "Type"
+msgstr "Jenis"
+
+#: includes/controls/groups/background.php:184
+#: includes/controls/groups/background.php:213
+msgctxt "Background Control"
+msgid "Location"
+msgstr "Lokasi"
+
+#: core/admin/admin.php:377
+msgid "Docs & FAQs"
+msgstr "Dokumen & Soalan-soalan Lazim"
+
+#: includes/settings/settings.php:284
+msgid "Checking this box will disable Elementor's Default Colors, and make Elementor inherit the colors from your theme."
+msgstr "Menanda kotak ini akan melumpuhkan Warna Lalai Elementor, dan membuat Elementor mewarisi warna dari tema anda."
+
+#: core/admin/admin.php:378
+msgid "View Elementor Video Tutorials"
+msgstr "Paparkan Tutorial Video Elementor"
+
+#: core/admin/admin.php:377
+msgid "View Elementor Documentation"
+msgstr "Paparkan Dokumentasi Elementor"
+
+#: core/admin/admin.php:378
+msgid "Video Tutorials"
+msgstr "Video Tutorial"
+
+#: core/common/modules/finder/categories/tools.php:56
+#: includes/settings/tools.php:334 includes/settings/tools.php:338
+#: includes/settings/tools.php:355
+msgid "Replace URL"
+msgstr "Ganti URL"
+
+#. translators: 1: Human readable time difference, 2: Date.
+#: modules/history/revisions-manager.php:179
+msgid "%1$s ago (%2$s)"
+msgstr "%1$s yang lepas (%2$s)"
+
+#: modules/history/revisions-manager.php:151
+msgctxt "revision date format"
+msgid "M j @ H:i"
+msgstr "M j @ H:i"
+
+#: modules/history/revisions-manager.php:160
+msgid "Autosave"
+msgstr "Simpanan Automatik"
+
+#: modules/history/revisions-manager.php:163
+msgid "Revision"
+msgstr "Semakan"
+
+#: modules/history/views/revisions-panel-template.php:28
+msgid "It looks like the post revision feature is unavailable in your website."
+msgstr "Ia kelihatan seperti ciri semakan kiriman tidak tersedia di laman web anda."
+
+#: modules/history/views/revisions-panel-template.php:26
+msgid "Revision history lets you save your previous versions of your work, and restore them any time."
+msgstr "Sejarah semakan membolehkan anda menyimpan versi kerja anda sebelum ini, dan memulihkannya pada bila-bila masa."
+
+#: modules/apps/admin-apps-page.php:177
+#: modules/history/views/revisions-panel-template.php:55
+msgid "By"
+msgstr "Oleh"
+
+#: includes/settings/tools.php:352
+msgid "Update Site Address (URL)"
+msgstr "Kemaskini Alamat Laman (URL)"
+
+#: modules/history/views/revisions-panel-template.php:39
+msgid "No Revisions Saved Yet"
+msgstr "Masih tiada Revision disimpan"
+
+#: includes/widgets/counter.php:199
+msgid "Thousand Separator"
+msgstr "Pemisah Ribu"
+
+#: core/kits/documents/tabs/settings-custom-css.php:17
+#: includes/managers/controls.php:1075
+msgid "Custom CSS"
+msgstr "CSS Tersuai"
+
+#: modules/promotions/widgets/pro-widget-promotion.php:75
+#: assets/js/ai-admin.js:7932 assets/js/ai-gutenberg.js:9780
+#: assets/js/ai-layout.js:3404 assets/js/ai-media-library.js:9561
+#: assets/js/ai-unify-product-images.js:9561 assets/js/ai.js:11026
+msgid "Go Pro"
+msgstr "Pergi Pro"
+
+#: includes/editor-templates/panel-elements.php:28
+msgid "Get more with Elementor Pro"
+msgstr "Dapatkan lebih banyak lagi dengan Elementor Pro"
+
+#: includes/base/element-base.php:925 includes/base/element-base.php:1089
+#: includes/widgets/common-base.php:982 includes/widgets/icon-list.php:285
+#: includes/widgets/icon.php:329 includes/widgets/text-editor.php:150
+#: includes/widgets/video.php:724 modules/shapes/widgets/text-path.php:220
+msgid "Off"
+msgstr "Matikan"
+
+#: includes/base/element-base.php:924 includes/base/element-base.php:1088
+#: includes/widgets/common-base.php:981 includes/widgets/icon-list.php:286
+#: includes/widgets/icon.php:330 includes/widgets/text-editor.php:151
+#: includes/widgets/video.php:725 modules/shapes/widgets/text-path.php:219
+msgid "On"
+msgstr "Hidupkan"
+
+#: includes/editor-templates/panel-elements.php:100
+msgid "With this feature, you can save a widget as global, then add it to multiple areas. All areas will be editable from one single place."
+msgstr "Dengan ciri ini, anda boleh menyimpan widget sebagai global, kemudian menambahnya ke beberapa kawasan. Semua kawasan akan dapat disunting dari satu tempat."
+
+#: includes/managers/controls.php:1093
+msgid "Meet Our Custom CSS"
+msgstr "Temui CSS Tersuai Kami"
+
+#: includes/managers/controls.php:1081
+msgid "Custom CSS lets you add CSS code to any widget, and see it render live right in the editor."
+msgstr "CSS tersuai membolehkan anda menambah kod CSS ke mana-mana widget, dan melihatnya dipaparkan secara langsung dalam penyunting."
+
+#: includes/editor-templates/panel-elements.php:99
+msgid "Meet Our Global Widget"
+msgstr "Perkenalkan Widget Global Kami"
+
+#: includes/widgets/traits/button-trait.php:38
+msgid "Extra Large"
+msgstr "Lebih Besar"
+
+#: includes/widgets/traits/button-trait.php:34
+msgid "Extra Small"
+msgstr "Lebih Kecil"
+
+#: includes/base/widget-base.php:312 includes/base/widget-base.php:321
+msgid "Skin"
+msgstr "Kulit"
+
+#: includes/settings/settings.php:298
+msgid "Improve Elementor"
+msgstr "Tambahbaik Elementor"
+
+#: includes/editor-templates/panel.php:173
+msgid "Update changes to page"
+msgstr "Kemas kini perubahan ke halaman"
+
+#: includes/editor-templates/panel.php:209
+msgid "%s are disabled"
+msgstr "%s telah dilumpuhkan"
+
+#: core/admin/admin-notices.php:241
+msgid "No thanks"
+msgstr "Tidak terima kasih"
+
+#: includes/elements/section.php:464
+msgid "Stretch Section"
+msgstr "Regangkan Bahagian"
+
+#: core/admin/admin-notices.php:229
+msgid "Learn more."
+msgstr "Ketahui lebih lanjut."
+
+#: core/settings/editor-preferences/model.php:124
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:4354
+msgid "Mobile"
+msgstr "Mudah Alih"
+
+#: includes/elements/section.php:1384
+msgid "Reverse Columns"
+msgstr "Kolum Bertentangan"
+
+#: includes/controls/dimensions.php:141 includes/controls/dimensions.php:144
+msgid "Link values together"
+msgstr "Pautkan nilai-nilai bersama"
+
+#: includes/widgets/shortcode.php:42 includes/widgets/shortcode.php:103
+msgid "Shortcode"
+msgstr "Kod Ringkas"
+
+#: includes/template-library/sources/remote.php:61
+msgid "Remote"
+msgstr "Jarak Jauh"
+
+#: includes/template-library/sources/local.php:1025
+msgid "Import Now"
+msgstr "Import Sekarang"
+
+#: includes/template-library/sources/local.php:1016
+msgid "Import Templates"
+msgstr "Import Templat"
+
+#: includes/template-library/sources/local.php:988
+msgid "Export Template"
+msgstr "Eksport Templat"
+
+#: includes/template-library/sources/cloud.php:106
+#: includes/template-library/sources/cloud.php:327
+#: includes/template-library/sources/local.php:500
+msgid "(no title)"
+msgstr "(tiada tajuk)"
+
+#: includes/template-library/sources/local.php:280
+msgctxt "Template Library"
+msgid "Type"
+msgstr "Jenis"
+
+#: includes/template-library/sources/local.php:228
+msgctxt "Template Library"
+msgid "Template"
+msgstr "Templat"
+
+#: includes/settings/tools.php:326
+msgid "Elementor Library automatically updates on a daily basis. You can also manually update it by clicking on the sync button."
+msgstr "Perpustakaan Elementor secara automatik dikemas kini setiap hari. Anda juga boleh mengemas kini secara manual dengan mengklik pada butang selaras."
+
+#: core/document-types/page.php:58 modules/library/documents/page.php:57
+#: assets/js/editor.js:10565
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:2
+msgid "Page"
+msgstr "Halaman"
+
+#: includes/editor-templates/templates.php:484
+msgid "Enter Template Name"
+msgstr "Masukkan Nama Templat"
+
+#: includes/editor-templates/templates.php:328
+#: includes/editor-templates/templates.php:361
+#: includes/editor-templates/templates.php:418
+#: includes/template-library/sources/local.php:1203 assets/js/app.js:11321
+msgid "Export"
+msgstr "Eksport"
+
+#: includes/editor-templates/templates.php:41
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:1473
+msgid "Back to Library"
+msgstr "Kembali ke Pustaka"
+
+#: includes/editor-templates/templates.php:305
+#: includes/editor-templates/templates.php:393
+#: includes/editor-templates/templates.php:439
+#: includes/editor-templates/templates.php:453 assets/js/ai-admin.js:6721
+#: assets/js/ai-gutenberg.js:8569 assets/js/ai-media-library.js:8350
+#: assets/js/ai-unify-product-images.js:8350 assets/js/ai.js:9815
+#: assets/js/editor.js:8516
+msgid "Insert"
+msgstr "Sisip"
+
+#: core/common/modules/connect/apps/library.php:16 assets/js/editor.js:11704
+msgid "Library"
+msgstr "Pustaka"
+
+#: includes/editor-templates/hotkeys.php:181
+#: includes/editor-templates/templates.php:554
+#: includes/editor-templates/templates.php:570
+#: includes/editor-templates/templates.php:584
+msgid "Template Library"
+msgstr "Pustaka Templat"
+
+#: core/base/document.php:172 includes/editor-templates/global.php:21
+#: includes/editor-templates/responsive-bar.php:65 includes/frontend.php:1417
+#: assets/js/ai-admin.js:588 assets/js/ai-gutenberg.js:2356
+#: assets/js/ai-layout.js:420 assets/js/ai-media-library.js:2217
+#: assets/js/ai-unify-product-images.js:2217 assets/js/ai.js:3002
+#: assets/js/app-packages.js:2027 assets/js/app-packages.js:3994
+#: assets/js/app-packages.js:4513 assets/js/app.js:2216 assets/js/app.js:4329
+#: assets/js/app.js:4732 assets/js/app.js:6840 assets/js/app.js:7671
+#: assets/js/app.js:11222 assets/js/cf70912a0f34653ad242.bundle.js:211
+#: assets/js/cf70912a0f34653ad242.bundle.js:212 assets/js/editor.js:49763
+#: assets/js/import-export-admin.js:313
+msgid "Close"
+msgstr "Tutup"
+
+#: includes/editor-templates/global.php:45
+msgid "Add Template"
+msgstr "Tambah Templat"
+
+#: includes/template-library/sources/local.php:209
+msgid "Local"
+msgstr "Setempat"
+
+#: core/common/modules/finder/categories/tools.php:28
+#: core/common/modules/finder/categories/tools.php:50
+#: includes/settings/admin-menu-items/tools-menu-item.php:29
+#: includes/settings/admin-menu-items/tools-menu-item.php:33
+#: includes/settings/tools.php:32 includes/settings/tools.php:33
+#: includes/settings/tools.php:453
+msgid "Tools"
+msgstr "Alat"
+
+#: includes/editor-templates/templates.php:18
+#: includes/editor-templates/templates.php:19 includes/settings/tools.php:322
+#: includes/settings/tools.php:325
+msgid "Sync Library"
+msgstr "Selaras Perpustakaan"
+
+#: includes/editor-templates/templates.php:221
+msgid "Stay tuned! More awesome templates coming real soon."
+msgstr "Tunggu! Lebih banyak template yang menarik bakal muncul."
+
+#: core/common/modules/finder/categories/general.php:49
+#: includes/template-library/sources/admin-menu-items/saved-templates-menu-item.php:23
+#: includes/template-library/sources/local.php:1731 assets/js/app.js:10342
+msgid "Saved Templates"
+msgstr "Templat Simpanan"
+
+#: app/modules/import-export/module.php:152
+#: app/modules/import-export/module.php:164 core/admin/admin-notices.php:328
+#: modules/apps/admin-apps-page.php:187 modules/safe-mode/module.php:359
+#: modules/safe-mode/module.php:368
+#: modules/safe-mode/mu-plugin/elementor-safe-mode.php:105
+#: assets/js/app-packages.js:2706 assets/js/app-packages.js:5662
+#: assets/js/app-packages.js:5770 assets/js/app.js:3140 assets/js/app.js:7124
+#: assets/js/app.js:8265 assets/js/app.js:9762 assets/js/app.js:10071
+#: assets/js/app.js:10117 assets/js/app.js:11221 assets/js/editor.js:17099
+#: assets/js/editor.js:30626 assets/js/editor.js:30657
+#: assets/js/editor.js:43029 assets/js/element-manager-admin.js:2169
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3842
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:17
+msgid "Learn More"
+msgstr "Ketahui Lebih Lanjut"
+
+#: core/base/traits/shared-widget-controls-trait.php:289
+#: includes/widgets/icon-box.php:490 includes/widgets/icon.php:294
+#: includes/widgets/image-box.php:503 includes/widgets/image.php:519
+#: includes/widgets/social-icons.php:577
+#: includes/widgets/traits/button-trait.php:465
+#: modules/floating-buttons/base/widget-contact-button-base.php:1474
+#: modules/floating-buttons/base/widget-contact-button-base.php:2510
+#: modules/floating-buttons/base/widget-floating-bars-base.php:748
+#: modules/nested-tabs/widgets/nested-tabs.php:601
+#: modules/shapes/widgets/text-path.php:452
+msgid "Hover Animation"
+msgstr "Animasi Apung"
+
+#: includes/elements/column.php:894 includes/elements/container.php:1832
+#: includes/elements/section.php:1341 includes/widgets/common-base.php:745
+#: modules/floating-buttons/base/widget-contact-button-base.php:1406
+#: modules/floating-buttons/base/widget-contact-button-base.php:2789
+#: modules/floating-buttons/base/widget-floating-bars-base.php:889
+msgid "Fast"
+msgstr "Laju"
+
+#: includes/elements/column.php:892 includes/elements/container.php:1830
+#: includes/elements/section.php:1339 includes/widgets/common-base.php:743
+#: modules/floating-buttons/base/widget-contact-button-base.php:1404
+#: modules/floating-buttons/base/widget-contact-button-base.php:2787
+#: modules/floating-buttons/base/widget-floating-bars-base.php:887
+msgid "Slow"
+msgstr "Perlahan"
+
+#: includes/elements/column.php:879 includes/elements/container.php:1817
+#: includes/elements/section.php:1326 includes/widgets/common-base.php:730
+#: includes/widgets/video.php:917
+#: modules/floating-buttons/base/widget-contact-button-base.php:1390
+#: modules/floating-buttons/base/widget-floating-bars-base.php:873
+msgid "Entrance Animation"
+msgstr "Animasi Masuk"
+
+#: includes/controls/box-shadow.php:73 includes/controls/text-shadow.php:76
+#: includes/widgets/tabs.php:189
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:43
+msgid "Vertical"
+msgstr "Menegak"
+
+#: includes/controls/box-shadow.php:68 includes/controls/text-shadow.php:71
+#: includes/widgets/tabs.php:193
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:42
+msgid "Horizontal"
+msgstr "Melintang"
+
+#: includes/controls/box-shadow.php:78 includes/controls/text-shadow.php:66
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:44
+msgid "Blur"
+msgstr "Kabur"
+
+#: includes/controls/box-shadow.php:83
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:45
+msgid "Spread"
+msgstr "Beza Nilai"
+
+#: includes/settings/settings.php:280
+msgid "Disable Default Colors"
+msgstr "Abaikan Warna Lalai"
+
+#: includes/widgets/testimonial.php:201
+msgid "Aside"
+msgstr "Sisipan"
+
+#: includes/widgets/testimonial.php:46 includes/widgets/testimonial.php:111
+msgid "Testimonial"
+msgstr "Testimoni"
+
+#: includes/widgets/social-icons.php:212 includes/widgets/social-icons.php:365
+msgid "Official Color"
+msgstr "Warna Rasmi"
+
+#: includes/widgets/icon-box.php:152 includes/widgets/icon.php:150
+#: includes/widgets/social-icons.php:285
+#: modules/floating-buttons/base/widget-contact-button-base.php:2084
+#: modules/floating-buttons/base/widget-contact-button-base.php:2175
+#: modules/floating-buttons/base/widget-contact-button-base.php:2868
+#: modules/floating-buttons/base/widget-floating-bars-base.php:845
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:119
+msgid "Rounded"
+msgstr "Bulat"
+
+#: includes/widgets/social-icons.php:42 includes/widgets/social-icons.php:107
+#: includes/widgets/social-icons.php:250
+msgid "Social Icons"
+msgstr "Ikon Sosial"
+
+#: includes/widgets/progress.php:123
+msgid "My Skill"
+msgstr "Kemahiran Saya"
+
+#: includes/widgets/audio.php:240
+#: modules/floating-buttons/base/widget-contact-button-base.php:358
+#: modules/floating-buttons/base/widget-contact-button-base.php:909
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:521
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:774
+msgid "Username"
+msgstr "Nama Pengguna"
+
+#: includes/widgets/audio.php:229
+msgid "Play Counts"
+msgstr "Kiraan Mainan"
+
+#: includes/widgets/audio.php:207
+msgid "Share Button"
+msgstr "Butang Kongsi"
+
+#: includes/widgets/audio.php:182 includes/widgets/video.php:561
+msgid "Download Button"
+msgstr "Butang Muat Turun"
+
+#: includes/widgets/audio.php:171
+msgid "Like Button"
+msgstr "Butang Suka"
+
+#: includes/widgets/audio.php:160
+msgid "Buy Button"
+msgstr "Butang Beli"
+
+#: includes/widgets/audio.php:130
+msgid "Visual Player"
+msgstr "Pemain Visual"
+
+#: core/base/providers/social-network-provider.php:168
+#: includes/widgets/audio.php:53 includes/widgets/audio.php:104
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: includes/elements/column.php:388 includes/elements/container.php:760
+#: includes/elements/section.php:644
+#: modules/floating-buttons/base/widget-floating-bars-base.php:981
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1480
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:81
+msgid "Background Overlay"
+msgstr "Tindihan Latar Belakang"
+
+#: core/admin/feedback.php:119
+msgid "Quick Feedback"
+msgstr "Maklumbalas Pantas"
+
+#: core/admin/feedback.php:111
+msgid "Please share the reason"
+msgstr "Sila kongsi sebab"
+
+#: core/admin/feedback.php:110
+msgid "Other"
+msgstr "Lain-lain"
+
+#: core/admin/feedback.php:101
+msgid "It's a temporary deactivation"
+msgstr "Ia adalah penangguhan sementara"
+
+#: core/admin/feedback.php:97
+msgid "I couldn't get the plugin to work"
+msgstr "Saya tidak dapat membolehkan pemalam untuk berfungsi"
+
+#: core/admin/feedback.php:94
+msgid "Please share which plugin"
+msgstr "Sila kongsi pemalam yang mana"
+
+#: core/admin/feedback.php:93
+msgid "I found a better plugin"
+msgstr "Saya temui pemalam yang lebih baik"
+
+#: core/admin/feedback.php:89
+msgid "I no longer need the plugin"
+msgstr "Saya tidak lagi memerlukan pemalam ini"
+
+#: core/admin/admin-notices.php:141 core/admin/admin-notices.php:149
+#: core/base/db-upgrades-manager.php:97
+msgid "Update Now"
+msgstr "Kemas Kini Sekarang"
+
+#: includes/elements/section.php:290
+msgid "Extended"
+msgstr "Diluaskan"
+
+#: includes/widgets/audio.php:218
+msgid "Comments"
+msgstr "Komen"
+
+#: core/admin/feedback.php:127
+msgid "If you have a moment, please share why you are deactivating Elementor:"
+msgstr "Sekiranya anda mempunyai masa, sila kongsikan kenapa anda nyahaktifkan Elementor:"
+
+#. translators: 1: Details URL, 2: Accessibility text, 3: Version number, 4:
+#. Update URL, 5: Accessibility text.
+#: core/admin/admin-notices.php:132
+msgid "There is a new version of Elementor Page Builder available. <a href=\"%1$s\" class=\"thickbox open-plugin-details-modal\" aria-label=\"%2$s\">View version %3$s details</a> or <a href=\"%4$s\" class=\"update-link\" aria-label=\"%5$s\">update now</a>."
+msgstr "Versi baharu Elementor Page Builder tersedia. <a href=\"%1$s\" class=\"thickbox open-plugin-details-modal\" aria-label=\"%2$s\">Lihat versi %3$s selanjutnya</a> atau <a href=\"%4$s\" class=\"update-link\" aria-label=\"%5$s\">kemaskini sekarang</a>."
+
+#. translators: %s: Elementor version.
+#: core/admin/admin-notices.php:136
+msgid "View Elementor version %s details"
+msgstr "Lihat perincian Versi Elementor %s"
+
+#: includes/widgets/image-carousel.php:343 includes/widgets/image.php:198
+msgid "Custom URL"
+msgstr "URL Tersuai"
+
+#: core/kits/documents/tabs/settings-background.php:18
+#: includes/elements/column.php:276 includes/elements/container.php:631
+#: includes/elements/section.php:533 includes/widgets/accordion.php:326
+#: includes/widgets/accordion.php:497 includes/widgets/common-base.php:781
+#: includes/widgets/toggle.php:358 includes/widgets/toggle.php:521
+#: modules/floating-buttons/base/widget-contact-button-base.php:1676
+#: modules/floating-buttons/base/widget-floating-bars-base.php:952
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1461
+#: assets/js/ai-admin.js:11330 assets/js/ai-gutenberg.js:13178
+#: assets/js/ai-media-library.js:12959
+#: assets/js/ai-unify-product-images.js:12959 assets/js/ai.js:14424
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:11
+msgid "Background"
+msgstr "Latar belakang"
+
+#: includes/elements/section.php:292
+msgid "Wider"
+msgstr "Lebih lebar"
+
+#: core/common/modules/finder/categories/general.php:29
+#: core/role-manager/role-manager.php:69 includes/managers/elements.php:302
+#: includes/settings/settings.php:252 includes/settings/settings.php:255
+#: includes/settings/tools.php:309
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:16
+msgid "General"
+msgstr "Am"
+
+#: includes/editor-templates/hotkeys.php:49 assets/js/editor.js:32761
+#: assets/js/editor.js:35074 assets/js/editor.js:44451
+#: assets/js/editor.js:45489
+msgid "Paste"
+msgstr "Tampal"
+
+#: includes/widgets/accordion.php:463 includes/widgets/divider.php:790
+#: includes/widgets/divider.php:957 includes/widgets/image-carousel.php:760
+#: includes/widgets/image-carousel.php:894
+#: includes/widgets/image-gallery.php:440 includes/widgets/image.php:652
+#: includes/widgets/rating.php:85 includes/widgets/social-icons.php:457
+#: includes/widgets/star-rating.php:352 includes/widgets/toggle.php:487
+#: modules/nested-accordion/widgets/nested-accordion.php:627
+#: modules/nested-tabs/widgets/nested-tabs.php:915
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:7
+msgid "Spacing"
+msgstr "Jarak"
+
+#: includes/widgets/image-carousel.php:577
+#: includes/widgets/image-carousel.php:640
+msgid "Outside"
+msgstr "Di luar"
+
+#: includes/widgets/image-carousel.php:576
+#: includes/widgets/image-carousel.php:641
+msgid "Inside"
+msgstr "Di dalam"
+
+#: includes/controls/groups/background.php:749
+#: includes/controls/groups/flex-container.php:29
+#: includes/widgets/image-carousel.php:534
+#: modules/nested-tabs/widgets/nested-tabs.php:191
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:51
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:151
+msgid "Direction"
+msgstr "Arah"
+
+#: includes/elements/container.php:535 includes/widgets/audio.php:143
+#: includes/widgets/image-carousel.php:416
+msgid "Additional Options"
+msgstr "Pilihan Tambahan"
+
+#: includes/widgets/alert.php:240
+msgid "Left Border Width"
+msgstr "Lebar Sempadan Kiri"
+
+#: includes/elements/column.php:888 includes/elements/container.php:1826
+#: includes/elements/section.php:1335 includes/widgets/common-base.php:739
+#: includes/widgets/counter.php:188
+#: modules/floating-buttons/base/widget-contact-button-base.php:1400
+#: modules/floating-buttons/base/widget-contact-button-base.php:2783
+#: modules/floating-buttons/base/widget-floating-bars-base.php:883
+#: modules/nested-accordion/widgets/nested-accordion.php:367
+msgid "Animation Duration"
+msgstr "Tempoh Animasi"
+
+#: includes/widgets/image-carousel.php:198
+msgid "Image Stretch"
+msgstr "Regangan Imej"
+
+#: includes/widgets/image-carousel.php:46
+#: includes/widgets/image-carousel.php:125
+#: includes/widgets/image-carousel.php:134
+msgid "Image Carousel"
+msgstr "Imej Karusel"
+
+#: includes/widgets/image-carousel.php:523
+msgid "Animation Speed"
+msgstr "Kelajuan Animasi"
+
+#: includes/widgets/video.php:535
+msgid "Intro Byline"
+msgstr "Nama Penulis Pengenalan"
+
+#: includes/controls/groups/image-size.php:303
+msgid "You can crop the original image size to any custom size. You can also set a single value for height or width in order to keep the original size ratio."
+msgstr "Anda boleh pangkas saiz imej asal ke saiz tersuai. Anda juga boleh tetapkan satu nilai pemalar untuk tinggi dan lebar untuk pastikan saiz nisbah asal kekal."
+
+#: includes/widgets/image-carousel.php:215
+msgid "Arrows and Dots"
+msgstr "Anak Panah dan Titik"
+
+#: includes/widgets/video.php:507
+msgid "Intro Title"
+msgstr "Tajuk Pengenalan"
+
+#: includes/widgets/video.php:521
+msgid "Intro Portrait"
+msgstr "Potret Pengenalan"
+
+#: includes/widgets/video.php:375
+msgid "Loop"
+msgstr "Gelungan"
+
+#: includes/widgets/video.php:330
+msgid "Video Options"
+msgstr "Pilihan Video"
+
+#: core/base/providers/social-network-provider.php:186
+#: includes/widgets/video.php:138
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: includes/controls/groups/background.php:103 includes/widgets/video.php:45
+#: includes/widgets/video.php:126 includes/widgets/video.php:739
+msgid "Video"
+msgstr "Video"
+
+#: includes/controls/image-dimensions.php:81
+msgid "The server does not have ImageMagick or GD installed and/or enabled! Any of these libraries are required for WordPress to be able to resize images. Please contact your server administrator to enable this before continuing."
+msgstr "Pelayan tidak mempunyai ImageMagick atau GD dipasang dan/atau dibolehkan! Mana-mana pustaka tersebut diperlukan bagi WordPress untuk dapat mengubah saiz imej. Sila hubungi pentadbir pelayan anda untuk membolehkannya sebelum meneruskan."
+
+#: includes/widgets/audio.php:251 includes/widgets/video.php:549
+msgid "Controls Color"
+msgstr "Kawalan Warna"
+
+#: includes/widgets/image-carousel.php:511
+msgid "Fade"
+msgstr "Pudar"
+
+#: includes/controls/media.php:362
+msgctxt "Image Size Control"
+msgid "Full"
+msgstr "Penuh"
+
+#: includes/widgets/image-carousel.php:506
+msgid "Effect"
+msgstr "Kesan"
+
+#: includes/elements/column.php:183 includes/widgets/icon-box.php:265
+#: includes/widgets/icon-list.php:573 includes/widgets/image-box.php:240
+msgid "Vertical Alignment"
+msgstr "Penjajaran Menegak"
+
+#: includes/controls/groups/background.php:634
+#: includes/widgets/image-carousel.php:493
+msgid "Infinite Loop"
+msgstr "Gelungan Tanpa Had"
+
+#: includes/widgets/image-carousel.php:217
+msgid "Dots"
+msgstr "Titik"
+
+#: includes/widgets/icon-box.php:172 includes/widgets/image-box.php:147
+msgid "This is the heading"
+msgstr "Ini adalah tajuk"
+
+#: includes/widgets/accordion.php:243 includes/widgets/counter.php:242
+#: includes/widgets/icon-box.php:207 includes/widgets/image-box.php:182
+#: includes/widgets/progress.php:131 includes/widgets/toggle.php:246
+#: modules/nested-accordion/widgets/nested-accordion.php:270
+msgid "Title HTML Tag"
+msgstr "Tajuk Tag HTML"
+
+#: includes/elements/column.php:837 includes/elements/container.php:1788
+#: includes/elements/section.php:1304 includes/widgets/common-base.php:701
+#: modules/floating-buttons/base/widget-contact-button-base.php:3114
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1522
+msgid "Add your custom class WITHOUT the dot. e.g: my-class"
+msgstr "Tambah class tersuai anda TANPA titik. seperti contoh: my-class"
+
+#: core/kits/documents/tabs/global-typography.php:200
+msgid "The list of fonts used if the chosen font is not available."
+msgstr "Senarai fon yang digunakan jika fon yang dipilih tidak tersedia."
+
+#: includes/widgets/wordpress.php:242
+msgid "Form"
+msgstr "Borang"
+
+#: includes/editor-templates/panel-elements.php:14 assets/js/editor.js:22039
+#: assets/js/editor.js:23938 assets/js/editor.js:24347
+#: assets/js/editor.js:39572
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:19
+#: assets/js/packages/editor-canvas/editor-canvas.js:2
+#: assets/js/packages/editor-canvas/editor-canvas.strings.js:6
+msgid "Elements"
+msgstr "Elemen"
+
+#: core/admin/admin.php:343 core/admin/menu/main.php:75
+#: core/common/modules/finder/categories/settings.php:29
+#: core/dynamic-tags/base-tag.php:171 includes/editor-templates/panel.php:80
+#: includes/managers/controls.php:339
+#: includes/settings/admin-menu-items/admin-menu-item.php:28
+#: includes/settings/settings.php:216
+#: modules/atomic-widgets/elements/div-block/div-block.php:62
+#: modules/usage/settings-reporter.php:13 assets/js/editor.js:9572
+#: assets/js/editor.js:40472 assets/js/editor.js:49880
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:29
+msgid "Settings"
+msgstr "Tetapan"
+
+#: includes/controls/groups/typography.php:180
+msgctxt "Typography Control"
+msgid "Oblique"
+msgstr "Serong"
+
+#: includes/controls/groups/typography.php:166
+msgctxt "Typography Control"
+msgid "Lowercase"
+msgstr "Huruf kecil"
+
+#: includes/controls/groups/typography.php:167
+msgctxt "Typography Control"
+msgid "Capitalize"
+msgstr "Huruf besar"
+
+#: includes/controls/groups/typography.php:165
+msgctxt "Typography Control"
+msgid "Uppercase"
+msgstr "Huruf besar"
+
+#: includes/controls/groups/typography.php:179
+msgctxt "Typography Control"
+msgid "Italic"
+msgstr "Italic"
+
+#: includes/base/element-base.php:1356 includes/controls/dimensions.php:84
+#: includes/elements/column.php:190 includes/elements/container.php:1178
+#: includes/elements/container.php:1660 includes/elements/section.php:408
+#: includes/elements/section.php:427 includes/elements/section.php:973
+#: includes/widgets/common-base.php:575 includes/widgets/counter.php:355
+#: includes/widgets/icon-box.php:277 includes/widgets/image-box.php:252
+#: modules/floating-buttons/base/widget-contact-button-base.php:3000
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1441
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:14
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:121
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:183
+msgid "Bottom"
+msgstr "Bawah"
+
+#: core/admin/admin.php:223 core/admin/admin.php:231 core/base/document.php:651
+#: modules/admin-bar/module.php:124 modules/gutenberg/module.php:101
+#: modules/gutenberg/module.php:112 modules/gutenberg/module.php:134
+#: assets/js/e-wc-product-editor.js:2677
+msgid "Edit with Elementor"
+msgstr "Sunting dengan Elementor"
+
+#: modules/gutenberg/module.php:98
+msgid "&#8592; Back to WordPress Editor"
+msgstr "&#8592; Kembali ke Penyunting WordPress"
+
+#: includes/fonts.php:71
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:210
+msgid "System"
+msgstr "Sistem"
+
+#: includes/fonts.php:76
+msgid "Google"
+msgstr "Google"
+
+#: includes/controls/groups/background.php:457
+msgctxt "Background Control"
+msgid "Repeat"
+msgstr "Ulang"
+
+#: includes/controls/groups/background.php:434
+msgctxt "Background Control"
+msgid "Fixed"
+msgstr "Tetap"
+
+#: includes/base/element-base.php:1328 includes/controls/dimensions.php:83
+#: includes/elements/column.php:743 includes/elements/container.php:1541
+#: includes/elements/section.php:1205 includes/widgets/common-base.php:458
+#: includes/widgets/common-base.php:459 includes/widgets/divider.php:482
+#: includes/widgets/divider.php:778 includes/widgets/divider.php:944
+#: includes/widgets/heading.php:263 includes/widgets/icon-box.php:251
+#: includes/widgets/icon-box.php:305 includes/widgets/icon-list.php:272
+#: includes/widgets/icon-list.php:554 includes/widgets/icon.php:197
+#: includes/widgets/image-box.php:225 includes/widgets/image-box.php:280
+#: includes/widgets/image-carousel.php:539
+#: includes/widgets/image-carousel.php:845
+#: includes/widgets/image-gallery.php:379 includes/widgets/image.php:271
+#: includes/widgets/image.php:589 includes/widgets/social-icons.php:336
+#: includes/widgets/star-rating.php:227 includes/widgets/tabs.php:434
+#: includes/widgets/testimonial.php:234 includes/widgets/text-editor.php:270
+#: includes/widgets/traits/button-trait.php:263
+#: modules/floating-buttons/base/widget-contact-button-base.php:1138
+#: modules/floating-buttons/base/widget-contact-button-base.php:2404
+#: modules/floating-buttons/base/widget-contact-button-base.php:2946
+#: modules/floating-buttons/base/widget-floating-bars-base.php:456
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1057
+#: modules/shapes/widgets/text-path.php:185
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:13
+#: assets/js/packages/editor-controls/editor-controls.strings.js:15
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:116
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:119
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:182
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:184
+msgid "Right"
+msgstr "Kanan"
+
+#: includes/base/element-base.php:1348 includes/controls/dimensions.php:82
+#: includes/elements/column.php:188 includes/elements/container.php:1177
+#: includes/elements/container.php:1656 includes/elements/section.php:406
+#: includes/elements/section.php:425 includes/elements/section.php:972
+#: includes/widgets/common-base.php:571 includes/widgets/counter.php:347
+#: includes/widgets/icon-box.php:247 includes/widgets/icon-box.php:269
+#: includes/widgets/image-box.php:221 includes/widgets/image-box.php:244
+#: includes/widgets/testimonial.php:205 includes/widgets/video.php:967
+#: modules/floating-buttons/base/widget-contact-button-base.php:2992
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1437
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:11
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:120
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:180
+msgid "Top"
+msgstr "Atas"
+
+#: includes/base/element-base.php:1320 includes/controls/dimensions.php:85
+#: includes/elements/column.php:735 includes/elements/container.php:1540
+#: includes/elements/section.php:1197 includes/widgets/common-base.php:458
+#: includes/widgets/common-base.php:459 includes/widgets/divider.php:474
+#: includes/widgets/divider.php:770 includes/widgets/divider.php:936
+#: includes/widgets/heading.php:255 includes/widgets/icon-box.php:243
+#: includes/widgets/icon-box.php:297 includes/widgets/icon-list.php:264
+#: includes/widgets/icon-list.php:546 includes/widgets/icon.php:189
+#: includes/widgets/image-box.php:217 includes/widgets/image-box.php:272
+#: includes/widgets/image-carousel.php:538
+#: includes/widgets/image-carousel.php:837
+#: includes/widgets/image-gallery.php:371 includes/widgets/image.php:263
+#: includes/widgets/image.php:581 includes/widgets/social-icons.php:328
+#: includes/widgets/star-rating.php:219 includes/widgets/tabs.php:426
+#: includes/widgets/testimonial.php:226 includes/widgets/text-editor.php:262
+#: includes/widgets/traits/button-trait.php:255
+#: modules/floating-buttons/base/widget-contact-button-base.php:1134
+#: modules/floating-buttons/base/widget-contact-button-base.php:2400
+#: modules/floating-buttons/base/widget-contact-button-base.php:2938
+#: modules/floating-buttons/base/widget-floating-bars-base.php:452
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1053
+#: modules/shapes/widgets/text-path.php:177
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:12
+#: assets/js/packages/editor-controls/editor-controls.strings.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:117
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:118
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:181
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:185
+msgid "Left"
+msgstr "Kiri"
+
+#: includes/controls/groups/background.php:433
+msgctxt "Background Control"
+msgid "Scroll"
+msgstr "Tatal"
+
+#: includes/controls/groups/background.php:428
+msgctxt "Background Control"
+msgid "Attachment"
+msgstr "Lampiran"
+
+#: includes/controls/groups/typography.php:138
+#: includes/controls/groups/typography.php:299
+msgctxt "Typography Control"
+msgid "Weight"
+msgstr "Berat"
+
+#: includes/controls/groups/typography.php:106
+msgctxt "Typography Control"
+msgid "Family"
+msgstr "Keluarga"
+
+#: includes/controls/groups/typography.php:113
+msgctxt "Typography Control"
+msgid "Size"
+msgstr "Saiz"
+
+#: includes/controls/groups/border.php:68 includes/widgets/divider.php:345
+#: includes/widgets/icon-list.php:303
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:190
+msgid "Dashed"
+msgstr "Putus-putus"
+
+#: includes/controls/groups/border.php:67 includes/widgets/divider.php:344
+#: includes/widgets/icon-list.php:302
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:191
+msgid "Dotted"
+msgstr "Titik-titik"
+
+#: includes/controls/groups/border.php:65 includes/widgets/divider.php:342
+#: includes/widgets/icon-list.php:300 includes/widgets/star-rating.php:188
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:189
+msgid "Solid"
+msgstr "Pepejal"
+
+#: core/kits/documents/tabs/theme-style-typography.php:109
+#: includes/elements/container.php:597 includes/widgets/audio.php:111
+#: includes/widgets/heading.php:177 includes/widgets/icon-box.php:195
+#: includes/widgets/icon-list.php:169 includes/widgets/icon.php:164
+#: includes/widgets/image-box.php:170 includes/widgets/image-carousel.php:337
+#: includes/widgets/image-carousel.php:351
+#: includes/widgets/image-gallery.php:186 includes/widgets/image.php:192
+#: includes/widgets/image.php:209 includes/widgets/social-icons.php:194
+#: includes/widgets/testimonial.php:183
+#: includes/widgets/traits/button-trait.php:99 includes/widgets/video.php:150
+#: includes/widgets/video.php:175 includes/widgets/video.php:199
+#: modules/floating-buttons/base/widget-contact-button-base.php:418
+#: modules/floating-buttons/base/widget-contact-button-base.php:931
+#: modules/floating-buttons/base/widget-contact-button-base.php:1059
+#: modules/floating-buttons/base/widget-floating-bars-base.php:164
+#: modules/floating-buttons/base/widget-floating-bars-base.php:350
+#: modules/floating-buttons/base/widget-floating-bars-base.php:568
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:263
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:405
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:640
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1096
+#: modules/shapes/widgets/text-path.php:158
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:18
+msgid "Link"
+msgstr "Pautan"
+
+#: core/kits/documents/tabs/settings-background.php:79
+#: core/kits/documents/tabs/settings-lightbox.php:99
+#: core/kits/documents/tabs/settings-lightbox.php:116
+#: includes/controls/animation.php:155 includes/controls/groups/border.php:64
+#: includes/controls/groups/flex-item.php:130
+#: includes/controls/groups/typography.php:193
+#: includes/controls/hover-animation.php:129 includes/controls/icons.php:108
+#: includes/controls/icons.php:194 includes/elements/container.php:1169
+#: includes/elements/section.php:964 includes/widgets/divider.php:501
+#: includes/widgets/image-carousel.php:218
+#: includes/widgets/image-carousel.php:341
+#: includes/widgets/image-carousel.php:393
+#: includes/widgets/image-gallery.php:174
+#: includes/widgets/image-gallery.php:192 includes/widgets/image.php:161
+#: includes/widgets/image.php:196 includes/widgets/video.php:579
+#: modules/nested-tabs/widgets/nested-tabs.php:406 assets/js/ai-admin.js:11303
+#: assets/js/ai-admin.js:11309 assets/js/ai-admin.js:11321
+#: assets/js/ai-admin.js:11332 assets/js/ai-admin.js:11343
+#: assets/js/ai-admin.js:11354 assets/js/ai-admin.js:11370
+#: assets/js/ai-gutenberg.js:13151 assets/js/ai-gutenberg.js:13157
+#: assets/js/ai-gutenberg.js:13169 assets/js/ai-gutenberg.js:13180
+#: assets/js/ai-gutenberg.js:13191 assets/js/ai-gutenberg.js:13202
+#: assets/js/ai-gutenberg.js:13218 assets/js/ai-media-library.js:12932
+#: assets/js/ai-media-library.js:12938 assets/js/ai-media-library.js:12950
+#: assets/js/ai-media-library.js:12961 assets/js/ai-media-library.js:12972
+#: assets/js/ai-media-library.js:12983 assets/js/ai-media-library.js:12999
+#: assets/js/ai-unify-product-images.js:12932
+#: assets/js/ai-unify-product-images.js:12938
+#: assets/js/ai-unify-product-images.js:12950
+#: assets/js/ai-unify-product-images.js:12961
+#: assets/js/ai-unify-product-images.js:12972
+#: assets/js/ai-unify-product-images.js:12983
+#: assets/js/ai-unify-product-images.js:12999 assets/js/ai.js:14397
+#: assets/js/ai.js:14403 assets/js/ai.js:14415 assets/js/ai.js:14426
+#: assets/js/ai.js:14437 assets/js/ai.js:14448 assets/js/ai.js:14464
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:43
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:52
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:105
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:158
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:159
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:188
+msgid "None"
+msgstr "Tiada"
+
+#: includes/editor-templates/global.php:34
+msgid "Add New Section"
+msgstr "Tambah Bahagian Baharu"
+
+#: core/admin/admin.php:242
+#: core/editor/loader/v1/templates/editor-body-v1-view.php:23
+#: core/editor/loader/v2/templates/editor-body-v2-view.php:23
+#: includes/editor-templates/templates.php:54 modules/gutenberg/module.php:123
+#: assets/js/ai-admin.js:1741 assets/js/ai-gutenberg.js:3509
+#: assets/js/ai-media-library.js:3370 assets/js/ai-unify-product-images.js:3370
+#: assets/js/ai.js:4155 assets/js/app-packages.js:5283
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:236
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:46
+msgid "Loading"
+msgstr "Memuatkan"
+
+#: includes/controls/repeater.php:178
+#: modules/floating-buttons/base/widget-contact-button-base.php:1005
+#: modules/floating-buttons/base/widget-floating-bars-base.php:367
+#: modules/nested-accordion/widgets/nested-accordion.php:161
+msgid "Add Item"
+msgstr "Tambah Butir"
+
+#: includes/controls/icon.php:876 includes/controls/icon.php:877
+msgid "Select Icon"
+msgstr "Pilih Ikon"
+
+#: includes/controls/groups/typography.php:173
+msgctxt "Typography Control"
+msgid "Style"
+msgstr "Gaya"
+
+#: includes/controls/image-dimensions.php:102
+#: includes/editor-templates/panel.php:175
+#: includes/editor-templates/templates.php:446
+#: modules/history/views/revisions-panel-template.php:14
+#: assets/js/editor.js:10267 assets/js/editor.js:40553
+msgid "Apply"
+msgstr "Kenakan"
+
+#: modules/history/views/revisions-panel-template.php:11
+#: assets/js/editor.js:47353
+msgid "Discard"
+msgstr "Buang"
+
+#: includes/controls/structure.php:65
+msgid "Reset"
+msgstr "Set semula"
+
+#: core/editor/loader/v1/templates/editor-body-v1-view.php:31
+#: core/editor/loader/v2/templates/editor-body-v2-view.php:33
+#: includes/editor-templates/templates.php:296 assets/js/ai-admin.js:7576
+#: assets/js/ai-gutenberg.js:9424 assets/js/ai-layout.js:3048
+#: assets/js/ai-media-library.js:9205 assets/js/ai-unify-product-images.js:9205
+#: assets/js/ai.js:10670 assets/js/editor.js:30284
+msgid "Preview"
+msgstr "Pratonton"
+
+#: includes/editor-templates/hotkeys.php:81
+#: includes/editor-templates/templates.php:22
+#: includes/editor-templates/templates.php:23
+#: includes/editor-templates/templates.php:477
+#: includes/editor-templates/templates.php:489 assets/js/e-home-screen.js:246
+#: assets/js/editor.js:10643 assets/js/editor.js:47352
+#: assets/js/element-manager-admin.js:2412
+#: assets/js/kit-elements-defaults-editor.js:598
+msgid "Save"
+msgstr "Simpan"
+
+#. Plugin Name of the plugin
+#: elementor.php app/view.php:23 core/admin/admin.php:292
+#: core/admin/admin.php:409 core/admin/admin.php:487
+#: core/admin/menu/main.php:17 core/admin/menu/main.php:18
+#: core/documents-manager.php:384 core/upgrade/custom-tasks-manager.php:29
+#: core/upgrade/manager.php:47 includes/editor-templates/navigator.php:101
+#: includes/editor-templates/panel-elements.php:98
+#: includes/editor-templates/panel.php:208
+#: includes/editor-templates/templates.php:220 includes/plugin.php:867
+#: includes/settings/admin-menu-items/admin-menu-item.php:29
+#: includes/settings/settings.php:91 includes/settings/settings.php:92
+#: includes/settings/settings.php:487 modules/compatibility-tag/module.php:36
+#: modules/history/views/history-panel-template.php:23
+#: modules/history/views/revisions-panel-template.php:38
+#: assets/js/app-packages.js:1821 assets/js/app.js:2010
+msgid "Elementor"
+msgstr "Elementor"
+
+#: core/kits/views/trash-kit-confirmation.php:30
+#: includes/editor-templates/hotkeys.php:66
+#: includes/editor-templates/templates.php:168
+#: includes/editor-templates/templates.php:339
+#: includes/editor-templates/templates.php:372
+#: includes/editor-templates/templates.php:429 assets/js/editor.js:11011
+#: assets/js/editor.js:11030 assets/js/editor.js:11191
+#: assets/js/editor.js:30345 assets/js/editor.js:32826
+#: assets/js/editor.js:50071 assets/js/import-export-admin.js:272
+#: assets/js/packages/editor-global-classes/editor-global-classes.js:2
+#: assets/js/packages/editor-global-classes/editor-global-classes.js:6
+#: assets/js/packages/editor-global-classes/editor-global-classes.strings.js:5
+#: assets/js/packages/editor-global-classes/editor-global-classes.strings.js:18
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.js:2
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:21
+#: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:29
+msgid "Delete"
+msgstr "Hapus"
+
+#: core/kits/manager.php:139 includes/controls/groups/background.php:329
+#: includes/controls/groups/background.php:487
+#: includes/controls/groups/flex-item.php:24
+#: includes/controls/groups/flex-item.php:93
+#: includes/controls/groups/flex-item.php:142
+#: includes/controls/groups/image-size.php:383
+#: includes/elements/container.php:1430 includes/elements/container.php:1474
+#: includes/elements/section.php:293 includes/maintenance-mode.php:238
+#: includes/widgets/common-base.php:144 includes/widgets/common-base.php:234
+#: includes/widgets/common-base.php:306 includes/widgets/common-base.php:350
+#: includes/widgets/common-base.php:1046 includes/widgets/common-base.php:1103
+#: includes/widgets/image-carousel.php:764
+#: includes/widgets/image-gallery.php:290 includes/widgets/social-icons.php:213
+#: includes/widgets/social-icons.php:366
+#: modules/floating-buttons/base/widget-contact-button-base.php:1212
+#: modules/floating-buttons/base/widget-contact-button-base.php:1264
+#: modules/floating-buttons/base/widget-contact-button-base.php:1351
+#: modules/floating-buttons/base/widget-contact-button-base.php:1560
+#: modules/floating-buttons/base/widget-contact-button-base.php:1726
+#: modules/floating-buttons/base/widget-contact-button-base.php:2290
+#: modules/floating-buttons/base/widget-contact-button-base.php:2616
+#: modules/floating-buttons/base/widget-contact-button-base.php:2685
+#: modules/floating-buttons/base/widget-contact-button-base.php:2816
+#: modules/shapes/module.php:52 assets/js/editor.js:47903
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:91
+#: assets/js/packages/editor-controls/editor-controls.strings.js:107
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:137
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:144
+msgid "Custom"
+msgstr "Tersuai"
+
+#: core/kits/documents/tabs/theme-style-buttons.php:91
+#: core/kits/documents/tabs/theme-style-form-fields.php:117
+#: core/kits/documents/tabs/theme-style-images.php:63
+#: core/kits/documents/tabs/theme-style-typography.php:119
+#: includes/base/element-base.php:881
+#: includes/controls/groups/typography.php:152
+#: includes/controls/groups/typography.php:168
+#: includes/controls/groups/typography.php:178 includes/elements/column.php:286
+#: includes/elements/column.php:401 includes/elements/column.php:450
+#: includes/elements/column.php:557 includes/elements/column.php:893
+#: includes/elements/container.php:644 includes/elements/container.php:773
+#: includes/elements/container.php:847 includes/elements/container.php:992
+#: includes/elements/container.php:1831 includes/elements/section.php:543
+#: includes/elements/section.php:654 includes/elements/section.php:718
+#: includes/elements/section.php:841 includes/elements/section.php:1340
+#: includes/widgets/alert.php:412 includes/widgets/common-base.php:744
+#: includes/widgets/common-base.php:791 includes/widgets/common-base.php:866
+#: includes/widgets/google-maps.php:221 includes/widgets/heading.php:312
+#: includes/widgets/heading.php:344 includes/widgets/icon-box.php:392
+#: includes/widgets/icon-box.php:663 includes/widgets/icon-list.php:426
+#: includes/widgets/icon-list.php:655 includes/widgets/icon.php:213
+#: includes/widgets/image-box.php:414 includes/widgets/image-box.php:563
+#: includes/widgets/image.php:434 includes/widgets/text-editor.php:336
+#: includes/widgets/traits/button-trait.php:339
+#: modules/floating-buttons/base/widget-contact-button-base.php:1199
+#: modules/floating-buttons/base/widget-contact-button-base.php:1405
+#: modules/floating-buttons/base/widget-contact-button-base.php:1977
+#: modules/floating-buttons/base/widget-contact-button-base.php:2472
+#: modules/floating-buttons/base/widget-contact-button-base.php:2603
+#: modules/floating-buttons/base/widget-contact-button-base.php:2788
+#: modules/floating-buttons/base/widget-floating-bars-base.php:656
+#: modules/floating-buttons/base/widget-floating-bars-base.php:888
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1374
+#: modules/nested-accordion/widgets/nested-accordion.php:671
+#: modules/nested-accordion/widgets/nested-accordion.php:721
+#: modules/nested-tabs/widgets/nested-tabs.php:493
+#: modules/nested-tabs/widgets/nested-tabs.php:737
+#: modules/nested-tabs/widgets/nested-tabs.php:937
+#: modules/shapes/widgets/text-path.php:409
+#: modules/shapes/widgets/text-path.php:501
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:75
+msgid "Normal"
+msgstr "Biasa"
+
+#: core/admin/admin.php:621 core/admin/menu/main.php:41
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:2
+msgid "Help"
+msgstr "Bantuan"
+
+#: core/settings/editor-preferences/model.php:125
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:4345
+msgid "Tablet"
+msgstr "Tablet"
+
+#: includes/editor-templates/hotkeys.php:172
+#: includes/editor-templates/panel.php:99
+msgid "Responsive Mode"
+msgstr "Mod Responsif"
+
+#: includes/editor-templates/panel.php:74
+#: includes/editor-templates/panel.php:75
+msgid "Widgets Panel"
+msgstr "Panel Widget"
+
+#: includes/editor-templates/panel.php:69
+#: includes/editor-templates/panel.php:70
+msgid "Menu"
+msgstr "Menu"
+
+#: includes/elements/column.php:924 includes/elements/container.php:1869
+#: includes/elements/section.php:1372 includes/managers/controls.php:337
+#: includes/widgets/common-base.php:1220
+#: modules/floating-buttons/base/widget-contact-button-base.php:3059
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1467
+msgid "Responsive"
+msgstr "Responsif"
+
+#: core/common/modules/finder/categories/settings.php:59
+#: core/dynamic-tags/tag.php:88 includes/elements/column.php:763
+#: includes/elements/section.php:1225 includes/managers/controls.php:336
+#: includes/settings/settings.php:329 includes/settings/settings.php:332
+#: modules/floating-buttons/base/widget-contact-button-base.php:2919
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1419
+#: modules/floating-buttons/module.php:78
+#: modules/floating-buttons/module.php:83 assets/js/editor.js:9578
+#: assets/js/editor.js:39380
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3180
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3184
+#: assets/js/onboarding.16755744e5ca197ffd37.bundle.js:1444
+msgid "Advanced"
+msgstr "Lanjutan"
+
+#: includes/managers/controls.php:335 includes/widgets/divider.php:385
+#: includes/widgets/icon-list.php:297 assets/js/ai-admin.js:10518
+#: assets/js/ai-gutenberg.js:12366 assets/js/ai-media-library.js:12147
+#: assets/js/ai-unify-product-images.js:12147 assets/js/ai.js:13612
+#: assets/js/editor.js:9575 assets/js/editor.js:39377
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:17
+msgid "Style"
+msgstr "Gaya"
+
+#: includes/managers/controls.php:334 includes/widgets/accordion.php:145
+#: includes/widgets/accordion.php:489 includes/widgets/alert.php:148
+#: includes/widgets/icon-box.php:617 includes/widgets/image-box.php:517
+#: includes/widgets/tabs.php:141 includes/widgets/tabs.php:450
+#: includes/widgets/testimonial.php:118 includes/widgets/testimonial.php:261
+#: includes/widgets/toggle.php:145 includes/widgets/toggle.php:513
+#: modules/atomic-widgets/elements/atomic-button/atomic-button.php:58
+#: modules/atomic-widgets/elements/atomic-heading/atomic-heading.php:62
+#: modules/atomic-widgets/elements/atomic-image/atomic-image.php:57
+#: modules/atomic-widgets/elements/atomic-paragraph/atomic-paragraph.php:58
+#: modules/atomic-widgets/elements/atomic-svg/atomic-svg.php:55
+#: modules/nested-accordion/widgets/nested-accordion.php:492
+#: modules/nested-tabs/widgets/nested-tabs.php:990 assets/js/app.js:10350
+#: assets/js/app.js:10842 assets/js/editor.js:39374
+msgid "Content"
+msgstr "Kandungan"
+
+#: includes/controls/groups/grid-container.php:42
+#: includes/widgets/image-gallery.php:160 includes/widgets/social-icons.php:295
+#: includes/widgets/text-editor.php:177
+msgid "Columns"
+msgstr "Lajur"
+
+#: modules/floating-buttons/base/widget-contact-button-base.php:1207
+#: modules/floating-buttons/base/widget-contact-button-base.php:1259
+#: modules/floating-buttons/base/widget-contact-button-base.php:1346
+#: modules/floating-buttons/base/widget-contact-button-base.php:1555
+#: modules/floating-buttons/base/widget-contact-button-base.php:1721
+#: modules/floating-buttons/base/widget-contact-button-base.php:2611
+#: modules/floating-buttons/base/widget-contact-button-base.php:2680
+#: assets/js/styleguide-app.a6e297c616479b98c03d.bundle.js:444
+msgid "Colors"
+msgstr "Warna-warna"
+
+#: includes/elements/column.php:731 includes/elements/section.php:1193
+msgid "Text Align"
+msgstr "Jajaran Teks"
+
+#: includes/elements/column.php:707 includes/elements/section.php:1169
+#: includes/widgets/heading.php:374 includes/widgets/text-editor.php:358
+#: includes/widgets/text-editor.php:378
+msgid "Link Color"
+msgstr "Warna Pautan"
+
+#: includes/elements/column.php:683 includes/elements/section.php:1145
+msgid "Heading Color"
+msgstr "Warna Tajuk"
+
+#: core/kits/documents/tabs/theme-style-typography.php:18
+#: core/kits/documents/tabs/theme-style-typography.php:37
+#: includes/controls/groups/typography.php:436 includes/elements/column.php:674
+#: includes/elements/section.php:1137 assets/js/editor-modules.js:1430
+#: assets/js/editor.js:45161
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:10
+msgid "Typography"
+msgstr "Tipografi"
+
+#: includes/controls/gaps.php:57
+#: includes/controls/groups/grid-container.php:119
+#: includes/elements/column.php:61
+#: assets/js/packages/editor-controls/editor-controls.js:65
+#: assets/js/packages/editor-controls/editor-controls.strings.js:34
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:148
+msgid "Column"
+msgstr "Lajur"
+
+#: includes/elements/section.php:78 modules/library/documents/section.php:43
+#: assets/js/container-converter.js:95 assets/js/editor.js:10566
+msgid "Section"
+msgstr "Bahagian"
+
+#: includes/base/element-base.php:1324 includes/base/element-base.php:1352
+#: includes/controls/groups/flex-container.php:101
+#: includes/controls/groups/flex-container.php:137
+#: includes/controls/groups/flex-item.php:59
+#: includes/controls/groups/grid-container.php:139
+#: includes/controls/groups/grid-container.php:167
+#: includes/elements/column.php:217 includes/elements/column.php:739
+#: includes/elements/section.php:1201 includes/widgets/common-base.php:412
+#: includes/widgets/counter.php:322 includes/widgets/counter.php:396
+#: includes/widgets/counter.php:432 includes/widgets/divider.php:478
+#: includes/widgets/divider.php:774 includes/widgets/divider.php:940
+#: includes/widgets/heading.php:259 includes/widgets/icon-box.php:301
+#: includes/widgets/icon-list.php:268 includes/widgets/icon-list.php:550
+#: includes/widgets/icon-list.php:581 includes/widgets/icon.php:193
+#: includes/widgets/image-box.php:276 includes/widgets/image-carousel.php:740
+#: includes/widgets/image-carousel.php:841
+#: includes/widgets/image-gallery.php:375 includes/widgets/image.php:267
+#: includes/widgets/image.php:585 includes/widgets/rating.php:207
+#: includes/widgets/social-icons.php:332 includes/widgets/star-rating.php:223
+#: includes/widgets/tabs.php:213 includes/widgets/tabs.php:243
+#: includes/widgets/tabs.php:430 includes/widgets/testimonial.php:230
+#: includes/widgets/text-editor.php:266
+#: includes/widgets/traits/button-trait.php:259
+#: includes/widgets/traits/button-trait.php:291 includes/widgets/video.php:966
+#: modules/floating-buttons/base/widget-contact-button-base.php:2942
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1193
+#: modules/nested-accordion/widgets/nested-accordion.php:177
+#: modules/nested-tabs/widgets/nested-tabs.php:238
+#: modules/nested-tabs/widgets/nested-tabs.php:280
+#: modules/nested-tabs/widgets/nested-tabs.php:350
+#: modules/shapes/widgets/text-path.php:181
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:59
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:128
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:164
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:169
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:174
+msgid "Center"
+msgstr "Tengah"
+
+#: core/kits/documents/tabs/settings-lightbox.php:163
+#: core/kits/documents/tabs/theme-style-buttons.php:98
+#: core/kits/documents/tabs/theme-style-buttons.php:173
+#: core/kits/documents/tabs/theme-style-form-fields.php:176
+#: core/kits/documents/tabs/theme-style-typography.php:55
+#: includes/elements/column.php:695 includes/elements/section.php:1157
+#: includes/widgets/alert.php:270 includes/widgets/alert.php:310
+#: includes/widgets/counter.php:499 includes/widgets/counter.php:553
+#: includes/widgets/heading.php:351 includes/widgets/image-carousel.php:863
+#: includes/widgets/image-gallery.php:400 includes/widgets/image.php:607
+#: includes/widgets/progress.php:339 includes/widgets/star-rating.php:258
+#: includes/widgets/testimonial.php:269 includes/widgets/testimonial.php:367
+#: includes/widgets/testimonial.php:412 includes/widgets/text-editor.php:343
+#: includes/widgets/traits/button-trait.php:347
+#: includes/widgets/traits/button-trait.php:400
+#: modules/floating-buttons/base/widget-contact-button-base.php:1581
+#: modules/floating-buttons/base/widget-contact-button-base.php:1613
+#: modules/floating-buttons/base/widget-contact-button-base.php:1744
+#: modules/floating-buttons/base/widget-contact-button-base.php:1775
+#: modules/floating-buttons/base/widget-contact-button-base.php:1806
+#: modules/floating-buttons/base/widget-contact-button-base.php:2114
+#: modules/floating-buttons/base/widget-contact-button-base.php:2321
+#: modules/floating-buttons/base/widget-contact-button-base.php:2349
+#: modules/floating-buttons/base/widget-contact-button-base.php:2642
+#: modules/floating-buttons/base/widget-contact-button-base.php:2711
+#: modules/floating-buttons/base/widget-floating-bars-base.php:663
+#: modules/floating-buttons/base/widget-floating-bars-base.php:697
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1381
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1401
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1105
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1301
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1329
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1357
+msgid "Text Color"
+msgstr "Warna Teks"
+
+#: includes/editor-templates/hotkeys.php:125
+#: includes/editor-templates/navigator.php:38
+#: includes/editor-templates/panel.php:86
+#: includes/editor-templates/panel.php:90 includes/elements/section.php:511
+#: includes/elements/section.php:519 assets/js/editor.js:33995
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:12
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:8
+msgid "Structure"
+msgstr "Struktur"
+
+#: includes/elements/section.php:401
+msgid "Column Position"
+msgstr "Kedudukan Lajur"
+
+#: includes/elements/container.php:472 includes/elements/section.php:327
+#: includes/elements/section.php:367
+msgid "Min Height"
+msgstr "Tinggi Min"
+
+#: includes/controls/image-dimensions.php:100
+#: includes/elements/container.php:1267 includes/elements/section.php:321
+#: includes/elements/section.php:361 includes/elements/section.php:1062
+#: includes/widgets/google-maps.php:192 includes/widgets/icon-list.php:363
+#: includes/widgets/image.php:354 includes/widgets/progress.php:266
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:83
+msgid "Height"
+msgstr "Tinggi"
+
+#: includes/elements/section.php:291
+msgid "Wide"
+msgstr "Lebar"
+
+#: includes/elements/section.php:289
+msgid "Narrow"
+msgstr "Sempit"
+
+#: includes/elements/section.php:288
+msgid "No Gap"
+msgstr "Tiada Jurang"
+
+#: includes/elements/section.php:283 includes/widgets/text-editor.php:202
+msgid "Columns Gap"
+msgstr "Jurang Lajur"
+
+#: core/kits/documents/tabs/settings-layout.php:55
+#: includes/elements/container.php:379 includes/elements/section.php:249
+#: includes/widgets/video.php:942
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1587
+msgid "Content Width"
+msgstr "Lebar Kandungan"
+
+#: includes/elements/container.php:384 includes/elements/section.php:254
+#: includes/widgets/common-base.php:232 includes/widgets/icon-list.php:216
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1551
+msgid "Full Width"
+msgstr "Kelebaran Penuh"
+
+#: includes/elements/container.php:383 includes/elements/section.php:253
+msgid "Boxed"
+msgstr "Berkotak"
+
+#: core/settings/editor-preferences/model.php:91
+#: includes/controls/groups/background.php:499
+#: includes/controls/image-dimensions.php:95
+#: includes/elements/container.php:393 includes/elements/container.php:1233
+#: includes/elements/section.php:263 includes/elements/section.php:1028
+#: includes/widgets/common-base.php:227 includes/widgets/divider.php:443
+#: includes/widgets/icon-list.php:344 includes/widgets/image-box.php:362
+#: includes/widgets/image.php:284
+#: modules/floating-buttons/base/widget-contact-button-base.php:2840
+#: modules/nested-tabs/widgets/nested-tabs.php:312
+#: modules/shapes/widgets/text-path.php:540
+#: modules/shapes/widgets/text-path.php:611
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:82
+msgid "Width"
+msgstr "Lebar"
+
+#: core/kits/documents/tabs/settings-layout.php:24
+#: includes/elements/column.php:118 includes/elements/container.php:1362
+#: includes/elements/section.php:231 includes/managers/controls.php:338
+#: includes/managers/elements.php:284 includes/widgets/common-base.php:182
+#: includes/widgets/icon-list.php:117
+#: modules/floating-buttons/base/widget-contact-button-base.php:2926
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1425
+#: modules/nested-accordion/widgets/nested-accordion.php:107
+#: assets/js/editor.js:39383
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:6
+msgid "Layout"
+msgstr "Susun Atur"
+
+#: core/kits/documents/tabs/global-colors.php:92
+#: core/kits/documents/tabs/global-typography.php:149
+msgid "Accent"
+msgstr "Aksen"
+
+#: core/kits/documents/tabs/global-colors.php:87
+#: core/kits/documents/tabs/global-typography.php:142
+#: includes/widgets/divider.php:505 includes/widgets/divider.php:523
+#: includes/widgets/divider.php:722 includes/widgets/icon-list.php:142
+#: includes/widgets/icon-list.php:626
+#: includes/widgets/traits/button-trait.php:58
+#: modules/floating-buttons/base/widget-contact-button-base.php:145
+#: modules/floating-buttons/base/widget-contact-button-base.php:1042
+#: modules/floating-buttons/base/widget-floating-bars-base.php:63
+#: modules/floating-buttons/base/widget-floating-bars-base.php:151
+#: modules/floating-buttons/base/widget-floating-bars-base.php:337
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1353
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:326
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:582
+#: modules/shapes/widgets/text-path.php:111
+#: modules/shapes/widgets/text-path.php:304 assets/js/ai-admin.js:3603
+#: assets/js/ai-gutenberg.js:5371 assets/js/ai-media-library.js:5232
+#: assets/js/ai-unify-product-images.js:5232 assets/js/ai.js:6050
+msgid "Text"
+msgstr "Teks"
+
+#: core/kits/documents/tabs/global-colors.php:82
+#: core/kits/documents/tabs/global-typography.php:135
+msgid "Secondary"
+msgstr "Sekunder"
+
+#: core/kits/documents/tabs/global-colors.php:77
+#: core/kits/documents/tabs/global-typography.php:128
+msgid "Primary"
+msgstr "Utama"
+
+#: includes/managers/elements.php:351
+msgid "WordPress"
+msgstr "WordPress"
+
+#: core/settings/editor-preferences/model.php:216
+#: includes/widgets/image-carousel.php:211
+#: includes/widgets/image-carousel.php:549
+msgid "Navigation"
+msgstr "Navigasi"
+
+#: includes/managers/elements.php:288
+msgid "Basic"
+msgstr "Asas"
+
+#: includes/elements/container.php:1877 includes/elements/section.php:1396
+msgid "Visibility"
+msgstr "Keterlihatan"
+
+#: includes/widgets/video.php:962
+msgid "Content Position"
+msgstr "Kedudukan Kandungan"
+
+#: includes/controls/groups/flex-container.php:214
+#: includes/controls/groups/grid-container.php:196
+#: includes/controls/groups/grid-container.php:236
+#: includes/elements/column.php:189 includes/elements/section.php:407
+#: includes/elements/section.php:426 includes/widgets/counter.php:351
+#: includes/widgets/icon-box.php:273 includes/widgets/image-box.php:248
+#: modules/floating-buttons/base/widget-contact-button-base.php:2996
+msgid "Middle"
+msgstr "Tengah"
+
+#: modules/system-info/module.php:160 modules/system-info/module.php:184
+msgid "Download System Info"
+msgstr "Muat Turun Maklumat Sistem"
+
+#: modules/system-info/module.php:164
+msgid "Copy & Paste Info"
+msgstr "Maklumat Salin & Tampal"
+
+#: core/common/modules/finder/categories/general.php:55
+#: modules/system-info/module.php:157
+#: modules/system-info/system-info-menu-item.php:29
+#: modules/system-info/system-info-menu-item.php:33
+msgid "System Info"
+msgstr "Maklumat Sistem"
+
+#: includes/controls/groups/flex-container.php:145
+#: includes/controls/groups/flex-item.php:67
+#: includes/controls/groups/grid-container.php:147
+#: includes/controls/groups/grid-container.php:175
+#: includes/elements/section.php:405 includes/widgets/counter.php:404
+#: includes/widgets/tabs.php:221 includes/widgets/tabs.php:251
+#: includes/widgets/traits/button-trait.php:267
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1201
+#: modules/nested-accordion/widgets/nested-accordion.php:185
+#: modules/nested-tabs/widgets/nested-tabs.php:246
+#: modules/nested-tabs/widgets/nested-tabs.php:288
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:166
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:171
+msgid "Stretch"
+msgstr "Regang"
+
+#: includes/editor-templates/templates.php:194
+#: includes/widgets/testimonial.php:153 includes/widgets/testimonial.php:359
+#: modules/floating-buttons/base/widget-contact-button-base.php:121
+#: modules/floating-buttons/base/widget-contact-button-base.php:209
+#: modules/floating-buttons/base/widget-contact-button-base.php:653
+#: modules/floating-buttons/base/widget-contact-button-base.php:1735
+msgid "Name"
+msgstr "Nama"
+
+#: core/base/traits/shared-widget-controls-trait.php:159
+#: core/settings/editor-preferences/model.php:140
+#: core/settings/editor-preferences/model.php:152
+#: core/settings/editor-preferences/model.php:163
+#: core/settings/editor-preferences/model.php:208
+#: includes/controls/switcher.php:73 includes/managers/icons.php:469
+#: includes/widgets/audio.php:135 includes/widgets/image-carousel.php:202
+#: includes/widgets/image-carousel.php:378
+#: includes/widgets/image-carousel.php:435
+#: includes/widgets/image-carousel.php:448
+#: includes/widgets/image-carousel.php:465
+#: includes/widgets/image-carousel.php:496
+#: includes/widgets/image-gallery.php:212 includes/widgets/image.php:237
+#: modules/floating-buttons/base/widget-contact-button-base.php:3046
+#: modules/floating-buttons/base/widget-floating-bars-base.php:764
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1456
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1554
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1612
+#: modules/nested-accordion/widgets/nested-accordion.php:310
+#: modules/styleguide/module.php:131
+msgid "No"
+msgstr "Tidak"
+
+#: core/base/traits/shared-widget-controls-trait.php:158
+#: core/settings/editor-preferences/model.php:139
+#: core/settings/editor-preferences/model.php:151
+#: core/settings/editor-preferences/model.php:162
+#: core/settings/editor-preferences/model.php:207
+#: includes/controls/switcher.php:74 includes/managers/icons.php:470
+#: includes/widgets/audio.php:134 includes/widgets/image-carousel.php:203
+#: includes/widgets/image-carousel.php:377
+#: includes/widgets/image-carousel.php:434
+#: includes/widgets/image-carousel.php:447
+#: includes/widgets/image-carousel.php:464
+#: includes/widgets/image-carousel.php:495
+#: includes/widgets/image-gallery.php:211 includes/widgets/image.php:236
+#: modules/floating-buttons/base/widget-contact-button-base.php:3045
+#: modules/floating-buttons/base/widget-floating-bars-base.php:763
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1455
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1553
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1611
+#: modules/nested-accordion/widgets/nested-accordion.php:309
+#: modules/styleguide/module.php:132 assets/js/app.js:8951
+msgid "Yes"
+msgstr "Ya"
+
+#: core/role-manager/role-manager.php:74
+msgid "Exclude Roles"
+msgstr "Kecualikan Peranan"
+
+#: includes/settings/settings.php:271
+msgid "Post Types"
+msgstr "Jenis Kiriman"
+
+#: core/base/document.php:1970
+#: core/common/modules/finder/categories/settings.php:49
+msgid "General Settings"
+msgstr "Tetapan Am"
+
+#: includes/widgets/alert.php:123 includes/widgets/progress.php:173
+#: includes/widgets/traits/button-trait.php:73
+msgid "Success"
+msgstr "Berjaya"
+
+#: includes/editor-templates/templates.php:198
+#: includes/elements/container.php:1192 includes/elements/section.php:987
+#: includes/template-library/sources/local.php:1702
+#: includes/widgets/alert.php:118 includes/widgets/progress.php:168
+#: includes/widgets/traits/button-trait.php:67
+#: modules/floating-buttons/base/widget-floating-bars-base.php:563
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1091
+msgid "Type"
+msgstr "Jenis"
+
+#: includes/widgets/alert.php:46 includes/widgets/alert.php:111
+#: includes/widgets/alert.php:210
+msgid "Alert"
+msgstr "Amaran"
+
+#: includes/widgets/accordion.php:352 includes/widgets/accordion.php:451
+#: includes/widgets/image-carousel.php:708 includes/widgets/tabs.php:380
+#: includes/widgets/toggle.php:385 includes/widgets/toggle.php:475
+msgid "Active Color"
+msgstr "Warna Aktif"
+
+#: includes/widgets/divider.php:832 includes/widgets/icon-box.php:130
+#: includes/widgets/icon.php:131 includes/widgets/text-editor.php:421
+#: assets/js/editor.js:12710
+msgid "View"
+msgstr "Lihat"
+
+#: includes/widgets/accordion.php:147
+msgid "Accordion Content"
+msgstr "Kandungan Akordion"
+
+#: includes/widgets/accordion.php:134
+msgid "Accordion Title"
+msgstr "Tajuk Akordion"
+
+#: includes/widgets/accordion.php:174
+msgid "Accordion #2"
+msgstr "Akordion #2"
+
+#: includes/widgets/accordion.php:170
+msgid "Accordion #1"
+msgstr "Akordion #1"
+
+#: includes/widgets/accordion.php:165
+msgid "Accordion Items"
+msgstr "Butiran Akordion"
+
+#: includes/widgets/accordion.php:46 includes/widgets/accordion.php:123
+#: includes/widgets/accordion.php:273
+#: modules/nested-accordion/widgets/nested-accordion.php:39
+#: modules/nested-accordion/widgets/nested-accordion.php:393
+msgid "Accordion"
+msgstr "Akordion"
+
+#: core/base/traits/shared-widget-controls-trait.php:207
+#: includes/controls/groups/border.php:90 includes/widgets/accordion.php:303
+#: includes/widgets/alert.php:229 includes/widgets/social-icons.php:562
+#: includes/widgets/tabs.php:334 includes/widgets/toggle.php:305
+#: includes/widgets/traits/button-trait.php:429
+#: modules/floating-buttons/base/widget-floating-bars-base.php:722
+#: modules/floating-buttons/base/widget-floating-bars-base.php:814
+#: modules/nested-accordion/widgets/nested-accordion.php:514
+#: modules/nested-tabs/widgets/nested-tabs.php:522
+#: modules/nested-tabs/widgets/nested-tabs.php:580
+#: modules/nested-tabs/widgets/nested-tabs.php:664
+#: modules/nested-tabs/widgets/nested-tabs.php:1016
+msgid "Border Color"
+msgstr "Warna Sempadan"
+
+#: core/kits/documents/tabs/settings-lightbox.php:103
+#: core/kits/documents/tabs/settings-lightbox.php:113
+#: core/kits/documents/tabs/settings-lightbox.php:120
+#: includes/compatibility.php:163 includes/widgets/alert.php:302
+#: includes/widgets/icon-box.php:181 includes/widgets/icon-box.php:729
+#: includes/widgets/image-box.php:156 includes/widgets/image-box.php:629
+#: includes/widgets/image-carousel.php:396
+#: modules/floating-buttons/base/widget-contact-button-base.php:2340
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:892
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:897
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1348
+msgid "Description"
+msgstr "Keterangan"
+
+#: core/base/document.php:1978
+#: core/kits/documents/tabs/settings-lightbox.php:96
+#: core/kits/documents/tabs/settings-lightbox.php:100
+#: core/kits/documents/tabs/settings-lightbox.php:117
+#: includes/elements/column.php:127 includes/elements/section.php:240
+#: includes/widgets/accordion.php:132 includes/widgets/accordion.php:318
+#: includes/widgets/alert.php:134 includes/widgets/alert.php:262
+#: includes/widgets/common-base.php:191 includes/widgets/counter.php:228
+#: includes/widgets/counter.php:542 includes/widgets/heading.php:161
+#: includes/widgets/icon-box.php:167 includes/widgets/icon-box.php:625
+#: includes/widgets/image-box.php:142 includes/widgets/image-box.php:525
+#: includes/widgets/image-carousel.php:394 includes/widgets/progress.php:117
+#: includes/widgets/star-rating.php:203 includes/widgets/star-rating.php:247
+#: includes/widgets/tabs.php:127 includes/widgets/tabs.php:357
+#: includes/widgets/testimonial.php:168 includes/widgets/testimonial.php:404
+#: includes/widgets/toggle.php:132 includes/widgets/toggle.php:350
+#: modules/atomic-widgets/elements/atomic-heading/atomic-heading.php:65
+#: modules/floating-buttons/base/widget-contact-button-base.php:129
+#: modules/floating-buttons/base/widget-contact-button-base.php:210
+#: modules/floating-buttons/base/widget-contact-button-base.php:2312
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:866
+#: modules/nested-accordion/widgets/nested-accordion.php:115
+#: modules/nested-accordion/widgets/nested-accordion.php:563
+#: modules/nested-tabs/widgets/nested-tabs.php:113
+msgid "Title"
+msgstr "Tajuk"
+
+#: core/kits/documents/tabs/settings-lightbox.php:130
+#: core/kits/documents/tabs/theme-style-form-fields.php:200
+#: includes/controls/groups/background.php:174 includes/widgets/alert.php:218
+#: includes/widgets/image.php:622 includes/widgets/progress.php:255
+#: includes/widgets/tabs.php:345 includes/widgets/video.php:882
+#: modules/floating-buttons/base/widget-contact-button-base.php:1235
+#: modules/floating-buttons/base/widget-contact-button-base.php:1287
+#: modules/floating-buttons/base/widget-contact-button-base.php:1328
+#: modules/floating-buttons/base/widget-contact-button-base.php:1374
+#: modules/floating-buttons/base/widget-contact-button-base.php:1690
+#: modules/floating-buttons/base/widget-contact-button-base.php:1960
+#: modules/floating-buttons/base/widget-contact-button-base.php:1996
+#: modules/floating-buttons/base/widget-contact-button-base.php:2029
+#: modules/floating-buttons/base/widget-contact-button-base.php:2133
+#: modules/floating-buttons/base/widget-contact-button-base.php:2159
+#: modules/floating-buttons/base/widget-contact-button-base.php:2368
+#: modules/floating-buttons/base/widget-contact-button-base.php:2655
+#: modules/floating-buttons/base/widget-contact-button-base.php:2724
+#: modules/floating-buttons/base/widget-contact-button-base.php:2811
+#: modules/floating-buttons/base/widget-contact-button-base.php:2825
+#: modules/floating-buttons/base/widget-floating-bars-base.php:674
+#: modules/floating-buttons/base/widget-floating-bars-base.php:708
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1110
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1155
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1125
+#: modules/nested-tabs/widgets/nested-tabs.php:506
+#: modules/nested-tabs/widgets/nested-tabs.php:564
+#: modules/nested-tabs/widgets/nested-tabs.php:648
+#: modules/nested-tabs/widgets/nested-tabs.php:1003 assets/js/ai-admin.js:14073
+#: assets/js/ai-admin.js:14795 assets/js/ai-gutenberg.js:15921
+#: assets/js/ai-gutenberg.js:16643 assets/js/ai-media-library.js:15702
+#: assets/js/ai-media-library.js:16424
+#: assets/js/ai-unify-product-images.js:15702
+#: assets/js/ai-unify-product-images.js:16424 assets/js/ai.js:17167
+#: assets/js/ai.js:17889
+msgid "Background Color"
+msgstr "Warna Latar Belakang"
+
+#: includes/widgets/alert.php:125 includes/widgets/progress.php:175
+#: includes/widgets/traits/button-trait.php:75
+msgid "Danger"
+msgstr "Bahaya"
+
+#: includes/widgets/alert.php:124 includes/widgets/progress.php:174
+#: includes/widgets/traits/button-trait.php:74
+msgid "Warning"
+msgstr "Amaran"
+
+#: core/dynamic-tags/tag.php:105 includes/widgets/counter.php:283
+#: modules/nested-tabs/widgets/nested-tabs.php:203
+#: modules/nested-tabs/widgets/nested-tabs.php:865
+msgid "After"
+msgstr "Selepas"
+
+#: core/dynamic-tags/tag.php:95 includes/widgets/counter.php:279
+#: modules/nested-tabs/widgets/nested-tabs.php:207
+#: modules/nested-tabs/widgets/nested-tabs.php:873
+msgid "Before"
+msgstr "Sebelum"
+
+#: includes/widgets/icon-box.php:237
+#: includes/widgets/traits/button-trait.php:142
+#: modules/floating-buttons/base/widget-contact-button-base.php:1130
+#: modules/floating-buttons/base/widget-contact-button-base.php:2396
+#: modules/floating-buttons/base/widget-floating-bars-base.php:576
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1286
+msgid "Icon Position"
+msgstr "Kedudukan Ikon"
+
+#: includes/widgets/heading.php:199
+msgid "XXL"
+msgstr "XXL"
+
+#: includes/widgets/heading.php:198
+msgid "XL"
+msgstr "XL"
+
+#: core/settings/editor-preferences/model.php:185
+#: includes/base/element-base.php:1397
+#: includes/controls/groups/grid-container.php:34
+#: includes/widgets/alert.php:164 includes/widgets/audio.php:162
+#: includes/widgets/audio.php:173 includes/widgets/audio.php:184
+#: includes/widgets/audio.php:195 includes/widgets/audio.php:209
+#: includes/widgets/audio.php:220 includes/widgets/audio.php:231
+#: includes/widgets/audio.php:242 includes/widgets/counter.php:203
+#: includes/widgets/progress.php:157 includes/widgets/progress.php:207
+#: includes/widgets/video.php:389 includes/widgets/video.php:404
+#: includes/widgets/video.php:431 includes/widgets/video.php:509
+#: includes/widgets/video.php:523 includes/widgets/video.php:537
+#: includes/widgets/video.php:563 includes/widgets/video.php:632
+#: includes/widgets/video.php:673
+#: modules/floating-buttons/base/widget-contact-button-base.php:519
+#: modules/floating-buttons/base/widget-contact-button-base.php:629
+#: modules/floating-buttons/base/widget-contact-button-base.php:694
+#: modules/floating-buttons/base/widget-contact-button-base.php:2526
+#: modules/floating-buttons/base/widget-floating-bars-base.php:231
+#: modules/floating-buttons/base/widget-floating-bars-base.php:298
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:49
+msgid "Hide"
+msgstr "Sembunyi"
+
+#: core/settings/editor-preferences/model.php:184
+#: includes/base/element-base.php:1398
+#: includes/controls/groups/grid-container.php:33
+#: includes/widgets/alert.php:163 includes/widgets/audio.php:163
+#: includes/widgets/audio.php:174 includes/widgets/audio.php:185
+#: includes/widgets/audio.php:196 includes/widgets/audio.php:210
+#: includes/widgets/audio.php:221 includes/widgets/audio.php:232
+#: includes/widgets/audio.php:243 includes/widgets/counter.php:202
+#: includes/widgets/progress.php:156 includes/widgets/progress.php:206
+#: includes/widgets/video.php:390 includes/widgets/video.php:405
+#: includes/widgets/video.php:432 includes/widgets/video.php:510
+#: includes/widgets/video.php:524 includes/widgets/video.php:538
+#: includes/widgets/video.php:564 includes/widgets/video.php:633
+#: includes/widgets/video.php:674
+#: modules/floating-buttons/base/widget-contact-button-base.php:518
+#: modules/floating-buttons/base/widget-contact-button-base.php:628
+#: modules/floating-buttons/base/widget-contact-button-base.php:693
+#: modules/floating-buttons/base/widget-contact-button-base.php:2525
+#: modules/floating-buttons/base/widget-floating-bars-base.php:230
+#: modules/floating-buttons/base/widget-floating-bars-base.php:297
+#: assets/js/element-manager-admin.js:2076
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.strings.js:48
+msgid "Show"
+msgstr "Tunjukkan"
+
+#: includes/widgets/accordion.php:185 includes/widgets/accordion.php:408
+#: includes/widgets/alert.php:173 includes/widgets/divider.php:509
+#: includes/widgets/divider.php:561 includes/widgets/divider.php:821
+#: includes/widgets/icon-box.php:117 includes/widgets/icon-box.php:379
+#: includes/widgets/icon-list.php:156 includes/widgets/icon-list.php:416
+#: includes/widgets/icon.php:44 includes/widgets/icon.php:111
+#: includes/widgets/icon.php:118 includes/widgets/icon.php:177
+#: includes/widgets/rating.php:52 includes/widgets/rating.php:177
+#: includes/widgets/social-icons.php:116 includes/widgets/social-icons.php:353
+#: includes/widgets/star-rating.php:168 includes/widgets/toggle.php:188
+#: includes/widgets/toggle.php:432 includes/widgets/traits/button-trait.php:126
+#: includes/widgets/video.php:686
+#: modules/floating-buttons/base/widget-contact-button-base.php:495
+#: modules/floating-buttons/base/widget-floating-bars-base.php:113
+#: modules/floating-buttons/base/widget-floating-bars-base.php:181
+#: modules/floating-buttons/base/widget-floating-bars-base.php:325
+#: modules/floating-buttons/base/widget-floating-bars-base.php:399
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1267
+#: modules/nested-accordion/widgets/nested-accordion.php:205
+#: modules/nested-accordion/widgets/nested-accordion.php:595
+#: modules/nested-tabs/widgets/nested-tabs.php:126
+#: modules/nested-tabs/widgets/nested-tabs.php:847
+msgid "Icon"
+msgstr "Ikon"
+
+#: includes/controls/groups/flex-item.php:125 includes/widgets/alert.php:353
+#: includes/widgets/common-base.php:1041 includes/widgets/divider.php:639
+#: includes/widgets/divider.php:847 includes/widgets/heading.php:191
+#: includes/widgets/icon-box.php:502 includes/widgets/icon-list.php:492
+#: includes/widgets/icon.php:306 includes/widgets/image-carousel.php:589
+#: includes/widgets/image-carousel.php:673 includes/widgets/rating.php:60
+#: includes/widgets/social-icons.php:403 includes/widgets/star-rating.php:327
+#: includes/widgets/text-editor.php:474
+#: includes/widgets/traits/button-trait.php:114 includes/widgets/video.php:825
+#: modules/floating-buttons/base/widget-contact-button-base.php:1114
+#: modules/floating-buttons/base/widget-contact-button-base.php:1539
+#: modules/floating-buttons/base/widget-contact-button-base.php:1921
+#: modules/floating-buttons/base/widget-contact-button-base.php:2271
+#: modules/floating-buttons/base/widget-floating-bars-base.php:490
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1088
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1313
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1400
+#: modules/nested-accordion/widgets/nested-accordion.php:603
+#: modules/nested-tabs/widgets/nested-tabs.php:895
+#: modules/shapes/widgets/text-path.php:251
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:92
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:8
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:138
+msgid "Size"
+msgstr "Saiz"
+
+#: includes/widgets/heading.php:197 includes/widgets/traits/button-trait.php:37
+#: modules/floating-buttons/base/widget-contact-button-base.php:1120
+#: modules/floating-buttons/base/widget-contact-button-base.php:1545
+#: modules/floating-buttons/base/widget-contact-button-base.php:1927
+#: modules/floating-buttons/base/widget-contact-button-base.php:2277
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1406
+msgid "Large"
+msgstr "Besar"
+
+#: includes/widgets/heading.php:195 includes/widgets/traits/button-trait.php:35
+#: modules/floating-buttons/base/widget-contact-button-base.php:1118
+#: modules/floating-buttons/base/widget-contact-button-base.php:1543
+#: modules/floating-buttons/base/widget-contact-button-base.php:1925
+#: modules/floating-buttons/base/widget-contact-button-base.php:2275
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1404
+msgid "Small"
+msgstr "Kecil"
+
+#: includes/widgets/button.php:48 includes/widgets/button.php:93
+#: includes/widgets/button.php:114
+#: modules/atomic-widgets/elements/atomic-button/atomic-button.php:32
+#: modules/floating-buttons/base/widget-floating-bars-base.php:567
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1095
+msgid "Button"
+msgstr "Butang"
+
+#: includes/widgets/accordion.php:419 includes/widgets/divider.php:470
+#: includes/widgets/heading.php:251 includes/widgets/icon-box.php:293
+#: includes/widgets/icon-list.php:260 includes/widgets/icon.php:185
+#: includes/widgets/image-box.php:268 includes/widgets/image-carousel.php:833
+#: includes/widgets/image-gallery.php:367 includes/widgets/image.php:259
+#: includes/widgets/image.php:577 includes/widgets/rating.php:199
+#: includes/widgets/social-icons.php:324 includes/widgets/star-rating.php:215
+#: includes/widgets/tabs.php:205 includes/widgets/tabs.php:235
+#: includes/widgets/tabs.php:422 includes/widgets/testimonial.php:221
+#: includes/widgets/text-editor.php:258 includes/widgets/toggle.php:443
+#: includes/widgets/traits/button-trait.php:283
+#: modules/shapes/widgets/text-path.php:172
+msgid "Alignment"
+msgstr "Penjajaran"
+
+#: core/common/modules/finder/categories/edit.php:30
+#: includes/controls/popover-toggle.php:68 assets/js/ai-admin.js:2334
+#: assets/js/ai-admin.js:10213 assets/js/ai-admin.js:10220
+#: assets/js/ai-gutenberg.js:4102 assets/js/ai-gutenberg.js:12061
+#: assets/js/ai-gutenberg.js:12068 assets/js/ai-media-library.js:3963
+#: assets/js/ai-media-library.js:11842 assets/js/ai-media-library.js:11849
+#: assets/js/ai-unify-product-images.js:3963
+#: assets/js/ai-unify-product-images.js:11842
+#: assets/js/ai-unify-product-images.js:11849 assets/js/ai.js:4748
+#: assets/js/ai.js:13307 assets/js/ai.js:13314
+#: assets/js/element-manager-admin.js:2500
+#: assets/js/element-manager-admin.js:2556
+msgid "Edit"
+msgstr "Sunting"
+
+#: includes/widgets/divider.php:46 includes/widgets/divider.php:378
+#: includes/widgets/divider.php:528 includes/widgets/divider.php:578
+#: includes/widgets/icon-list.php:283
+msgid "Divider"
+msgstr "Pembahagi"
+
+#: includes/widgets/counter.php:491
+#: modules/floating-buttons/base/widget-contact-button-base.php:333
+#: modules/floating-buttons/base/widget-contact-button-base.php:885
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:481
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:728
+msgid "Number"
+msgstr "Nombor"
+
+#: includes/widgets/counter.php:146
+msgid "Ending Number"
+msgstr "Nombor Akhir"
+
+#: includes/widgets/counter.php:134
+msgid "Starting Number"
+msgstr "Nombor Permulaan"
+
+#: includes/controls/media.php:189 includes/widgets/image-box.php:117
+#: includes/widgets/image.php:133 includes/widgets/testimonial.php:131
+#: includes/widgets/video.php:641
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:251
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:341
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:929
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:984
+msgid "Choose Image"
+msgstr "Pilih Imej"
+
+#: includes/controls/groups/background.php:292
+#: includes/widgets/common-base.php:1004 includes/widgets/image-box.php:351
+#: includes/widgets/image-carousel.php:724 includes/widgets/image.php:45
+#: includes/widgets/image.php:126 includes/widgets/image.php:251
+#: includes/widgets/testimonial.php:306
+#: modules/atomic-widgets/elements/atomic-image/atomic-image.php:31
+#: assets/js/packages/editor-controls/editor-controls.js:8
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:29
+#: assets/js/packages/editor-controls/editor-controls.strings.js:82
+msgid "Image"
+msgstr "Imej"
+
+#: core/base/traits/shared-widget-controls-trait.php:156
+#: includes/elements/column.php:547 includes/elements/container.php:979
+#: includes/elements/section.php:831 includes/widgets/common-base.php:856
+#: modules/floating-buttons/base/widget-floating-bars-base.php:761
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:12
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:208
+msgid "Border"
+msgstr "Sempadan"
+
+#: includes/widgets/google-maps.php:150
+msgid "London Eye, London, United Kingdom"
+msgstr "London Eye, London, United Kingdom"
+
+#: core/kits/documents/tabs/theme-style-images.php:21
+#: core/kits/documents/tabs/theme-style-images.php:51
+#: includes/controls/groups/background.php:623
+#: includes/widgets/image-gallery.php:278 assets/js/ai-admin.js:3604
+#: assets/js/ai-gutenberg.js:5372 assets/js/ai-media-library.js:5233
+#: assets/js/ai-unify-product-images.js:5233 assets/js/ai.js:6051
+msgid "Images"
+msgstr "Imej"
+
+#: includes/widgets/image-gallery.php:267
+msgid "Random"
+msgstr "Rawak"
+
+#: includes/widgets/image-carousel.php:342
+#: includes/widgets/image-gallery.php:190 includes/widgets/image.php:197
+msgid "Media File"
+msgstr "Fail Media"
+
+#: includes/widgets/image-gallery.php:191
+msgid "Attachment Page"
+msgstr "Lampiran Halaman"
+
+#: includes/widgets/divider.php:699 includes/widgets/icon-list.php:519
+#: includes/widgets/image-gallery.php:286 includes/widgets/star-rating.php:291
+msgid "Gap"
+msgstr "Jurang"
+
+#: includes/widgets/divider.php:605 includes/widgets/icon-list.php:319
+#: modules/floating-buttons/base/widget-contact-button-base.php:2550
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1215
+msgid "Weight"
+msgstr "Berat"
+
+#: includes/widgets/spacer.php:42 includes/widgets/spacer.php:123
+msgid "Spacer"
+msgstr "Penjarak"
+
+#: includes/widgets/icon-list.php:199
+msgid "List Item #3"
+msgstr "Senarai Butiran #3"
+
+#: includes/widgets/icon-list.php:192
+msgid "List Item #2"
+msgstr "Senarai Butiran #2"
+
+#: includes/widgets/icon-list.php:185
+msgid "List Item #1"
+msgstr "Senarai Butiran #1"
+
+#: core/kits/documents/tabs/theme-style-form-fields.php:78
+#: core/kits/documents/tabs/theme-style-typography.php:126
+#: core/kits/documents/tabs/theme-style-typography.php:155
+#: core/kits/documents/tabs/theme-style-typography.php:200
+#: includes/controls/box-shadow.php:104
+#: includes/controls/groups/background.php:170
+#: includes/controls/text-shadow.php:97 includes/elements/column.php:458
+#: includes/elements/container.php:855 includes/elements/container.php:1219
+#: includes/elements/section.php:726 includes/elements/section.php:1014
+#: includes/widgets/accordion.php:337 includes/widgets/accordion.php:439
+#: includes/widgets/accordion.php:508 includes/widgets/alert.php:418
+#: includes/widgets/alert.php:435 includes/widgets/divider.php:589
+#: includes/widgets/divider.php:733 includes/widgets/heading.php:320
+#: includes/widgets/icon-box.php:670 includes/widgets/icon-box.php:694
+#: includes/widgets/icon-box.php:757 includes/widgets/icon-list.php:396
+#: includes/widgets/icon-list.php:433 includes/widgets/icon-list.php:458
+#: includes/widgets/icon-list.php:662 includes/widgets/icon-list.php:686
+#: includes/widgets/image-box.php:570 includes/widgets/image-box.php:594
+#: includes/widgets/image-box.php:657 includes/widgets/image-carousel.php:609
+#: includes/widgets/image-carousel.php:693 includes/widgets/progress.php:241
+#: includes/widgets/progress.php:299 includes/widgets/rating.php:110
+#: includes/widgets/social-icons.php:208 includes/widgets/social-icons.php:361
+#: includes/widgets/star-rating.php:378 includes/widgets/tabs.php:366
+#: includes/widgets/tabs.php:459 includes/widgets/toggle.php:370
+#: includes/widgets/toggle.php:463 includes/widgets/toggle.php:532
+#: includes/widgets/video.php:809
+#: modules/floating-buttons/base/widget-contact-button-base.php:1886
+#: modules/floating-buttons/base/widget-contact-button-base.php:2285
+#: modules/floating-buttons/base/widget-contact-button-base.php:2298
+#: modules/floating-buttons/base/widget-contact-button-base.php:2536
+#: modules/floating-buttons/base/widget-floating-bars-base.php:422
+#: modules/floating-buttons/base/widget-floating-bars-base.php:540
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1074
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1275
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1204
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1389
+#: modules/nested-accordion/widgets/nested-accordion.php:686
+#: modules/nested-accordion/widgets/nested-accordion.php:749
+#: modules/nested-tabs/widgets/nested-tabs.php:744
+#: modules/nested-tabs/widgets/nested-tabs.php:780
+#: modules/nested-tabs/widgets/nested-tabs.php:816
+#: modules/nested-tabs/widgets/nested-tabs.php:942
+#: modules/nested-tabs/widgets/nested-tabs.php:959
+#: modules/nested-tabs/widgets/nested-tabs.php:976
+#: modules/shapes/widgets/text-path.php:416
+#: modules/shapes/widgets/text-path.php:440
+#: modules/shapes/widgets/text-path.php:508
+#: modules/shapes/widgets/text-path.php:528
+#: modules/shapes/widgets/text-path.php:579
+#: modules/shapes/widgets/text-path.php:599 assets/js/editor.js:50018
+#: assets/js/editor.js:50061
+#: assets/js/packages/editor-controls/editor-controls.js:51
+#: assets/js/packages/editor-controls/editor-controls.js:81
+#: assets/js/packages/editor-controls/editor-controls.strings.js:38
+#: assets/js/packages/editor-controls/editor-controls.strings.js:75
+#: assets/js/packages/editor-controls/editor-controls.strings.js:84
+msgid "Color"
+msgstr "Warna"
+
+#: includes/widgets/icon-list.php:45 includes/widgets/icon-list.php:110
+msgid "Icon List"
+msgstr "Senarai Ikon"
+
+#: includes/widgets/icon-box.php:323
+#: includes/widgets/traits/button-trait.php:175
+#: modules/floating-buttons/base/widget-contact-button-base.php:1160
+#: modules/floating-buttons/base/widget-contact-button-base.php:2416
+#: modules/floating-buttons/base/widget-floating-bars-base.php:606
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1331
+msgid "Icon Spacing"
+msgstr "Jarak Ikon"
+
+#: includes/widgets/icon-box.php:45 includes/widgets/icon-box.php:110
+msgid "Icon Box"
+msgstr "Kotak Ikon"
+
+#: includes/widgets/html.php:97 includes/widgets/html.php:104
+msgid "HTML Code"
+msgstr "Kod HTML"
+
+#: includes/widgets/html.php:42
+msgid "HTML"
+msgstr "HTML"
+
+#: core/base/traits/shared-widget-controls-trait.php:23
+#: includes/elements/column.php:264 includes/elements/container.php:576
+#: includes/elements/section.php:498 includes/widgets/divider.php:538
+#: includes/widgets/heading.php:211
+#: modules/atomic-widgets/elements/div-block/div-block.php:65
+msgid "HTML Tag"
+msgstr "Tag HTML"
+
+#: includes/widgets/alert.php:136 includes/widgets/heading.php:169
+#: includes/widgets/icon-box.php:173 includes/widgets/image-box.php:148
+#: includes/widgets/progress.php:122
+msgid "Enter your title"
+msgstr "Masukkan tajuk anda"
+
+#: includes/widgets/heading.php:47 includes/widgets/heading.php:154
+#: includes/widgets/heading.php:243
+#: modules/atomic-widgets/elements/atomic-heading/atomic-heading.php:32
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:846
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:851
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1292
+msgid "Heading"
+msgstr "Pengepala"
+
+#: includes/widgets/image-box.php:298 includes/widgets/image-carousel.php:776
+msgid "Image Spacing"
+msgstr "Jarak Imej"
+
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1648
+msgid "Image Size"
+msgstr "Saiz Imej"
+
+#: includes/widgets/image-box.php:45 includes/widgets/image-box.php:110
+msgid "Image Box"
+msgstr "Kotak Imej"
+
+#: includes/widgets/social-icons.php:523
+msgid "Icon Hover"
+msgstr "Pengapungan Ikon"
+
+#: core/base/traits/shared-widget-controls-trait.php:179
+#: includes/controls/groups/border.php:77 includes/widgets/accordion.php:281
+#: includes/widgets/divider.php:1002 includes/widgets/icon-box.php:584
+#: includes/widgets/icon.php:392 includes/widgets/tabs.php:311
+#: includes/widgets/text-editor.php:551 includes/widgets/toggle.php:284
+#: modules/floating-buttons/base/widget-floating-bars-base.php:777
+#: modules/nested-accordion/widgets/nested-accordion.php:517
+#: modules/nested-tabs/widgets/nested-tabs.php:525
+#: modules/nested-tabs/widgets/nested-tabs.php:583
+#: modules/nested-tabs/widgets/nested-tabs.php:667
+#: modules/nested-tabs/widgets/nested-tabs.php:1019
+msgid "Border Width"
+msgstr "Lebar Sempadan"
+
+#: includes/base/element-base.php:888 includes/base/element-base.php:900
+#: includes/widgets/divider.php:981 includes/widgets/icon-box.php:562
+#: includes/widgets/icon.php:371 modules/shapes/widgets/text-path.php:283
+msgid "Rotate"
+msgstr "Putar"
+
+#: includes/widgets/divider.php:915 includes/widgets/icon-box.php:415
+#: includes/widgets/icon-box.php:457 includes/widgets/icon.php:237
+#: includes/widgets/icon.php:277 includes/widgets/social-icons.php:235
+#: includes/widgets/social-icons.php:388 includes/widgets/social-icons.php:546
+#: includes/widgets/text-editor.php:451
+msgid "Secondary Color"
+msgstr "Warna Sekunder"
+
+#: includes/widgets/divider.php:898 includes/widgets/icon-box.php:399
+#: includes/widgets/icon-box.php:440 includes/widgets/icon.php:220
+#: includes/widgets/icon.php:263 includes/widgets/social-icons.php:221
+#: includes/widgets/social-icons.php:374 includes/widgets/social-icons.php:531
+#: includes/widgets/text-editor.php:436
+msgid "Primary Color"
+msgstr "Warna Utama"
+
+#: includes/widgets/common-base.php:135 includes/widgets/icon-box.php:153
+#: includes/widgets/icon.php:151 includes/widgets/social-icons.php:286
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1675
+#: modules/shapes/module.php:45
+msgid "Circle"
+msgstr "Bulatan"
+
+#: includes/widgets/common-base.php:990 includes/widgets/icon-box.php:148
+#: includes/widgets/icon.php:146 includes/widgets/social-icons.php:280
+msgid "Shape"
+msgstr "Bentuk"
+
+#: includes/widgets/divider.php:837 includes/widgets/icon-box.php:135
+#: includes/widgets/icon.php:136 includes/widgets/text-editor.php:426
+msgid "Framed"
+msgstr "Dirangka"
+
+#: includes/widgets/divider.php:836 includes/widgets/icon-box.php:134
+#: includes/widgets/icon.php:135 includes/widgets/text-editor.php:425
+msgid "Stacked"
+msgstr "Disusun"
+
+#: includes/widgets/sidebar.php:42 includes/widgets/sidebar.php:106
+msgid "Sidebar"
+msgstr "Palang sisi"
+
+#: includes/widgets/progress.php:331
+msgid "Title Style"
+msgstr "Gaya Tajuk"
+
+#: includes/widgets/progress.php:188
+msgid "Percentage"
+msgstr "Peratusan"
+
+#: includes/widgets/menu-anchor.php:121
+msgid "This ID will be the CSS ID you will have to use in your own page, Without #."
+msgstr "ID ini akan menjadi ID CSS yang perlu anda gunakan dalam halaman anda sendiri, Tanpa #."
+
+#: includes/widgets/image-box.php:212 includes/widgets/testimonial.php:196
+msgid "Image Position"
+msgstr "Kedudukan Imej"
+
+#. Author of the plugin
+#: elementor.php
+msgid "Elementor.com"
+msgstr "Elementor.com"
+
+#: includes/widgets/video.php:670 includes/widgets/video.php:797
+#: modules/floating-buttons/base/widget-floating-bars-base.php:267
+msgid "Play Icon"
+msgstr "Ikon Main"
+
+#: includes/widgets/video.php:623 includes/widgets/video.php:630
+#: includes/widgets/video.php:785
+msgid "Image Overlay"
+msgstr "Imej Tindihan"
+
+#: includes/widgets/video.php:387
+msgid "Player Controls"
+msgstr "Kawalan Pemain"
+
+#: includes/widgets/video.php:491
+msgid "Suggested Videos"
+msgstr "Video Yang Dicadangkan"
+
+#: core/base/providers/social-network-provider.php:138
+#: includes/widgets/video.php:137
+msgid "YouTube"
+msgstr "YouTube"
+
+#: includes/widgets/toggle.php:147
+msgid "Toggle Content"
+msgstr "Togol Kandungan"
+
+#: includes/widgets/toggle.php:134
+msgid "Toggle Title"
+msgstr "Togol Tajuk"
+
+#: includes/widgets/toggle.php:177
+msgid "Toggle #2"
+msgstr "Togol #2"
+
+#: includes/widgets/toggle.php:173
+msgid "Toggle #1"
+msgstr "Togol #1"
+
+#: includes/widgets/toggle.php:46 includes/widgets/toggle.php:123
+#: includes/widgets/toggle.php:276
+msgid "Toggle"
+msgstr "Togol"
+
+#: includes/widgets/text-editor.php:46 includes/widgets/text-editor.php:133
+#: includes/widgets/text-editor.php:250
+msgid "Text Editor"
+msgstr "Penyunting Teks"
+
+#: includes/widgets/tabs.php:142 includes/widgets/tabs.php:143
+msgid "Tab Content"
+msgstr "Kandungan Tab"
+
+#: includes/widgets/tabs.php:129 includes/widgets/tabs.php:130
+#: modules/nested-tabs/widgets/nested-tabs.php:115
+#: modules/nested-tabs/widgets/nested-tabs.php:116
+msgid "Tab Title"
+msgstr "Tajuk Tab"
+
+#: includes/widgets/tabs.php:173
+#: modules/nested-tabs/widgets/nested-tabs.php:175
+msgid "Tab #2"
+msgstr "Tab #2"
+
+#: includes/widgets/tabs.php:169
+#: modules/nested-tabs/widgets/nested-tabs.php:172
+msgid "Tab #1"
+msgstr "Tab #1"
+
+#: includes/widgets/tabs.php:164
+#: modules/nested-tabs/widgets/nested-tabs.php:167
+msgid "Tabs Items"
+msgstr "Butiran Tab"
+
+#: includes/widgets/tabs.php:46 includes/widgets/tabs.php:118
+#: includes/widgets/tabs.php:267 modules/nested-tabs/widgets/nested-tabs.php:34
+#: modules/nested-tabs/widgets/nested-tabs.php:107
+#: modules/nested-tabs/widgets/nested-tabs.php:444
+msgid "Tabs"
+msgstr "Tab"
+
+#: includes/widgets/image-carousel.php:216
+#: includes/widgets/image-carousel.php:560
+msgid "Arrows"
+msgstr "Anak Panah"
+
+#: includes/widgets/image-carousel.php:510
+msgid "Slide"
+msgstr "Lungsur"
+
+#: includes/widgets/sidebar.php:93 includes/widgets/sidebar.php:113
+msgid "Choose Sidebar"
+msgstr "Pilih Palang Sisi"
+
+#: includes/widgets/sidebar.php:91
+msgid "No sidebars were found"
+msgstr "Tiada palang sisi ditemui"
+
+#: core/document-types/page-base.php:132 includes/elements/column.php:772
+#: includes/elements/container.php:1370 includes/elements/section.php:1233
+#: includes/widgets/common-base.php:200
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:80
+msgid "Margin"
+msgstr "Margin"
+
+#: includes/widgets/image-carousel.php:445
+msgid "Pause on Hover"
+msgstr "Jeda pada Apung"
+
+#: includes/widgets/video.php:747
+msgid "Aspect Ratio"
+msgstr "Nisbah Bidang"
+
+#: includes/widgets/audio.php:152 includes/widgets/image-carousel.php:432
+#: includes/widgets/video.php:339
+msgid "Autoplay"
+msgstr "Automain"
+
+#: includes/widgets/image-carousel.php:478
+msgid "Autoplay Speed"
+msgstr "Laju Automain"
+
+#: includes/widgets/progress.php:221
+msgid "e.g. Web Designer"
+msgstr "cth. Pereka Web"
+
+#: includes/widgets/icon-list.php:145 includes/widgets/icon-list.php:146
+msgid "List Item"
+msgstr "Senari Butiran"
+
+#: includes/controls/gallery.php:94 includes/widgets/image-carousel.php:141
+#: includes/widgets/image-gallery.php:137
+msgid "Add Images"
+msgstr "Tambah Imej"
+
+#: includes/widgets/google-maps.php:44 includes/widgets/google-maps.php:125
+#: includes/widgets/google-maps.php:212
+msgid "Google Maps"
+msgstr "Peta Google"
+
+#: includes/widgets/counter.php:158
+msgid "Number Prefix"
+msgstr "Nombor Awalan"
+
+#: includes/widgets/toggle.php:168
+msgid "Toggle Items"
+msgstr "Togol Butiran"
+
+#: includes/widgets/menu-anchor.php:120
+msgid "For Example: About"
+msgstr "Sebagai Contoh: Tentang"
+
+#: includes/widgets/progress.php:204
+msgid "Display Percentage"
+msgstr "Papar Peratus"
+
+#: includes/widgets/counter.php:235
+msgid "Cool Number"
+msgstr "Nombor Menarik"
+
+#: includes/widgets/progress.php:216 includes/widgets/progress.php:290
+msgid "Inner Text"
+msgstr "Teks Dalaman"
+
+#: includes/widgets/image-carousel.php:164
+msgid "Slides to Show"
+msgstr "Pelungsur untuk Ditunjukkan"
+
+#: includes/widgets/menu-anchor.php:43 includes/widgets/menu-anchor.php:108
+msgid "Menu Anchor"
+msgstr "Labuh Menu"
+
+#: includes/elements/column.php:747 includes/elements/section.php:1209
+#: includes/widgets/heading.php:267 includes/widgets/icon-box.php:309
+#: includes/widgets/image-box.php:284 includes/widgets/image-carousel.php:849
+#: includes/widgets/image-gallery.php:383 includes/widgets/image.php:593
+#: includes/widgets/star-rating.php:231 includes/widgets/text-editor.php:274
+msgid "Justified"
+msgstr "Dilaraskan"
+
+#: includes/controls/groups/border.php:66 includes/widgets/divider.php:343
+#: includes/widgets/icon-list.php:301
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:192
+msgid "Double"
+msgstr "Berganda"
+
+#: includes/widgets/progress.php:222
+msgid "Web Designer"
+msgstr "Pereka Laman Sesawang"
+
+#: core/admin/admin-notices.php:236
+msgid "Sure! I'd love to help"
+msgstr "Pasti! Saya sedia untuk membantu"
+
+#: includes/elements/column.php:161
+msgid "Column Width"
+msgstr "Lebar Kolum"
+
+#: includes/editor-templates/panel-elements.php:75
+msgid "Search Widget..."
+msgstr "Carian Widget..."
+
+#: core/experiments/manager.php:395
+#: core/kits/documents/tabs/settings-background.php:78
+#: core/settings/editor-preferences/model.php:123
+#: includes/base/widget-base.php:297 includes/controls/animation.php:154
+#: includes/controls/font.php:66 includes/controls/groups/background.php:319
+#: includes/controls/groups/background.php:432
+#: includes/controls/groups/background.php:462
+#: includes/controls/groups/background.php:483
+#: includes/controls/groups/background.php:688
+#: includes/controls/groups/background.php:707
+#: includes/controls/groups/border.php:63
+#: includes/controls/groups/flex-item.php:23
+#: includes/controls/groups/typography.php:151
+#: includes/controls/groups/typography.php:164
+#: includes/controls/groups/typography.php:177
+#: includes/controls/groups/typography.php:189
+#: includes/editor-templates/panel.php:254 includes/elements/column.php:187
+#: includes/elements/column.php:215 includes/elements/column.php:258
+#: includes/elements/container.php:547 includes/elements/container.php:570
+#: includes/elements/container.php:1528 includes/elements/section.php:287
+#: includes/elements/section.php:325 includes/elements/section.php:365
+#: includes/elements/section.php:424 includes/elements/section.php:452
+#: includes/elements/section.php:492 includes/settings/settings.php:386
+#: includes/widgets/common-base.php:231 includes/widgets/common-base.php:448
+#: includes/widgets/divider.php:835 includes/widgets/heading.php:194
+#: includes/widgets/icon-box.php:133 includes/widgets/icon-list.php:122
+#: includes/widgets/icon.php:134 includes/widgets/image-carousel.php:167
+#: includes/widgets/image-carousel.php:185
+#: includes/widgets/image-carousel.php:376
+#: includes/widgets/image-carousel.php:763
+#: includes/widgets/image-gallery.php:210
+#: includes/widgets/image-gallery.php:266
+#: includes/widgets/image-gallery.php:289 includes/widgets/image.php:235
+#: includes/widgets/image.php:382 includes/widgets/progress.php:171
+#: includes/widgets/text-editor.php:181 includes/widgets/text-editor.php:424
+#: includes/widgets/traits/button-trait.php:71
+#: modules/element-cache/module.php:110
+#: modules/floating-buttons/base/widget-contact-button-base.php:1211
+#: modules/floating-buttons/base/widget-contact-button-base.php:1263
+#: modules/floating-buttons/base/widget-contact-button-base.php:1350
+#: modules/floating-buttons/base/widget-contact-button-base.php:1559
+#: modules/floating-buttons/base/widget-contact-button-base.php:1725
+#: modules/floating-buttons/base/widget-contact-button-base.php:2289
+#: modules/floating-buttons/base/widget-contact-button-base.php:2615
+#: modules/floating-buttons/base/widget-contact-button-base.php:2684
+#: modules/floating-buttons/base/widget-contact-button-base.php:2815
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:179
+#: modules/page-templates/module.php:301
+#: modules/shapes/widgets/text-path.php:203 assets/js/editor.js:47895
+#: assets/js/editor.js:47906
+msgid "Default"
+msgstr "Lalai"
+
+#: includes/elements/section.php:337 includes/elements/section.php:377
+msgid "Minimum Height"
+msgstr "Tinggi Minimum"
+
+#: includes/elements/section.php:326 includes/elements/section.php:366
+msgid "Fit To Screen"
+msgstr "Muat untuk Skrin"
+
+#: includes/controls/groups/typography.php:160
+msgctxt "Typography Control"
+msgid "Transform"
+msgstr "Tukar"
+
+#: core/base/traits/shared-widget-controls-trait.php:270
+#: core/settings/editor-preferences/model.php:126
+#: includes/base/element-base.php:1384 includes/editor-templates/panel.php:283
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:4338
+#: assets/js/packages/editor-responsive/editor-responsive.js:2
+#: assets/js/packages/editor-responsive/editor-responsive.strings.js:1
+msgid "Desktop"
+msgstr "Desktop"
+
+#: includes/elements/column.php:827 includes/elements/container.php:1778
+#: includes/elements/section.php:1294 includes/widgets/common-base.php:692
+#: modules/floating-buttons/base/widget-contact-button-base.php:3105
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1513
+msgid "CSS Classes"
+msgstr "Klas CSS"
+
+#: includes/widgets/alert.php:122 includes/widgets/progress.php:172
+#: includes/widgets/traits/button-trait.php:72 assets/js/app-packages.js:5651
+#: assets/js/kit-library.b0f0ab89c95fe1f6fde3.bundle.js:3437
+msgid "Info"
+msgstr "Info"
+
+#: core/kits/documents/tabs/theme-style-buttons.php:152
+#: core/kits/documents/tabs/theme-style-buttons.php:227
+#: core/kits/documents/tabs/theme-style-form-fields.php:233
+#: core/kits/documents/tabs/theme-style-images.php:83
+#: core/kits/documents/tabs/theme-style-images.php:154
+#: includes/elements/column.php:572 includes/elements/column.php:609
+#: includes/elements/container.php:1024 includes/elements/container.php:1075
+#: includes/elements/section.php:855 includes/elements/section.php:891
+#: includes/widgets/common-base.php:881 includes/widgets/common-base.php:918
+#: includes/widgets/divider.php:1025 includes/widgets/icon-box.php:599
+#: includes/widgets/icon.php:407 includes/widgets/image-box.php:399
+#: includes/widgets/image-carousel.php:808
+#: includes/widgets/image-gallery.php:342 includes/widgets/image.php:540
+#: includes/widgets/progress.php:278 includes/widgets/social-icons.php:509
+#: includes/widgets/testimonial.php:344 includes/widgets/text-editor.php:529
+#: includes/widgets/traits/button-trait.php:488
+#: modules/nested-accordion/widgets/nested-accordion.php:461
+#: modules/nested-accordion/widgets/nested-accordion.php:526
+#: modules/nested-tabs/widgets/nested-tabs.php:688
+#: modules/nested-tabs/widgets/nested-tabs.php:1028
+msgid "Border Radius"
+msgstr "Radius Sempadan"
+
+#: includes/widgets/heading.php:196 includes/widgets/traits/button-trait.php:36
+#: modules/floating-buttons/base/widget-contact-button-base.php:1119
+#: modules/floating-buttons/base/widget-contact-button-base.php:1544
+#: modules/floating-buttons/base/widget-contact-button-base.php:1926
+#: modules/floating-buttons/base/widget-contact-button-base.php:2276
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1405
+msgid "Medium"
+msgstr "Sederhana"
+
+#: includes/widgets/counter.php:173
+msgid "Number Suffix"
+msgstr "Nombor Akhiran"
+
+#: core/kits/documents/tabs/settings-lightbox.php:101
+#: core/kits/documents/tabs/settings-lightbox.php:118
+#: includes/widgets/image-carousel.php:389
+#: includes/widgets/image-carousel.php:395
+#: includes/widgets/image-carousel.php:822
+#: includes/widgets/image-gallery.php:170
+#: includes/widgets/image-gallery.php:356 includes/widgets/image.php:158
+#: includes/widgets/image.php:565
+msgid "Caption"
+msgstr "Kapsyen"
+
+#: includes/widgets/icon-box.php:151 includes/widgets/icon.php:149
+#: includes/widgets/social-icons.php:284
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1676
+#: assets/js/ai-admin.js:11383 assets/js/ai-gutenberg.js:13231
+#: assets/js/ai-media-library.js:13012
+#: assets/js/ai-unify-product-images.js:13012 assets/js/ai.js:14477
+msgid "Square"
+msgstr "Persegi"
+
+#: includes/widgets/progress.php:45 includes/widgets/progress.php:110
+#: includes/widgets/progress.php:233
+msgid "Progress Bar"
+msgstr "Bar Progress"
+
+#: modules/system-info/module.php:166
+msgid "You can copy the below info as simple text with Ctrl+C / Ctrl+V:"
+msgstr "Anda boleh salin info di bawah sebagai teks mudah dengan kekunci Ctrl+C / Ctrl+V"
+
+#: includes/widgets/alert.php:151
+msgid "I am a description. Click the edit button to change this text."
+msgstr "Saya adalah keterangan. Pilih butang sunting untuk ubah teks ini."
+
+#: includes/widgets/image-carousel.php:181
+msgid "Slides to Scroll"
+msgstr "Pelungsur untuk Ditatal"
+
+#: core/kits/documents/tabs/settings-lightbox.php:56
+#: includes/widgets/counter.php:45 includes/widgets/counter.php:127
+#: includes/widgets/counter.php:267
+msgid "Counter"
+msgstr "Kiraan"
+
+#: includes/widgets/menu-anchor.php:115
+msgid "The ID of Menu Anchor."
+msgstr "ID untuk Menu Anchor"
+
+#: core/common/modules/finder/categories/site.php:64
+msgid "Themes"
+msgstr "Tema"
+
+#: core/document-types/post.php:65
+msgid "Posts"
+msgstr "Kiriman"
+
+#: core/document-types/page-base.php:144
+#: core/kits/documents/tabs/theme-style-buttons.php:243
+#: core/kits/documents/tabs/theme-style-form-fields.php:159
+#: includes/elements/column.php:785 includes/elements/container.php:1382
+#: includes/elements/section.php:1252 includes/widgets/accordion.php:394
+#: includes/widgets/accordion.php:541 includes/widgets/common-base.php:212
+#: includes/widgets/divider.php:870 includes/widgets/icon-box.php:520
+#: includes/widgets/icon.php:343 includes/widgets/social-icons.php:422
+#: includes/widgets/toggle.php:418 includes/widgets/toggle.php:565
+#: includes/widgets/traits/button-trait.php:501
+#: modules/floating-buttons/base/widget-contact-button-base.php:1459
+#: modules/floating-buttons/base/widget-contact-button-base.php:2184
+#: modules/floating-buttons/base/widget-contact-button-base.php:2199
+#: modules/floating-buttons/base/widget-contact-button-base.php:2747
+#: modules/floating-buttons/base/widget-contact-button-base.php:2887
+#: modules/floating-buttons/base/widget-floating-bars-base.php:857
+#: modules/floating-buttons/base/widget-floating-bars-base.php:1241
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1176
+#: modules/nested-accordion/widgets/nested-accordion.php:474
+#: modules/nested-accordion/widgets/nested-accordion.php:538
+#: modules/nested-tabs/widgets/nested-tabs.php:701
+#: modules/nested-tabs/widgets/nested-tabs.php:1051
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.js:16
+#: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:81
+msgid "Padding"
+msgstr "Penebal"

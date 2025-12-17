@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/vi/category/trading-with-eas/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/vi</link>
+	<description></description>
+	<lastbuilddate>Fri, 02 May 2025 09:25:00 +0000</lastbuilddate>
+	<language>vi</language>
+	<sy:updateperiod>
+	hàng giờ	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/vi</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Choose the Right Expert Advisor (EA) for You</title>
+		<link>https://www.oneroyal.academy/vi/trading-with-eas/how-to-choose-the-right-expert-advisor-ea-for-you/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:33:33 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=549</guid>
+
+					<description><![CDATA[Let’s face it automated trading can feel like a gold rush. Everywhere you turn, someone’s promising a plug-and-play EA that’ll have you sipping cocktails on a beach while your MetaTrader account fills up. The truth? Most of those EAs are more snake oil than silver bullet. But don’t worry—I’ve been around the block, and I’m [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Thực tế mà nói, giao dịch tự động đôi khi giống như một cơn sốt vàng. Ở khắp mọi nơi, ai đó đều hứa hẹn một EA &quot;cắm là chạy&quot; giúp bạn nhâm nhi cocktail trên bãi biển trong khi tài khoản MetaTrader của bạn đầy ắp. Sự thật ư? Hầu hết những EA đó chỉ là &quot;thuốc rắn&quot; chứ không phải &quot;thuốc tiên&quot;. Nhưng đừng lo lắng - tôi đã trải qua rất nhiều chuyện, và tôi ở đây để giúp bạn sàng lọc những thông tin nhiễu loạn và tìm ra giải pháp tối ưu. <em>Phải</em> Cố vấn chuyên gia cho <em>Bạn</em>.</p>
+<h2>Đầu tiên là: EA là gì?</h2>
+<p>Trong trường hợp bạn chưa quen với thị trường này—Expert Advisor là một phần mềm chạy trên nền tảng MetaTrader (MT4 hoặc MT5), thực hiện giao dịch thay mặt bạn dựa trên các quy tắc được thiết lập sẵn. Hãy tưởng tượng nó giống như một trợ lý giao dịch kỹ thuật số không bao giờ ngủ, không bị cảm xúc chi phối và không bao giờ do dự khi thiết lập chỉ vì họ xem tin tức.</p>
+<p>Nhưng giống như bất kỳ trợ lý nào, nó chỉ tốt bằng người lập trình nó. Vì vậy, việc lựa chọn một trợ lý không chỉ dựa vào kết quả nổi bật mà còn dựa vào sự phù hợp.</p>
+<h2>Bước 1: Hiểu rõ tính cách giao dịch của bạn</h2>
+<p>Trước khi xem xét EA, hãy tự hỏi mình một vài câu hỏi:</p>
+<ul>
+<li>Bạn là người giao dịch lướt sóng hay giao dịch theo xu hướng?</li>
+<li>Bạn có thể chịu được mức sụt giảm lớn không?</li>
+<li>Bạn muốn tự động hóa hoàn toàn hay thích hệ thống bán tự động hỗ trợ nhưng vẫn cho phép bạn thực hiện cú đánh cuối cùng?</li>
+</ul>
+<p>Hiểu được khả năng chịu rủi ro, mục tiêu giao dịch và các chiến lược ưa thích của bản thân sẽ giúp bạn loại bỏ ngay 70% EA không phù hợp với phong cách của bạn.</p>
+<p>Mẹo nhỏ: Nếu bạn là một nhà giao dịch thận trọng sử dụng EA tích cực, về cơ bản bạn đang trộn dầu với nước. Mọi chuyện sẽ không có kết cục tốt đẹp.</p>
+<h2>Bước 2: Đừng để bị thôi miên bởi bài kiểm tra lưng</h2>
+<p>Chúng ta đều đã thấy những đường cong vốn chủ sở hữu tuyệt vời, thẳng tắp như mặt trăng, chất lượng mô hình 99,9%, không giao dịch thua lỗ nào. Nó rất hấp dẫn, nhưng các bài kiểm tra ngược có thể gây hiểu lầm.</p>
+<p>Những gì bạn muốn là:</p>
+<ul>
+<li><strong>Kiểm tra chuyển tiếp</strong> kết quả trên tài khoản thực hoặc tài khoản demo.</li>
+<li>Ít nhất <strong>6–12 tháng</strong> có hiệu suất ổn định.</li>
+<li><strong>Hồ sơ theo dõi đã được xác minh</strong>, hãy nghĩ đến Myfxbook, FX Blue hoặc các nền tảng uy tín khác.</li>
+</ul>
+<h2>Bước 3: Đặt những câu hỏi khó</h2>
+<p>Khi đánh giá một EA, hãy chuyển sang chế độ thám tử hoàn toàn. Dưới đây là những điều cần xem xét:</p>
+<ul>
+<li><strong>Logic giao dịch</strong> – Có minh bạch không? Nếu người bán thậm chí còn không cho bạn biết ý tưởng chung, hãy bỏ chạy.</li>
+<li><strong>Quản lý rủi ro</strong> – Nó có sử dụng lệnh dừng lỗ không? Hay là lệnh martingale trá hình?</li>
+<li><strong>Thống kê rút tiền</strong> – Lợi nhuận 5% không có ý nghĩa gì nếu EA mạo hiểm 40% để đạt được lợi nhuận đó.</li>
+<li><strong>Khả năng tương thích của môi giới</strong> – Một số EA cần spread hẹp và độ trễ thấp. Đừng ghép EA scalper với một sàn giao dịch có spread cao, tốc độ khớp lệnh chậm.</li>
+</ul>
+<h2>Bước 4: Kiểm tra trước khi tin tưởng</h2>
+<p>Đừng bao giờ, và tôi thực sự không bao giờ, cài đặt EA trên tài khoản thật của bạn mà không chạy thử nó ở chế độ demo trước. Hãy cho nó vài tuần. Học cách vận hành. Quan sát cách nó hoạt động trong các điều kiện thị trường khác nhau. Bạn không chỉ đang kiểm tra kết quả mà còn đang kiểm tra mức độ thoải mái của bạn với cách nó giao dịch.</p>
+<h2>Bước 5: Cập nhật và hỗ trợ quan trọng</h2>
+<p>Một EA tốt đi kèm với dịch vụ hỗ trợ sau bán hàng vững chắc. Điều kiện thị trường thay đổi. Các nhà môi giới cập nhật quy tắc của họ. MetaTrader tung ra các phiên bản mới. EA của bạn cũng nên được cải tiến.</p>
+<ul>
+<li>Nhà phát triển có hoạt động không?</li>
+<li>Họ có phát hành bản cập nhật không?</li>
+<li>Họ có trả lời câu hỏi và sửa lỗi không?</li>
+</ul>
+<p>Nếu không, bạn có thể phải gánh chịu hậu quả khi có sự cố xảy ra.</p>
+<h3>Kết luận</h3>
+<p>Một EA phù hợp cũng giống như một đôi giày phù hợp: đáng tin cậy, thoải mái và phù hợp với địa hình bạn đang đi. Nó phải phù hợp với phong cách giao dịch của bạn, đến từ một nguồn minh bạch và đáng tin cậy, và hoạt động tốt trên thị trường thực tế, chứ không chỉ trên thị trường thử nghiệm.</p>
+<p>Không có giải pháp thần kỳ nào nhưng với cách tiếp cận đúng đắn, EA có thể trở thành công cụ mạnh mẽ trong kho vũ khí giao dịch của bạn. <em>Chỉ cần mở to mắt, đặt kỳ vọng đúng đắn và thực hiện tốt trách nhiệm của mình</em>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What Are Expert Advisors (EAs)?</title>
+		<link>https://www.oneroyal.academy/vi/trading-with-eas/what-are-expert-advisors-eas/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:30:27 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=547</guid>
+
+					<description><![CDATA[Expert Advisors (EAs) are automated trading systems that execute trades on your behalf based on predefined rules and algorithms. These powerful tools run on MetaTrader platforms (MT4/MT5) and allow traders to implement strategies 24/5 without manual intervention. Key Features of EAs: Algorithmic Trading: Follows exact entry/exit rules without emotions Backtesting Capability: Test strategies on historical [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Expert Advisors (EA) là hệ thống giao dịch tự động thực hiện giao dịch thay mặt bạn dựa trên các quy tắc và thuật toán được xác định trước. Những công cụ mạnh mẽ này chạy trên nền tảng MetaTrader (MT4/MT5) và cho phép nhà giao dịch triển khai chiến lược 24/5 mà không cần can thiệp thủ công.</p>
+<h2>Các tính năng chính của EA:</h2>
+<ul>
+<li><strong>Giao dịch thuật toán</strong>: Tuân thủ chính xác các quy tắc ra vào mà không có cảm xúc</li>
+<li><strong>Khả năng kiểm tra ngược</strong>: Kiểm tra các chiến lược trên dữ liệu lịch sử trước khi giao dịch trực tiếp</li>
+<li><strong>Giám sát thị trường 24/7</strong>: Không bao giờ bỏ lỡ cơ hội giao dịch</li>
+<li><strong>Thực hiện đa nhiệm vụ</strong>: Có thể quản lý nhiều cặp tiền tệ cùng lúc</li>
+</ul>
+<h2>Các loại EA:</h2>
+<ol>
+<li><strong>Theo xu hướng</strong> – Tận dụng biến động giá bền vững</li>
+<li><strong>Đầu cơ</strong> – Khai thác những thay đổi giá nhỏ với tần suất cao</li>
+<li><strong>Trọng tài</strong> – Tận dụng sự chênh lệch giá giữa các nhà môi giới</li>
+<li><strong>Tin tức giao dịch</strong> – Phản ứng ngay lập tức với các bản công bố dữ liệu kinh tế</li>
+</ol>
+<h2>Lợi ích của việc sử dụng EA:</h2>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Eliminates emotional trading decisions</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Enables precise strategy execution</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Allows diversification across markets</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Saves time with automated processes</p>
+<h3>Những cân nhắc quan trọng:</h3>
+<ul>
+<li>Yêu cầu thử nghiệm và tối ưu hóa phù hợp</li>
+<li>Cần theo dõi và cập nhật thường xuyên</li>
+<li>Hiệu suất thay đổi tùy theo điều kiện thị trường</li>
+</ul>
+<p>Cố vấn Chuyên gia (EA) có thể là công cụ đắc lực khi được sử dụng đúng cách. Cho dù bạn mua EA thương mại hay tự phát triển, quản lý rủi ro đúng cách là điều cần thiết cho thành công lâu dài.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f527.png" alt="🔧" class="wp-smiley" style="height: 1em; max-height: 1em;" /><em> Hãy bắt đầu khám phá giao dịch tự động ngay hôm nay! </em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

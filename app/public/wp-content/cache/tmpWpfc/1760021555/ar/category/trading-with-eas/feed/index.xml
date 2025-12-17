@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/ar/category/trading-with-eas/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/ar</link>
+	<description></description>
+	<lastbuilddate>Fri, 02 May 2025 09:25:00 +0000</lastbuilddate>
+	<language>ع</language>
+	<sy:updateperiod>
+	كل ساعة	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Trading with EAs &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/ar</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Choose the Right Expert Advisor (EA) for You</title>
+		<link>https://www.oneroyal.academy/ar/trading-with-eas/how-to-choose-the-right-expert-advisor-ea-for-you/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:33:33 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=549</guid>
+
+					<description><![CDATA[Let’s face it automated trading can feel like a gold rush. Everywhere you turn, someone’s promising a plug-and-play EA that’ll have you sipping cocktails on a beach while your MetaTrader account fills up. The truth? Most of those EAs are more snake oil than silver bullet. But don’t worry—I’ve been around the block, and I’m [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>دعنا نواجه الأمر أن التداول الآلي يمكن أن يبدو وكأنه تهافت على الذهب. في كل مكان تلتفت إليه، تجد شخصًا ما يعدك بمستشار آلي للتوصيل والتشغيل سيجعلك تحتسي الكوكتيلات على الشاطئ بينما يمتلئ حسابك في ميتاتريدر. الحقيقة؟ معظم هذه المستشارات الآلية هي أقرب إلى زيت الثعبان منها إلى حل سحري. ولكن لا تقلق - لقد جربت كل شيء، وأنا هنا لمساعدتك في غربلة الضوضاء والعثور على <em>صحيح</em> مستشار خبير استشاري لـ <em>أنت</em>.</p>
+<h2>أولًا وقبل كل شيء ما هو المستشار الخبير؟</h2>
+<p>فقط في حال كنت جديدًا على الحفلة - المستشار الخبير هو برنامج يعمل على منصات ميتاتريدر (MT4 أو MT5)، ويضع الصفقات نيابة عنك بناءً على قواعد محددة مسبقًا. فكِّر في الأمر وكأنه مساعدك الرقمي في التداول الذي لا ينام أبدًا، ولا ينفعل، ولا يتصرف بعاطفة ولا يخمن الإعدادات لأنه شاهد الأخبار.</p>
+<p>ولكن مثل أي مساعد، فهو جيد بقدر جودة الشخص الذي قام ببرمجته. لذا فإن اختيار أحدها لا يتعلق فقط بالنتائج البراقة - بل يتعلق بالملاءمة.</p>
+<h2>الخطوة 1: اعرف شخصيتك في التداول</h2>
+<p>قبل أن تنظر حتى إلى المستشار الخبير، اسأل نفسك بعض الأسئلة:</p>
+<ul>
+<li>هل أنت مستغل أم متداول متأرجح؟</li>
+<li>هل يمكنك تحمل عمليات السحب الطويلة؟</li>
+<li>هل تريد أتمتة كاملة، أم أنك تريد أنظمة شبه أوتوماتيكية تساعدك ولكن تتيح لك التقاط الصورة النهائية؟</li>
+</ul>
+<p>سيساعدك فهمك لقدرتك على تحمل المخاطر وأهدافك في التداول واستراتيجياتك المفضلة على الفور في التخلص من 70% من المستشارين الخبراء الخبراء المتاحين الذين لا يتوافقون مع أسلوبك.</p>
+<p>نصيحة احترافية: إذا كنت متداولاً متحفظًا تستخدم مستشارًا آليًا عدوانيًا، فأنت في الأساس تخلط الزيت بالماء. لن ينتهي الأمر على خير.</p>
+<h2>الخطوة 2: لا تغتر باختبار الظهر</h2>
+<p>لقد رأينا جميعًا تلك المنحنيات الرائعة للأسهم التي تمثل خطوطًا مستقيمة إلى القمر، وجودة نمذجة 99.9%، وصفر من الصفقات الخاسرة. إنها مغرية، ولكن الاختبارات الخلفية يمكن أن تكون مضللة.</p>
+<p>ما تريده هو</p>
+<ul>
+<li><strong>الاختبار الأمامي</strong> النتائج على حساب حقيقي أو تجريبي.</li>
+<li>على الأقل <strong>6-12 شهراً</strong> من الأداء المتسق.</li>
+<li><strong>سجلات المسارات التي تم التحقق من صحتها</strong>فكر في Myfxbook، أو FX Blue، أو غيرها من المنصات ذات السمعة الطيبة.</li>
+</ul>
+<h2>الخطوة 3: طرح الأسئلة الصعبة</h2>
+<p>عند تقييم أحد المستشارين الخبراء، انتقل إلى وضع التحري الكامل. إليك ما يجب البحث فيه:</p>
+<ul>
+<li><strong>منطق التداول</strong> - هل هي شفافة؟ إذا لم يعطك البائع حتى فكرة عامة، اهرب.</li>
+<li><strong>إدارة المخاطر</strong> - هل يستخدم وقف الخسارة؟ أم أنه مارتينجال مقنّع؟</li>
+<li><strong>إحصائيات السحب</strong> - مكسب 5% لا يعني شيئًا إذا خاطرت EA بـ 40% للحصول عليه.</li>
+<li><strong>توافق الوسطاء</strong> - تحتاج بعض المستشارين الخبراء الآليين إلى فروق أسعار ضيقة وزمن استجابة منخفض. لا تقرن المستشار الآلي المستغل مع وسيط عالي الانتشار وبطيء التنفيذ.</li>
+</ul>
+<h2>الخطوة 4: اختبر قبل أن تثق</h2>
+<p>لا تقم أبدًا، وأعني لا تقم أبدًا بإسقاط المستشار الآلي على حسابك الحقيقي دون تشغيله في الحساب التجريبي أولاً. امنحه بضعة أسابيع. تعلم إيقاعه. راقب كيف يتصرف في ظروف السوق المختلفة. أنت لا تختبر النتائج فحسب، بل تختبر مستوى راحتك في كيفية تداوله.</p>
+<h2>الخطوة 5: أهمية التحديثات والدعم</h2>
+<p>المستشار الخبير الخبير الجيد يأتي مع دعم قوي لما بعد البيع. تتغير ظروف السوق. يقوم الوسطاء بتحديث قواعدهم. تطرح ميتاتريدر إصدارات جديدة. يجب أن يتطور المستشار الخبير الخاص بك أيضًا.</p>
+<ul>
+<li>هل المطور نشط؟</li>
+<li>هل يصدرون تحديثات؟</li>
+<li>هل يجيبون على الأسئلة ويصلحون الأخطاء؟</li>
+</ul>
+<p>إذا لم يكن الأمر كذلك، فقد تُترك في الحقيبة عندما ينكسر شيء ما.</p>
+<h3>خلاصة القول</h3>
+<p>إن المستشار الخبير المناسب يشبه زوج الأحذية المناسب: يمكن الاعتماد عليه، ومريح، ومناسب للتضاريس التي تسير فيها. يجب أن يتطابق مع أسلوبك في التداول، وأن يأتي من مصدر شفاف وموثوق، وأن يكون أداؤه جيدًا في السوق الحقيقي، وليس فقط في أرض الاختبار الخلفي.</p>
+<p>ليس هناك حل سحري ولكن مع النهج الصحيح، يمكن أن يكون المستشار الخبير أداة قوية في ترسانة التداول الخاصة بك. <em>فقط ابق عينيك مفتوحتين، وتوقعاتك على أرض الواقع، ولعبة العناية الواجبة قوية</em>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What Are Expert Advisors (EAs)?</title>
+		<link>https://www.oneroyal.academy/ar/trading-with-eas/what-are-expert-advisors-eas/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 14:30:27 +0000</pubdate>
+				<category><![CDATA[Trading with EAs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=547</guid>
+
+					<description><![CDATA[Expert Advisors (EAs) are automated trading systems that execute trades on your behalf based on predefined rules and algorithms. These powerful tools run on MetaTrader platforms (MT4/MT5) and allow traders to implement strategies 24/5 without manual intervention. Key Features of EAs: Algorithmic Trading: Follows exact entry/exit rules without emotions Backtesting Capability: Test strategies on historical [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>المستشارون الخبراء (EAs) هي أنظمة تداول آلية تقوم بتنفيذ الصفقات نيابةً عنك بناءً على قواعد وخوارزميات محددة مسبقًا. تعمل هذه الأدوات القوية على منصات MetaTrader (MT4/MT5) وتتيح للمتداولين تنفيذ الاستراتيجيات على مدار الساعة طوال أيام الأسبوع دون تدخل يدوي.</p>
+<h2>الميزات الرئيسية لـ EAs</h2>
+<ul>
+<li><strong>التداول الخوارزمي</strong>: يتبع قواعد الدخول/الخروج الدقيقة دون انفعالات</li>
+<li><strong>إمكانية الاختبار الرجعي</strong>: اختبار الاستراتيجيات على البيانات التاريخية قبل التداول المباشر</li>
+<li><strong>مراقبة السوق على مدار 24/7</strong>: لا تفوت فرص التداول</li>
+<li><strong>تنفيذ المهام المتعددة</strong>: يمكن إدارة أزواج عملات متعددة في وقت واحد</li>
+</ul>
+<h2>أنواع وكالات التشغيل الآلي:</h2>
+<ol>
+<li><strong>متابعة الاتجاهات</strong> - الاستفادة من التحركات المستمرة للأسعار</li>
+<li><strong>السكالبينج</strong> - يستغل تغيرات الأسعار الصغيرة ذات التردد العالي</li>
+<li><strong>التحكيم</strong> - الاستفادة من فروق الأسعار بين الوسطاء</li>
+<li><strong>تداول الأخبار</strong> - يتفاعل على الفور مع إصدارات البيانات الاقتصادية</li>
+</ol>
+<h2>فوائد استخدام وكالات التشغيل الآلي:</h2>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Eliminates emotional trading decisions</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Enables precise strategy execution</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Allows diversification across markets</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2714.png" alt="✔" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Saves time with automated processes</p>
+<h3>اعتبارات مهمة:</h3>
+<ul>
+<li>يتطلب الاختبار والتحسين المناسبين</li>
+<li>يحتاج إلى مراقبة وتحديثات منتظمة</li>
+<li>يختلف الأداء باختلاف ظروف السوق</li>
+</ul>
+<p>يمكن أن يكون المستشارين الخبراء أدوات قوية عند استخدامها بشكل صحيح. وسواء كنت تشتري مستشارًا آليًا تجاريًا أو تطوّر مستشارًا آليًا خاصًا بك، فإن الإدارة السليمة للمخاطر ضرورية لتحقيق النجاح على المدى الطويل.</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f527.png" alt="🔧" class="wp-smiley" style="height: 1em; max-height: 1em;" /><em> ابدأ في استكشاف التداول الآلي اليوم! </em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

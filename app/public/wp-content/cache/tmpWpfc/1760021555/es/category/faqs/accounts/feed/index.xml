@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Accounts &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/es/category/faqs/accounts/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/es</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 17:24:48 +0000</lastbuilddate>
+	<language>es</language>
+	<sy:updateperiod>
+	por hora	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Accounts &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/es</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>mié, 30 jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[Para restablecer su contraseña del Portal del Cliente, vaya a la página de inicio de sesión y haga clic en Olvidé mi contraseña. Introduzca su dirección de correo electrónico y haga clic en Continuar. Recibirá un correo electrónico con un número PIN para restablecer su contraseña. Introduzca el PIN y haga clic en Continuar. Ahora introduzca su nueva contraseña dos veces y haga clic en Continuar para [...]]]></description>
+										<content:encoded><![CDATA[<p>Para restablecer su contraseña del Portal del Cliente, vaya a la sección <strong>página de acceso</strong> y haga clic en <strong>Contraseña olvidada</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>Introduzca su <strong>dirección de correo electrónico</strong> y haga clic en <strong>Continúe en</strong>.<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>Recibirás un correo electrónico con un número PIN para restablecer tu contraseña. <strong>Introduzca el PIN</strong> y haga clic en <strong>Continúe en</strong>.<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>Ahora <strong>introduzca su nueva contraseña dos veces</strong> y haga clic en <strong>Continúe en</strong> para completar el proceso.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>Por favor, asegúrese de comprobar su carpeta de correo no deseado en caso de que se haya enviado allí por error.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>mié, 30 jul 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[Para abrir una nueva cuenta real, acceda a su Portal del Cliente y vaya a Cuentas-&gt;Abrir cuenta real. Seleccione si desea crear una cuenta MT4 o MT5. Siga las instrucciones en pantalla para elegir su tipo de cuenta, apalancamiento y divisa preferidos y, a continuación, haga clic en Continuar para crear su cuenta Demo.]]></description>
+										<content:encoded><![CDATA[<p>Para abrir una nueva cuenta Live, acceda a su cuenta <strong>Portal del cliente</strong> e ir a <strong>Cuentas</strong>-&gt;<strong>Abrir una cuenta real</strong>.</p>
+<p>Seleccione si desea crear un <strong>MT4</strong> o <strong>MT5</strong> cuenta.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>Siga las instrucciones que aparecen en pantalla para elegir la opción que prefiera <strong>tipo de cuenta</strong>, <strong>aprovechar</strong> y <strong>divisa</strong> y, a continuación, haga clic en <strong>Continúe en</strong> para crear su cuenta Demo.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>mié, 30 jul 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[Para abrir una nueva cuenta Demo, por favor acceda a su Portal de Cliente y vaya a Cuentas-&gt;Abrir Cuenta Demo. Seleccione si desea crear una cuenta MT4 o MT5. Siga las instrucciones en pantalla para elegir el tipo de cuenta, apalancamiento, divisa y saldo inicial que prefiera y, a continuación, haga clic en Continuar para crear su cuenta Demo.]]></description>
+										<content:encoded><![CDATA[<p>Para abrir una nueva cuenta Demo, acceda a su cuenta <strong>Portal del cliente </strong>e ir a <strong>Cuentas</strong>-&gt;<strong>Abrir una cuenta de demostración</strong>.</p>
+<p>Seleccione si desea crear un <strong>MT4</strong> o <strong>MT5</strong> cuenta.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>Siga las instrucciones que aparecen en pantalla para elegir la opción que prefiera <strong>tipo de cuenta</strong>, <strong>aprovechar</strong>, <strong>divisa</strong> y <strong>saldo inicial</strong> y, a continuación, haga clic en <strong>Continúe en</strong> para crear su cuenta Demo.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>mié, 30 jul 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[Para solicitar una cuenta islámica/sin swap, acceda a su Portal del Cliente y haga clic en Cuentas -&gt; Cuentas y Carteras, y luego haga clic en la cuenta que desea solicitar para que esté libre de swap. Si desea conocer las condiciones y los requisitos para obtener una cuenta sin swaps, haga clic aquí. A la derecha de la cuenta sin swaps (cuenta islámica) [...]]]></description>
+										<content:encoded><![CDATA[<p>Para solicitar un <strong>Cuenta islámica/sin swap</strong>Acceda a su Portal del Cliente y haga clic en <strong>Cuentas</strong> -&gt; <strong>Cuentas y monederos</strong>y, a continuación, haga clic en la cuenta que desea solicitar que pase a estar libre de canje.</p>
+<p>Para <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">canjear gratis <strong>condiciones y admisibilidad</strong>haga clic aquí</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>A la derecha del <strong>Swap Free (Cuenta islámica)</strong> haga clic en el botón <strong>Solicitar</strong> botón.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>Lea las condiciones aplicables a su solicitud y haga clic en <strong>Continúe en</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>Recibirá una confirmación por correo electrónico una vez que su solicitud haya sido aprobada.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Upload an SPOA document</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/how-to-upload-an-spoa-document/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:49:48 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1629</guid>
+
+					<description><![CDATA[So that your document can be verified, we kindly ask you to upload the SPOA agreement (Special Power of Attorney Form) to your account as shown below: Log in to the Client Portal and on the left, click on Funds &#8211;&#62; Payment Details and then select SPOA. Click on the upload box to add the SPOA [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Para que su documento pueda ser verificado, le rogamos que cargue el acuerdo SPOA (Special Power of Attorney Form) en su cuenta como se muestra a continuación:</p>
+<p>Inicie sesión en <strong>Portal del cliente</strong> y a la izquierda, haga clic en <strong>Fondos</strong> -&gt; <strong>Datos de pago</strong> y seleccione <strong>SPOA</strong>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-01.png" width="1071" height="506" /></p>
+<p>Haga clic en el botón <strong>cuadro de carga</strong> para añadir el <strong>Documento SPOA</strong> y, por último, haga clic en <strong>Enviar</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-02.png" width="829" height="402" /></p>
+<p>Una vez revisado y aprobado el documento, recibirá una confirmación por correo electrónico.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Email Change Process in Client Portal</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/email-change-process-in-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:46:18 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1627</guid>
+
+					<description><![CDATA[In order to update your email address, simply login to your Client Portal and as shown below, click on Profile &#8211;&#62; Profile and then click on the Change button to the right of your email address. Now click on Continue to receive an email to complete the process.]]></description>
+										<content:encoded><![CDATA[<p>Para actualizar su dirección de correo electrónico, sólo tiene que acceder a sus <strong>Portal del cliente</strong> y como se muestra a continuación, haga clic en <strong>Perfil</strong> -&gt; <strong>Perfil</strong> y, a continuación, haga clic en el botón <strong>Cambia</strong> a la derecha de su dirección de correo electrónico.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-01.png" width="1057" height="430" /></p>
+<p>Ahora haga clic en <strong>Continúe en</strong> para recibir un correo electrónico para completar el proceso.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-02.png" width="1103" height="194" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Change MT4/5 Investor Password</title>
+		<link>https://www.oneroyal.academy/es/faqs/accounts/change-mt4-5-investor-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:32:21 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1620</guid>
+
+					<description><![CDATA[In order to change your MT4/5 investor password, please login to your Client Portal and then click on Accounts &#8211;&#62; Accounts Overview, and then click on the MT4/5 account that you wish to change the password for. To the right of the Investor Password section, click on the Change button. Now click on Continue to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Para cambiar su contraseña de inversor de MT4/5, acceda a su Portal de Cliente y haga clic en <strong>Cuentas</strong> -&gt; <strong>Resumen de cuentas</strong>y, a continuación, haga clic en la cuenta MT4/5 cuya contraseña desee cambiar.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-01.png" width="759" height="386" /></p>
+<p>A la derecha del <strong>Contraseña del inversor</strong> haga clic en el botón <strong>Cambia</strong> botón.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-02.png" width="815" height="420" /></p>
+<p>Ahora haga clic en <strong>Continúe en</strong> para recibir un correo electrónico con instrucciones sobre cómo restablecer su contraseña.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-03.png" width="1103" height="194" /></p>
+<p>Siga los pasos del correo electrónico que recibirá para completar el proceso de cambio de su contraseña de inversor MT4/5.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-04.png" width="1079" height="392" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How Does Dynamic Leverage Work?</title>
+		<link>https://www.oneroyal.academy/es/learn-to-trade/how-does-dynamic-leverage-work/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Tue, 15 Apr 2025 05:41:36 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=493</guid>
+
+					<description><![CDATA[Leverage Information OneRoyal uses dynamic leverage for various financial instruments (FX majors, FX minors, metals, indices, oil) to maximise your trading potential. FX Majors: 1:1,000 FX Minors: 1:500 Metals: 1:500 Indices: 1:200 Oil: 1:100 Dynamic Leverage Dynamic leverage model allows for the leverage to adapt based on your trading positions. Dynamic leverage is applied on [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h2>Aprovechar la información</h2>
+<p>OneRoyal utiliza el apalancamiento dinámico para varios instrumentos financieros (divisas principales, divisas menores, metales, índices, petróleo) para maximizar su potencial de negociación.</p>
+<blockquote><p><strong>FX Majors:</strong> 1:1,000<br />
+<strong>FX Menores:</strong> 1:500<br />
+<strong>Metales:</strong> 1:500<br />
+<strong>Índices:</strong> 1:200<br />
+<strong>Petróleo:</strong> 1:100</p></blockquote>
+<h3>Apalancamiento dinámico</h3>
+<p>El modelo de apalancamiento dinámico permite adaptar el apalancamiento en función de sus posiciones de negociación. El apalancamiento dinámico se aplica por instrumento, de modo que el apalancamiento disminuye automáticamente a medida que aumenta el volumen de operaciones. Esto permite a los operadores maximizar su potencial de negociación, garantizando al mismo tiempo la aplicación de estrategias responsables de gestión del riesgo. Por ejemplo, si negocia 5 lotes en EURUSD y 5 lotes en GBPUSD, el apalancamiento para ambas posiciones se mantendrá en 1:1000. Sin embargo, si negocia 10 lotes en EURUSD, los primeros 5 lotes se calcularán con un apalancamiento de 1:1000, mientras que los 5 lotes restantes se calcularán con un apalancamiento de 1:500.</p>
+<div class="margin-section">
+<h2>Requisitos de margen en Forex</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen obligatorio</th>
+<th>Apalancamiento máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 5</td>
+<td>0.1%</td>
+<td>1:1,000</td>
+</tr>
+<tr>
+<td>5 &#8211; 50</td>
+<td>0.2%</td>
+<td>1:500</td>
+</tr>
+<tr>
+<td>50 &#8211; 100</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>100 &#8211; 200</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>200-300</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>300 &#8211; 500</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>500 &#8211; 1,000</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="fx"><button class="tablinks active" data-target="fxexample1">Ejemplo 1</button><br />
+<button class="tablinks" data-target="fxexample2">Ejemplo 2</button><br />
+<button class="tablinks" data-target="fxexample3">Ejemplo 3</button></div>
+<div id="fxexample1" class="tabcontent active"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 3 lotes en USDJPY (Compra o Venta)</em></p>
+<div class="table_component">
+<table>
+<caption>FX Ejemplo 1</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>0.1%</td>
+<td>3 (Lotes) * 100.000 / 1000 (apalancamiento)</td>
+<td>300 USD</td>
+</tr>
+<tr>
+<td><b>3</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>300 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="fxexample2" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 150 lotes en USDJPY (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>FX Ejemplo 2</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.1%</td>
+<td>5 (Lotes) * 100.000 / 1000 (apalancamiento)</td>
+<td>500 USD</td>
+</tr>
+<tr>
+<td>45</td>
+<td>0.2%</td>
+<td>45 (Lotes) * 100.000 / 500 (apalancamiento)</td>
+<td>9.000 USD</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.5%</td>
+<td>50 (Lotes) * 100.000 / 200 (apalancamiento)</td>
+<td>25.000 USD</td>
+</tr>
+<tr>
+<td>50</td>
+<td>1%</td>
+<td>50 (Lotes) * 100.000 / 100 (apalancamiento)</td>
+<td>50.000 USD</td>
+</tr>
+<tr>
+<td><b>150</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>84.500 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="fxexample3" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 500 lotes en USDJPY (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>FX Ejemplo 3</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.1%</td>
+<td>5 (Lotes) * 100.000 / 1000 (apalancamiento)</td>
+<td>500 USD</td>
+</tr>
+<tr>
+<td>45</td>
+<td>0.2%</td>
+<td>45 (Lotes) * 100.000 / 500 (apalancamiento)</td>
+<td>9.000 USD</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.5%</td>
+<td>50 (Lotes) * 100.000 / 200 (apalancamiento)</td>
+<td>25.000 USD</td>
+</tr>
+<tr>
+<td>100</td>
+<td>1%</td>
+<td>100 (Lotes) * 100.000 / 100 (apalancamiento)</td>
+<td>100.000 USD</td>
+</tr>
+<tr>
+<td>100</td>
+<td>2%</td>
+<td>100 (Lotes) * 100.000 / 50 (apalancamiento)</td>
+<td>200.000 USD</td>
+</tr>
+<tr>
+<td>200</td>
+<td>5%</td>
+<td>200 (Lotes) * 100.000 / 20 (apalancamiento)</td>
+<td>1.000.000 USD</td>
+</tr>
+<tr>
+<td><b>500</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>1.334.500 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>Requisitos de margen para los metales</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen obligatorio</th>
+<th>Apalancamiento máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 5</td>
+<td>0.2%</td>
+<td>1:500</td>
+</tr>
+<tr>
+<td>5 &#8211; 20</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>20 &#8211; 100</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>100 &#8211; 200</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>200 &#8211; 400</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>400 &#8211; 500</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="metals"><button class="tablinks active" data-target="mtexample1">Ejemplo 1</button><br />
+<button class="tablinks" data-target="mtexample2">Ejemplo 2</button><br />
+<button class="tablinks" data-target="mtexample3">Ejemplo 3</button></div>
+<div id="mtexample1" class="tabcontent active"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 3 lotes en ORO (Compra o Venta)</em></p>
+<div class="table_component">
+<table>
+<caption>Metales Ejemplo 1</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>0.2%</td>
+<td>3 (Lotes) * 100 oz * 1.800 (Precio) / 500 (apalancamiento)</td>
+<td>1.080 USD</td>
+</tr>
+<tr>
+<td><b>3</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>1.080 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="mtexample2" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 15 lotes en PLATA (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Metales Ejemplo 2</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.2%</td>
+<td>5 (Lotes) * 5.000 oz * 25,150 (Precio) / 500 (apalancamiento)</td>
+<td>1.258 USD</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10 (Lotes) * 5.000 oz * 25,150 (Precio) / 200 (apalancamiento)</td>
+<td>6.288 USD</td>
+</tr>
+<tr>
+<td><b>15</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>7.545 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="mtexample3" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 103 lotes en ORO (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Metales Ejemplo 3</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0.2%</td>
+<td>5 (Lotes) * 100 oz * 1.800 (Precio) / 500 (apalancamiento)</td>
+<td>1.800 USD</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10 (Lotes) * 100 oz * 1.800 (Precio) / 200 (apalancamiento)</td>
+<td>13.500 USD</td>
+</tr>
+<tr>
+<td>80</td>
+<td>1%</td>
+<td>80 (Lotes) * 100 oz * 1.800 (Precio) / 100 (apalancamiento)</td>
+<td>144.000 USD</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2%</td>
+<td>3 (Lotes) * 100 oz * 1.800 (Precio) / 50 (apalancamiento)</td>
+<td>10.800 USD</td>
+</tr>
+<tr>
+<td><b>103</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>170.100 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>Índices de caja Requisitos de margen</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen obligatorio</th>
+<th>Apalancamiento máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 200</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>200 &#8211; 500</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>500 &#8211; 1,500</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>1,500 &#8211; 2,000</td>
+<td>3%</td>
+<td>1:33</td>
+</tr>
+<tr>
+<td>2,000 &#8211; 2,500</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>2,500 &#8211; 3,000</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="cash"><button class="tablinks active" data-target="cinexample1">Ejemplo 1</button><br />
+<button class="tablinks" data-target="cinexample2">Ejemplo 2</button><br />
+<button class="tablinks" data-target="cinexample3">Ejemplo 3</button></div>
+<div id="cinexample1" class="tabcontent active"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 100 lotes en US30 al precio de 34,500 (ya sea Compra o Venta)</em></p>
+<div class="table_component">
+<table>
+<caption>Índices Ejemplo 1</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>0.5%</td>
+<td>100 (Lotes) * 34.500 (Precio) / 200 (apalancamiento)</td>
+<td>17.250 USD</td>
+</tr>
+<tr>
+<td><b>100</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>17.250 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="cinexample2" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 25 lotes en DE40 al precio de 14.000 (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Índices Ejemplo 2</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25</td>
+<td>0.5%</td>
+<td>25 (Lotes) * 14.000 (Precio) / 200 (apalancamiento) *1,08 (EURUSD)</td>
+<td>1.890 USD</td>
+</tr>
+<tr>
+<td><b>25</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>1.890 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="cinexample3" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 1.500 lotes en US30 al precio de 34.000 (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Índices Ejemplo 3</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>0.50%</td>
+<td>200 (Lotes) * 34.000 (Precio) / 200 (apalancamiento)</td>
+<td>34.000 USD</td>
+</tr>
+<tr>
+<td>300</td>
+<td>1%</td>
+<td>300 (Lotes) * 34.000 (Precio) / 100 (apalancamiento)</td>
+<td>102.000 USD</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>2%</td>
+<td>1.000 (Lotes) * 34.000 (Precio) / 50 (apalancamiento)</td>
+<td>680.000 USD</td>
+</tr>
+<tr>
+<td><b>1,500</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>816.000 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="margin-section">
+<h2>Índices futuros Requisitos de margen</h2>
+<div class="table_component">
+<table>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen obligatorio</th>
+<th>Apalancamiento máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 &#8211; 20</td>
+<td>0.5%</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>20 &#8211; 50</td>
+<td>1%</td>
+<td>1:100</td>
+</tr>
+<tr>
+<td>50 &#8211; 150</td>
+<td>2%</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>150 &#8211; 200</td>
+<td>3%</td>
+<td>1:33</td>
+</tr>
+<tr>
+<td>200 &#8211; 250</td>
+<td>5%</td>
+<td>1:20</td>
+</tr>
+<tr>
+<td>250 &#8211; 300</td>
+<td>10%</td>
+<td>1:10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tab" data-group="futures"><button class="tablinks active" data-target="futexample1">Ejemplo 1</button><br />
+<button class="tablinks" data-target="futexample2">Ejemplo 2</button><br />
+<button class="tablinks" data-target="futexample3">Ejemplo 3</button></div>
+<div id="futexample1" class="tabcontent active"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 10 lotes en US30 al precio de 34,500 (Compra o Venta)</em></p>
+<div class="table_component">
+<table>
+<caption>Futuros Ejemplo 1</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>0.5%</td>
+<td>10 (Lotes) * 10 * 34.500 (Precio) / 200 (apalancamiento)</td>
+<td>17.250 USD</td>
+</tr>
+<tr>
+<td><b>10</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>17.250 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="futexample2" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 1 lote en DE40 al precio de 14.000 (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Futuros Ejemplo 2</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.5%</td>
+<td>1 (Lotes) * 25 * 14.000 (Precio) / 200 (apalancamiento) *1,08 (EURUSD)</td>
+<td>1.890 USD</td>
+</tr>
+<tr>
+<td><b>1</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>1.890 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="futexample3" class="tabcontent"><strong>Apalancamiento de la cuenta del cliente - 1:1000</strong><br />
+<em>Considere una cuenta en USD con 150 lotes en US30 al precio de 34.000 (ya sea Compra o Venta).</em></p>
+<div class="table_component">
+<table>
+<caption>Futuros Ejemplo 3</caption>
+<thead>
+<tr>
+<th>Lotes</th>
+<th>Margen aplicable</th>
+<th>Cálculo del margen</th>
+<th>Margen requerido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>0.50%</td>
+<td>20 (Lotes) * 10 * 34.000 (Precio) / 200 (apalancamiento)</td>
+<td>34.000 USD</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1%</td>
+<td>30 (Lotes) * 10 * 34.000 (Precio) / 100 (apalancamiento)</td>
+<td>102.000 USD</td>
+</tr>
+<tr>
+<td>100</td>
+<td>2%</td>
+<td>100 (Lotes) * 10 * 34.000 (Precio) / 50 (apalancamiento)</td>
+<td>680.000 USD</td>
+</tr>
+<tr>
+<td><b>150</b></td>
+<td></td>
+<td><b>Requisito de margen en la divisa de la cuenta</b></td>
+<td><b>816.000 USD</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Can I open a joint account?</title>
+		<link>https://www.oneroyal.academy/es/faqs/can-i-open-a-joint-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:21:31 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=331</guid>
+
+					<description><![CDATA[Sí, puede hacerlo. Como probablemente sabrá, tanto usted como la parte con la que está uniendo sus cuentas tendrán que firmar algunos documentos. Una vez que su cuenta conjunta esté lista, tanto usted como la parte con la que está uniendo su cuenta podrán depositar, operar y retirar fondos.]]></description>
+										<content:encoded><![CDATA[<p>Sí, puede hacerlo. Como probablemente sabrá, tanto usted como la parte con la que está uniendo sus cuentas tendrán que firmar algunos documentos. Una vez que su cuenta conjunta esté lista, tanto usted como la parte con la que está uniendo su cuenta podrán depositar, operar y retirar fondos.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What base currencies can I open an account in?</title>
+		<link>https://www.oneroyal.academy/es/faqs/what-base-currencies-can-i-open-an-account-in/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:21:03 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=329</guid>
+
+					<description><![CDATA[OneRoyal allows you to open a trading account in the following currencies: USD EUR CHF It is recommended that your account is in the same currency with your payment method to avoid any unnecessary conversion fees.]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal le permite abrir una cuenta de operaciones en las siguientes divisas:</p>
+<blockquote><p>USD<br />
+EUR<br />
+CHF</p></blockquote>
+<p>Se recomienda que su cuenta esté en la misma divisa que su método de pago para evitar gastos de conversión innecesarios.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

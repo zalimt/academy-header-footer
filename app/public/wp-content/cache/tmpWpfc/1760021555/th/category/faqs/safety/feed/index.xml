@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Safety &#8211; OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/th/category/faqs/safety/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/th</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 17:24:03 +0000</lastbuilddate>
+	<language>ไทย</language>
+	<sy:updateperiod>
+	รายชั่วโมง	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Safety &#8211; OneRoyal Academy</title>
+	<link>https://oneroyal.academy/th</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://oneroyal.academy/th/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[เพื่อให้คุณสามารถเร่งกระบวนการยืนยันบัญชีของคุณได้ เราขอแนะนำให้คุณเปลี่ยนตัวเลือกการยืนยันเป็น POI และ Selfie โดยเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ และไปที่ โปรไฟล์–&gt;คำขอยืนยัน ดังที่แสดงด้านล่าง เพื่อเปลี่ยนจากการยืนยันแบบคลาสสิกเป็นการยืนยันแบบสมาร์ท เพื่อยืนยัน […]]]></description>
+										<content:encoded><![CDATA[<p>เพื่อให้คุณสามารถเร่งกระบวนการยืนยันบัญชีของคุณได้ เราขอแนะนำให้คุณเปลี่ยนตัวเลือกการยืนยันเป็น POI และ Selfie</p>
+<p>หากต้องการดำเนินการนี้ โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณและไปที่ <strong>ประวัติโดยย่อ</strong>-<strong>คำขอตรวจสอบ</strong> ตามที่แสดงด้านล่างเพื่อสลับจาก <strong>การตรวจสอบแบบคลาสสิก</strong> ถึง <strong>การตรวจสอบอัจฉริยะ</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>เพื่อยืนยันบัญชีของคุณ เพียงอัปโหลดรูปถ่ายบัตรประจำตัวประชาชน ใบขับขี่ หรือหนังสือเดินทาง และอัปโหลดรูปเซลฟี่ (รูปถ่ายของคุณ) เพื่อให้ระบบยืนยันสามารถอนุมัติบัญชีของคุณได้อย่างรวดเร็ว</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://oneroyal.academy/th/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[หากต้องการรีเซ็ตรหัสผ่านพอร์ทัลลูกค้า ให้ไปที่หน้าเข้าสู่ระบบ แล้วคลิก &quot;ลืมรหัสผ่าน&quot; กรอกที่อยู่อีเมลของคุณ แล้วคลิก &quot;ดำเนินการต่อ&quot; คุณจะได้รับอีเมลพร้อมรหัส PIN เพื่อรีเซ็ตรหัสผ่าน กรอกรหัส PIN แล้วคลิก &quot;ดำเนินการต่อ&quot; จากนั้นกรอกรหัสผ่านใหม่ของคุณสองครั้ง แล้วคลิก &quot;ดำเนินการต่อ&quot; เพื่อ […]]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการรีเซ็ตรหัสผ่านพอร์ทัลไคลเอนต์ของคุณ ให้ไปที่ <strong>หน้าเข้าสู่ระบบ</strong> และคลิกที่ <strong>ลืมรหัสผ่าน</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>ป้อนของคุณ <strong>ที่อยู่อีเมล</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>คุณจะได้รับอีเมลพร้อมหมายเลข PIN เพื่อรีเซ็ตรหัสผ่านของคุณ <strong>กรอกรหัส PIN</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>ตอนนี้ <strong>กรอกรหัสผ่านใหม่ของคุณสองครั้ง</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong> เพื่อให้กระบวนการเสร็จสมบูรณ์<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>โปรดตรวจสอบโฟลเดอร์สแปมหรือขยะเพื่อให้แน่ใจว่าอีเมลถูกส่งไปที่นั่นโดยไม่ได้ตั้งใจ</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Enable 2FA</title>
+		<link>https://oneroyal.academy/th/faqs/safety/how-to-enable-2fa/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:40:40 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1623</guid>
+
+					<description><![CDATA[In order to add Two-Factor Authentication (2FA) to your account, please take the following steps: Download Google Authenticator If you do not have the Google Authenticator app installed, please download and install it from the appropriate link for your device: Google Play Apple Store Once installed, you can proceed with the steps outlined below to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการเพิ่มการตรวจสอบสิทธิ์แบบสองปัจจัย (2FA) ให้กับบัญชีของคุณ โปรดดำเนินการตามขั้นตอนต่อไปนี้:</p>
+<h2>ดาวน์โหลด Google Authenticator</h2>
+<p>หากคุณไม่ได้ติดตั้งแอป Google Authenticator โปรดดาวน์โหลดและติดตั้งจากลิงก์ที่เหมาะสมสำหรับอุปกรณ์ของคุณ:<br />
+<a href="http://url9213.OneRoyal.com/ls/click?upn=u001.uKW29bND-2BNyi7gQhDOp0QosHKtOigjCNSzCbc9CGdz6lpKlq-2FRfpiDCDu8mKYWhsWfwKcNT-2F8y-2BCN2eqNzEstMPm-2BXMS16bBcY8i6hmxsqKKDsCIbSQGD5XIlgkX9yrfBJ0hj5p5WtvMy5jOZV5S4DpMDCHAAqIeJhjOlI2OSqn8Pw8XzvTPm2qLljrarLZ69gg-2FVDScYKnOZxQ1Ea0vJO4TFC5E7KJbQGwRHFPiTmc-3DcZFa_3g-2Fv1PlNF6j9pTo14QqJqLrOEyLgylMguwzjgq7gvNJW7aBncZdXsVaUwI-2Fxy-2B7UK0650wWjuueYrQvIcr8puOEUU93-2Fvyjj9zOQfLCAif9ROeHWGwokDVT1t0-2F1Cv1nNq5WMGYqMmbPQISpj3fuA-2BY-2FDNUkjLlSW21QOHBHZEJOVDXMyQs6NBdTdpVTJjXgOe5u2ldJDBua4hviT2NgIwEIAKQbD-2B6ujp99K-2F8KozWMfLOy-2F9p2-2Brh0IBknsAzz" target="_blank" rel="noopener">กูเกิลเพลย์</a><br />
+<a href="http://url9213.OneRoyal.com/ls/click?upn=u001.uKW29bND-2BNyi7gQhDOp0QsH9Wp2snvkdf6H7KaBHook1gwXKEddc8v4rRXoNKldOumfS-2FusY-2Buhpzd9qP5LKaRE5cA88h-2Biliay5Z0MlbmgbJsaxQZ-2BTrl6IKk84sBtj5n4C-2BvhJN5B27EpW90-2BhEgE5CaEkfU6Tvv-2BZEq3bBfG1lq6V2gmoLgpS0b-2BV9BSbZixO_3g-2Fv1PlNF6j9pTo14QqJqLrOEyLgylMguwzjgq7gvNJW7aBncZdXsVaUwI-2Fxy-2B7UK0650wWjuueYrQvIcr8puPU6LN-2BHIN-2Bls3YUSeGzDjJXuAI-2BKYMjzZgHoVDLXq1UBChmH-2FKLZkvBEPWyP3shctL9HUro3Y8VDliBwv1WgN0akDcx9mpvrw1-2BCifi8Y1gGDnh1axqbxa3ZFKGq2-2FL6Cs09wrH8r46cCldspMOZFMMJMetMGDgjK1IirmzGfCN" target="_blank" rel="noopener">แอปเปิลสโตร์</a></p>
+<p>เมื่อติดตั้งแล้ว คุณสามารถดำเนินการตามขั้นตอนที่ระบุไว้ด้านล่างเพื่อตั้งค่าการตรวจสอบสิทธิ์แบบสองปัจจัย</p>
+<h3>ขั้นตอนที่ 1: เข้าสู่ระบบบัญชี OneRoyal ของคุณ</h3>
+<p>หลังจากเข้าสู่ระบบบัญชีของคุณแล้ว ให้ไปที่ด้านซ้ายของหน้าจอและคลิกที่ <strong>ประวัติโดยย่อ</strong> ตามด้วย <strong>การยืนยันตัวตนแบบสองปัจจัย</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-01.png" width="949" height="520" /></p>
+<h3>ขั้นตอนที่ 2: เปิดใช้งานการตรวจสอบสิทธิ์แบบสองปัจจัย</h3>
+<p>ขั้นตอนต่อไปให้คลิกที่ปุ่มที่มีข้อความว่า <strong>เปิดใช้งานการตรวจสอบสิทธิ์แบบสองปัจจัยผ่าน Google Authenticator</strong><br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-02.png" width="946" height="584" /></p>
+<h3>ขั้นตอนที่ 3: สแกน QR Code</h3>
+<p>เปิดแอป Google Authenticator บนอุปกรณ์มือถือของคุณ ใช้แอปนี้เพื่อสแกนคิวอาร์โค้ดที่แสดงบนหน้าจอ<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-03.png" width="946" height="365" /></p>
+<h3>ขั้นตอนที่ 4: ป้อนรหัสยืนยัน</h3>
+<p>เมื่อคุณสแกนคิวอาร์โค้ดแล้ว รหัส 6 หลักจะปรากฏในแอป Google Authenticator ของคุณ ป้อนรหัสนี้ลงในช่องที่กำหนดในหน้าบัญชี OneRoyal ของคุณ</p>
+<h3>ขั้นตอนที่ 5: เปิดใช้งาน 2FA</h3>
+<p>คลิกที่ <strong>เปิดใช้งาน</strong> ปุ่มเพื่อสิ้นสุดกระบวนการ</p>
+<h3>ขั้นตอนที่ 6: การยืนยัน</h3>
+<p>คุณจะเห็นการยืนยันว่า 2FA ได้รับการเปิดใช้งานบนบัญชีของคุณแล้ว<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-04.png" width="879" height="425" /></p>
+<h3>ขั้นตอนที่ 7: รหัสสำรองข้อมูล</h3>
+<p>เพื่อความปลอดภัยยิ่งขึ้น หากคุณสูญเสียการเข้าถึงแอป Google Authenticator คุณสามารถสร้างรหัสสำรองได้ เพียงคลิกปุ่มที่ให้ไว้ในหน้า 2FA เพื่อสร้างและจัดเก็บรหัสเหล่านี้อย่างปลอดภัย</p>
+<h3>ขั้นตอนที่ 8: การเข้าสู่ระบบด้วย 2FA</h3>
+<p>ครั้งต่อไปที่คุณเข้าสู่ระบบบัญชี OneRoyal คุณจะได้รับแจ้งให้ป้อนรหัสที่สร้างโดยแอป 2FA ของคุณ เพียงเปิดแอป Google Authenticator ของคุณ ดึงรหัสแล้วป้อนลงในหน้าจอเข้าสู่ระบบ จากนั้นกด <strong>ดำเนินการต่อ</strong>เพื่อความสะดวกยิ่งขึ้น คุณสามารถตรวจสอบได้ <strong>ไว้วางใจคอมพิวเตอร์เครื่องนี้</strong> กล่องเพื่อหลีกเลี่ยงการป้อนรหัสทุกครั้งที่คุณเข้าสู่ระบบจากอุปกรณ์ที่เชื่อถือได้ของคุณ<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Enable-2FA-(EN)-05.png" width="598" height="373" /><br />
+การปฏิบัติตามขั้นตอนเหล่านี้จะช่วยเพิ่มความปลอดภัยให้กับบัญชีของคุณได้อย่างมาก</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Are my personal details secure with you?</title>
+		<link>https://oneroyal.academy/th/faqs/are-my-personal-details-secure-with-you/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:03:08 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=368</guid>
+
+					<description><![CDATA[OneRoyal takes serious precautionary measures to ensure that your personal details are held in absolute confidence. Your passwords are encrypted and your personal details are stored on secure servers and cannot be accessed by anyone, with the exception of a very small number of authorized members of staff.]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal ใช้มาตรการป้องกันที่เคร่งครัดเพื่อให้แน่ใจว่ารายละเอียดส่วนบุคคลของคุณถูกเก็บเป็นความลับอย่างสมบูรณ์</p>
+<p>รหัสผ่านของคุณถูกเข้ารหัสและข้อมูลส่วนตัวของคุณจะถูกเก็บไว้ในเซิร์ฟเวอร์ที่ปลอดภัยและไม่สามารถเข้าถึงได้โดยบุคคลใดๆ ยกเว้นพนักงานที่ได้รับอนุญาตจำนวนเล็กน้อย</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Can I lose more funds than I deposited?</title>
+		<link>https://oneroyal.academy/th/faqs/can-i-lose-more-funds-than-i-deposited/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 14:02:46 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=366</guid>
+
+					<description><![CDATA[No, here at OneRoyal one only risks the funds deposited into the trading account. If the account goes into negative territory, OneRoyal will zero-out the balance. This action is called Negative Balance Protection and is offered to all OneRoyal retail clients. *The above NBP offering is subject to Terms and Conditions and should never be [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>ไม่ ที่ OneRoyal เราจะเสี่ยงเฉพาะเงินที่ฝากเข้าบัญชีซื้อขายเท่านั้น หากบัญชีติดลบ OneRoyal จะหักเงินคงเหลือเป็นศูนย์</p>
+<p>การกระทำนี้เรียกว่า <strong>การป้องกันสมดุลเชิงลบ</strong> และนำเสนอให้กับลูกค้าปลีก OneRoyal ทุกคน</p>
+<p>*<em>ข้อเสนอ NBP ข้างต้นอยู่ภายใต้ข้อกำหนดและเงื่อนไขและไม่ควรนำไปใช้อย่างผิดวิธี</em><br />
+<em>โปรดดูข้อกำหนดและเงื่อนไขของเราเพื่อดูข้อมูลเพิ่มเติม</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

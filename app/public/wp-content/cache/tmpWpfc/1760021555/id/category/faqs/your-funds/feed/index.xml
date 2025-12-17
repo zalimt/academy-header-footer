@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/id/category/faqs/your-funds/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/id</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>id</language>
+	<sy:updateperiod>
+	per jam	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/id</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://www.oneroyal.academy/id/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Masuk ke Portal Klien Anda - di sebelah kiri layar, klik Dana -&gt; Tarik Dana. Selanjutnya, pilih Dompet yang ingin Anda gunakan untuk melakukan penarikan dana. Semua wallet yang tersedia akan tercantum di menu pilihan. Jika Anda merupakan bagian dari promosi bonus, akun ini juga akan [...]]]></description>
+										<content:encoded><![CDATA[<p>Masuk ke Portal Klien Anda - di sebelah kiri layar, klik <strong>Dana</strong> -&gt; <strong>Menarik Dana.</strong></p>
+<p>Selanjutnya, pilih menu <strong>Dompet</strong> yang ingin Anda gunakan untuk melakukan penarikan. Semua wallet Anda yang tersedia akan terdaftar di menu pilihan.</p>
+<p>Jika Anda adalah bagian dari promosi bonus, ini <strong>akun(-akun)</strong> juga akan dicantumkan di sini dan Anda dapat menarik langsung dari akun trading - harap diperhatikan bahwa promosi bonus biasanya memiliki TC dengan kriteria yang harus Anda penuhi untuk melakukan penarikan.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Klik ikon metode Penarikan yang dipilih, dan klik lanjutkan.</p>
+<p>Tergantung pada metode penarikan Anda, Anda mungkin diminta untuk mengunggah detailnya dan meminta (metode) disetujui terlebih dahulu.</p>
+<p><em>Terakhir, tambahkan jumlah penarikan yang diinginkan dan konfirmasikan.</em></p>
+<p>Anda akan menerima notifikasi email yang mengonfirmasi permintaan penarikan dana.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>Untuk <span style="text-decoration: underline;">menarik dana dari akun trading Anda</span>menggunakan menu induk yang sama <strong>Dana</strong> -&gt; <strong>Transfer Dana</strong></p>
+<p>Pilih akun trading dari menu pilih, dari mana Anda ingin mentransfer dana yang tersedia.</p>
+<p>Pilih akun penerima - baik akun trading lain atau wallet - dan konfirmasikan jumlah yang akan ditransfer.</p>
+<p>Transfer langsung dilakukan.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://www.oneroyal.academy/id/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>Berikut adalah langkah-langkah untuk menemukan detail transfer bank yang relevan di Portal Klien.</p>
+<p>-&gt; <strong>Masuk</strong> ke <strong>Portal Klien</strong><br />
+-&gt; Seperti yang ditunjukkan di bawah ini, klik <strong>Dana</strong> -&gt; <strong>Dana Deposito</strong> -&gt; <strong>Transfer Bank</strong> untuk melihat detail akun yang relevan untuk mengirim deposit melalui transfer bank.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Smart Contract Wallet Guidance</title>
+		<link>https://www.oneroyal.academy/id/faqs/smart-contract-wallet-guidance/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Tue, 10 Jun 2025 06:53:52 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1399</guid>
+
+					<description><![CDATA[Dompet Kontrak Pintar Memahami Kontrak Pintar dan Kompatibilitas Dompet Apa yang dimaksud dengan dompet kontrak pintar? Dompet kontrak pintar adalah jenis dompet kripto yang dibuat menggunakan kontrak terprogram pada blockchain. Dompet ini menawarkan fungsi-fungsi canggih tetapi mungkin tidak kompatibel dengan semua penyedia pembayaran. Bagaimana cara mengetahui apakah alamat dompet saya [...]]]></description>
+										<content:encoded><![CDATA[<h2>Dompet Kontrak Cerdas</h2>
+<p>Memahami Kontrak Pintar dan Kompatibilitas Dompet</p>
+<ol>
+<li>
+<h3><strong>Apa yang dimaksud dengan dompet kontrak pintar?</strong></h3>
+<p>Dompet kontrak pintar adalah jenis dompet kripto yang dibuat menggunakan kontrak terprogram pada blockchain. Dompet ini menawarkan fungsi-fungsi canggih tetapi mungkin tidak kompatibel dengan semua penyedia pembayaran.</li>
+<li>
+<h3><strong>Bagaimana cara mengetahui apakah alamat dompet saya adalah smart contract?</strong></h3>
+<p>Anda bisa menggunakan penjelajah blockchain (seperti Etherscan) untuk memeriksanya. Masukkan alamat dompet Anda dan cari label seperti "Contract". Jika dilabeli sebagai "Kontrak", itu bukan dompet standar.</li>
+<li>
+<h3><strong>Mengapa setoran dompet kontrak pintar saya ditolak?</strong></h3>
+<p>Meskipun OneRoyal menerima setoran dari dompet kontrak pintar, beberapa penyedia pembayaran kripto pihak ketiga tidak mendukung transaksi tersebut. Akibatnya, deposit yang dilakukan melalui dompet kontrak pintar mungkin tertunda, ditolak, atau tidak dikreditkan dengan benar. Untuk alasan ini, kami sarankan untuk menggunakan alamat dompet standar untuk memastikan pemrosesan yang lancar dan tepat waktu.</li>
+<li>
+<h3><strong>Apa yang harus saya lakukan jika saya mengirim dana menggunakan dompet kontrak pintar?</strong></h3>
+<p>Segera hubungi tim dukungan kami. Anda akan diminta untuk memberikan alamat dompet standar (bukan kontrak pintar) yang dapat kami gunakan untuk mengembalikan dana Anda. Harap diperhatikan bahwa pengembalian dana dapat memakan waktu hingga 5 hari kerja.</li>
+<li>
+<h3><strong>Jenis dompet apa yang diterima?</strong></h3>
+<p>Kami merekomendasikan penggunaan:</p>
+<ol>
+<li>Metamask (alamat non-kontrak)</li>
+<li>Dompet Kepercayaan</li>
+<li>Dompet Rantai Binance</li>
+<li>Dompet apa pun yang menggunakan alamat publik biasa dan bukan berbasis kontrak</li>
+</ol>
+</li>
+<li>
+<h3><strong>Bagaimana cara memindahkan dana saya dari dompet kontrak pintar ke dompet biasa?</strong></h3>
+<p>Untuk memastikan kompatibilitas, Anda dapat mentransfer dana Anda dari dompet kontrak pintar ke dompet standar yang tidak berbasis kontrak dan sepenuhnya dikontrol oleh Anda. Cukup kirimkan dana ke alamat dompet biasa (seperti alamat non-kontrak di MetaMask, Trust Wallet, atau Binance Chain Wallet) sebelum memulai setoran ke OneRoyal.</li>
+</ol>
+<h3>Langkah-langkah agar Deposit Berhasil</h3>
+<p><strong>Sebelum Menyetor:</strong></p>
+<ol>
+<li>Periksa alamat dompet Anda di penjelajah blockchain (misalnya, Etherscan.io).</li>
+<li>Konfirmasikan bahwa itu tidak diberi label sebagai "Kontrak."</li>
+<li>Jika ya, siapkan atau gunakan dompet yang kompatibel.</li>
+</ol>
+<p><strong>Cara Melakukan Deposit dengan Sukses:</strong></p>
+<ol>
+<li>Gunakan alamat dompet biasa.</li>
+<li>Periksa kembali apakah jaringan yang dipilih (mis., ERC20, BEP20) sesuai dengan jaringan yang ditampilkan pada instruksi deposit Anda.</li>
+<li>Hindari mengirim dari bursa atau alamat kontrak pintar.</li>
+</ol>
+<p><strong>Jika Deposit Anda Dikirim Menggunakan Kontrak Cerdas:</strong></p>
+<ol>
+<li>Segera hubungi bagian dukungan.</li>
+<li>Berikan ID transaksi Anda (TXID) dan alamat dompet pengembalian dana.</li>
+<li>Tunggu proses pengembalian dana (hingga 5 hari kerja).</li>
+</ol>
+<p>Jika Anda memerlukan bantuan lebih lanjut, silakan hubungi Dukungan Pelanggan di <a href="mailto:support@OneRoyal.com">support@OneRoyal.com</a> atau melalui Obrolan Langsung.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the minimum Deposit?</title>
+		<link>https://www.oneroyal.academy/id/faqs/what-is-the-minimum-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:37:16 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=343</guid>
+
+					<description><![CDATA[Classic Accounts ECN Accounts Minimum Deposit $50 or equivalent $50 or equivalent More information about our Account Types can be found here.]]></description>
+										<content:encoded><![CDATA[<table class="fr-alternate-rows" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3333%; background-color: #000000;"></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong>Akun Klasik</strong></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong dir="ltr">Akun ECN</strong></td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 33.3333%;"><strong>Setoran Minimum<br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 atau yang setara</span><br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 atau yang setara</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p>Informasi lebih lanjut tentang kami <a href="https://www.OneRoyal.com/en/accounts">Jenis Akun</a> dapat ditemukan di sini.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How do you ensure the safety of my funds?</title>
+		<link>https://www.oneroyal.academy/id/faqs/how-do-you-ensure-the-safety-of-my-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:32:41 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=341</guid>
+
+					<description><![CDATA[OneRoyal takes the safety of client funds very seriously. For this reason, all client funds are fully segregated from the company’s own funds and kept in separate bank accounts in major European and International banks. This ensures that client funds cannot be used for any other purpose. Furthermore, clients of Royal Financial Trading (CY) Ltd [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal menjaga keamanan dana klien dengan sangat serius. Karena alasan ini, semua dana klien sepenuhnya dipisahkan dari dana perusahaan dan disimpan di rekening bank terpisah di bank-bank besar Eropa dan Internasional. Hal ini memastikan bahwa dana klien tidak dapat digunakan untuk tujuan lain.</p>
+<p>Selain itu, klien Royal Financial Trading (CY) Ltd dilindungi oleh Dana Kompensasi Investor untuk Nasabah Perusahaan Investasi Siprus (CIF) yang melindungi dana nasabah hingga jumlah tertentu jika terjadi kebangkrutan perusahaan. Untuk informasi lebih lanjut, silakan kunjungi <a href="https://www.cysec.gov.cy/en-GB/investor-protection/tae/information/" target="_blank" rel="noopener">Situs web CySEC</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the status of my Deposit/Withdrawal?</title>
+		<link>https://www.oneroyal.academy/id/faqs/what-is-the-status-of-my-deposit-withdrawal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:31:51 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=339</guid>
+
+					<description><![CDATA[Deposits In most cases, deposits are instantly applied except Bank/Wire. Bank Transfers: 1 &#8211; 5 working days Credit/Debit Cards: Instant e-Wallets: Instant Crypto: Instant (Pending network confirmation) Withdrawals Withdrawals are processed by OneRoyal within the same working day and no longer than 24 working hours after the withdrawal request. Bank Transfer: 1 &#8211; 5 working [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><strong>Deposito</strong></p>
+<p>Dalam kebanyakan kasus, deposito langsung diterapkan kecuali Bank/Wire.</p>
+<ul>
+<li>Transfer Bank: 1 - 5 hari kerja</li>
+<li>Kartu Kredit/Debit: Instan</li>
+<li>Dompet elektronik: Instan</li>
+<li>Kripto: Instan (Menunggu konfirmasi jaringan)</li>
+</ul>
+<p><strong>Penarikan</strong></p>
+<p>Penarikan dana diproses oleh OneRoyal dalam hari kerja yang sama dan tidak lebih dari 24 jam kerja setelah permintaan penarikan dana.</p>
+<ul>
+<li>Transfer Bank: 1 - 5 hari kerja</li>
+<li>Kartu Kredit/Debit: 3 - 5 hari kerja</li>
+<li>Dompet elektronik: Instan (Hingga 1 hari kerja)</li>
+<li>Kripto: Instan (Menunggu konfirmasi jaringan)</li>
+</ul>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Withdrawals?</title>
+		<link>https://www.oneroyal.academy/id/faqs/how-much-do-you-charge-for-withdrawals/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:30:53 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=337</guid>
+
+					<description><![CDATA[We do not charge a fee for any withdrawals. Please note however that any withdrawal via Crypto will be subject to a network fee as per the below: Bitcoin 0.0005 BTC Ethereum 0.0035 ETH Ripple 0.02 XRP USDT ERC20 25 USDTERC20 USDT TRC20 2.5 USDTTRC2]]></description>
+										<content:encoded><![CDATA[<p>Kami tidak membebankan biaya untuk penarikan dana.</p>
+<p>Harap diperhatikan bahwa setiap penarikan melalui Crypto akan dikenakan biaya jaringan seperti di bawah ini:</p>
+<table style="width: 32%; margin-right: calc(68%);">
+<tbody>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Bitcoin</td>
+<td style="width: 60.7246%;">0,0005 BTC</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Ethereum</td>
+<td style="width: 60.7246%;">0,0035 ETH</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Riak</td>
+<td style="width: 60.7246%;">0,02 XRP</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT ERC20</td>
+<td style="width: 60.7246%;">25 USDTERC20</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT TRC20</td>
+<td style="width: 60.7246%;">2.5 USDTTRC2</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Deposits?</title>
+		<link>https://www.oneroyal.academy/id/faqs/how-much-do-you-charge-for-deposits/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:28:56 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=335</guid>
+
+					<description><![CDATA[We do not charge a fee on any deposits. The amount that you have deposited is the amount that will be credited to your trading account. However, you might be charged by your bank, or the payment service provider (i.e. Skrill, Neteller, Visa, MasterCard, etc.). Please note that this is beyond our control. Some payment [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Kami tidak membebankan biaya untuk setiap deposit. Jumlah yang Anda setorkan adalah jumlah yang akan dikreditkan ke akun trading Anda.</p>
+<p>Namun, Anda mungkin akan dikenakan biaya oleh bank Anda, atau penyedia layanan pembayaran (misalnya Skrill, Neteller, Visa, MasterCard, dll.). Harap diperhatikan bahwa hal ini di luar kendali kami.</p>
+<p><em><strong>Beberapa metode pembayaran mungkin tidak tersedia, tergantung pada negara tempat tinggal Anda.</strong></em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to make a Deposit?</title>
+		<link>https://www.oneroyal.academy/id/faqs/how-to-make-a-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:27:37 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=333</guid>
+
+					<description><![CDATA[Depositing into your account is easy. All you have to do is log in to the Client Portal and click on Funds, followed by: Deposit Funds Select Account Choose your preferred payment method Click on Continue Follow the onscreen instructions to complete your deposit, after which you will receive a confirmation email. Please note that [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Membuat deposit ke akun Anda sangat mudah. Anda hanya perlu masuk ke Portal Klien dan klik Dana, lalu klik:</p>
+<ol>
+<li>Dana Deposito</li>
+<li>Pilih Akun</li>
+<li>Pilih metode pembayaran pilihan Anda</li>
+<li>Klik Lanjutkan</li>
+</ol>
+<p>Ikuti petunjuk di layar untuk menyelesaikan deposit Anda, setelah itu Anda akan menerima email konfirmasi.</p>
+<p><em>Harap diperhatikan bahwa kami tidak menerima pembayaran dari pihak ketiga mana pun karena Peraturan Anti Pencucian Uang. Hal yang sama berlaku untuk penarikan dana; kami hanya dapat mengirimkan uang kembali kepada orang yang menyetor.</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

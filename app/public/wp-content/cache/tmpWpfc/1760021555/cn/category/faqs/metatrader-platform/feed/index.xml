@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>MetaTrader Platform &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/category/faqs/metatrader-platform/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Tue, 09 Sep 2025 17:25:24 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>MetaTrader Platform &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Change MT4/5 Investor Password</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/change-mt4-5-investor-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:32:21 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1620</guid>
+
+					<description><![CDATA[In order to change your MT4/5 investor password, please login to your Client Portal and then click on Accounts &#8211;&#62; Accounts Overview, and then click on the MT4/5 account that you wish to change the password for. To the right of the Investor Password section, click on the Change button. Now click on Continue to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>要更改 MT4/5 投资者密码，请登录客户门户，然后点击 <strong>账户</strong> -&gt; <strong>账户概览</strong>然后点击要更改密码的 MT4/5 帐户。</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-01.png" width="759" height="386" /></p>
+<p>右侧 <strong>投资者密码</strong> 部分，点击 <strong>改变</strong> 按钮。<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-02.png" width="815" height="420" /></p>
+<p>现在点击 <strong>继续</strong> 就会收到一封电子邮件，说明如何重置密码。<br />
+<img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-03.png" width="1103" height="194" /></p>
+<p>按照您收到的电子邮件中的步骤完成 MT4/5 投资者密码的更改过程。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Investor-Password-(EN)-04.png" width="1079" height="392" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Change MT4/5 Password</title>
+		<link>https://www.oneroyal.academy/cn/faqs/metatrader-platform/change-mt4-5-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:24:15 +0000</pubdate>
+				<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1618</guid>
+
+					<description><![CDATA[In order to change your MT4/5 password, please login to your Client Portal and then click on Accounts &#8211;&#62; Accounts Overview, and then click on the MT4/5 account that you wish to change the password for. To the right of the Trading Platform Password section, click on the Change button. Now click on Continue to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>要更改 MT4/5 密码，请登录客户门户，然后点击 <strong>账户</strong> -&gt; <strong>账户概览</strong>然后点击要更改密码的 MT4/5 帐户。<br />
+<img loading="lazy" decoding="async" class="aligncenter size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-01.png" width="759" height="386" /></p>
+<p>右侧 <strong>交易平台密码</strong> 部分，点击 <strong>改变</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-02.png" width="814" height="412" /></p>
+<p>现在点击 <strong>继续</strong> 就会收到一封电子邮件，说明如何重置密码。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-03.png" width="1103" height="194" /></p>
+<p>按照您收到的电子邮件中的步骤完成 MT4/5 密码的更改过程。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Change-MT4-5-Password-(EN)-04.png" width="1079" height="392" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing MetaTrader 4 (MT4)</title>
+		<link>https://www.oneroyal.academy/cn/learn-to-trade/introducing-metatrader-4-mt4/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 09:55:46 +0000</pubdate>
+				<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=520</guid>
+
+					<description><![CDATA[MetaTrader 4 (MT4) is the world’s most popular trading platform, trusted by millions o traders for its reliability and advanced features. Here’s why MT4 is the go-to choice: ✅ User-Friendly Interface – Easy to navigate, even for beginners, with customizable charts and layouts. ✅ Powerful Tools – Access 30+ built-in indicators, expert advisors (EAs), and [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>MetaTrader 4（MT4）是全球最受欢迎的交易平台，因其可靠性和先进功能而受到数百万交易者的信赖。以下是 MT4 成为首选的原因：</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>用户友好界面</strong> - 可自定义图表和布局，即使是初学者也能轻松浏览。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>强大的工具</strong> - 访问 30 多个内置指标、专家顾问（EA）和自动交易策略。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>快速执行</strong> - 超低延迟和一键式订单执行，实现无缝交易。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>多设备访问</strong> - 随时随地通过台式机、网络或手机（iOS/Android）进行交易。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>安全稳定</strong> - 久经考验的平台，具有强大的安全性和不间断的性能。</p>
+<p>使用 OneRoyal，您可以获得 MT4 完全集成、有竞争力的点差和专门的支持，从而最大限度地提高您的交易体验。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f517.png" alt="🔗" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Download MT4 Now and start trading like a pro!</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing MetaTrader 5 (MT5)</title>
+		<link>https://www.oneroyal.academy/cn/learn-to-trade/introducing-metatrader-5-mt5/</link>
+		
+		<dc:creator><![CDATA[Motasm Adel]]></dc:creator>
+		<pubdate>Fri, 25 Apr 2025 09:52:51 +0000</pubdate>
+				<category><![CDATA[Learn to Trade]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=517</guid>
+
+					<description><![CDATA[Take your trading to the next level with MetaTrader 5 (MT5), the superior successor to MT4, offering enhanced features for advanced traders. Here’s why MT5 stands out: ✅ More Markets – Trade Forex, stocks, commodities, indices, and even cryptocurrencies on a single platform. ✅ Advanced Technical Analysis – Access 21 timeframes, 80+ indicators, and built-in [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>MetaTrader 5（MT5）是 MT4 的优秀继承者，为高级交易者提供更强大的功能，让您的交易更上一层楼。以下是 MT5 脱颖而出的原因：</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>更多市场</strong> - 在一个平台上交易外汇、股票、商品、指数甚至加密货币。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>高级技术分析</strong> - 访问 21 个时间框架、80 多个指标和内置经济日历。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>更快的执行速度</strong> - 改进订单处理，降低延迟，实现精确交易。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>算法交易</strong> - 使用 MQL5 为自动策略开发和部署智能顾问（EA）。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>市场深度 (DOM)</strong> - 深入了解实时流动性和价格走势。</p>
+<p>使用 OneRoyal 的 MT5 平台，您可以在所有设备上获得超低点差、高流动性和无缝交易。</p>
+<p><img src="https://s.w.org/images/core/emoji/15.0.3/72x72/1f517.png" alt="🔗" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Start Trading on MT5 Today!</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Not Enough Money&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-does-the-not-enough-money-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:55 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=491</guid>
+
+					<description><![CDATA[这种错误意味着您没有足够的资金来支付您试图进行的交易的保证金要求。]]></description>
+										<content:encoded><![CDATA[<p>这种错误意味着您没有足够的资金来支付您试图进行的交易的保证金要求。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Market Closed&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-does-the-market-closed-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:38 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=489</guid>
+
+					<description><![CDATA[该错误表明您正试图在交易时间之外进行交易，这意味着没有有效的价格可供您交易。]]></description>
+										<content:encoded><![CDATA[<p>该错误表明您正试图在交易时间之外进行交易，这意味着没有有效的价格可供您交易。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Old Version&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-does-the-old-version-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:21 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=487</guid>
+
+					<description><![CDATA[如果您的平台不是最新版本，不再与我们的服务器兼容，就会出现此错误。您需要下载最新版本的平台来更新您的平台。]]></description>
+										<content:encoded><![CDATA[<p>如果您的平台不是最新版本，不再与我们的服务器兼容，就会出现此错误。您需要下载最新版本的平台来更新您的平台。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Off Quotes&#8217; error message mean?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-does-the-off-quotes-error-message-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:11:02 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=485</guid>
+
+					<description><![CDATA[如果您在下单、修改或关闭订单时，终端突然失去互联网连接，则会出现此错误。]]></description>
+										<content:encoded><![CDATA[<p>如果您在下单、修改或关闭订单时，终端突然失去互联网连接，则会出现此错误。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What does the &#8216;Trade Context is Busy&#8217; error mean?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-does-the-trade-context-is-busy-error-mean/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:10:44 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=483</guid>
+
+					<description><![CDATA[This error is a problem that arises on your terminal, not on OneRoyal servers. The main reason behind this error is that you&#8217;re trying to send more than one signal simultaneously to our servers. This can be caused by multiple mouse clicks or orders. The platform can only process one order at a time, so [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>该错误是您的终端而非 OneRoyal 服务器出现的问题。出现此错误的主要原因是您试图同时向我们的服务器发送多个信号。这可能是由于多次点击鼠标或下单造成的。</p>
+<p>平台一次只能处理一个订单，因此在终端处理完队列中的所有订单之前，会出现此错误。重启平台也可以解决此错误。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Why is my platform not working?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/why-is-my-platform-not-working/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 15:09:49 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[MetaTrader Platform]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=481</guid>
+
+					<description><![CDATA[The connection green bars in the bottom right-hand corner of the platform are an indication of a successful login. Green bars indicate you&#8217;ve logged in successfully, while red bars indicate you&#8217;re not logged in. Try to rescan the servers by left-clicking on the bottom left corner and clicking on &#8216;Rescan Servers&#8217; so that the system [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>平台右下角的连接绿条表示登录成功。绿条表示登录成功，红条表示未登录。尝试重新扫描服务器，方法是左键单击左下角，然后单击 "重新扫描服务器"，这样系统就能扫描出连接性最强的服务器，供您选择。如果右下角出现 "无效账户 "的错误提示，则可能是用户名或密码输入错误，或选择了错误的服务器类型。</p>
+<p>如需帮助，请点击" "。<strong>在线聊天</strong>点击屏幕右下角的""，即可在周一至周五全天 24 小时随时联系我们的支持代表。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

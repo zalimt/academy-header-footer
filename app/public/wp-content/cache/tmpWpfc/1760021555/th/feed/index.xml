@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/th/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/th</link>
+	<description></description>
+	<lastbuilddate>พฤ. 18 ก.ย. 2568 14:52:29 +0000</lastbuilddate>
+	<language>ไทย</language>
+	<sy:updateperiod>
+	รายชั่วโมง	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>OneRoyal Academy</title>
+	<link>https://oneroyal.academy/th</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://oneroyal.academy/th/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[เพื่อให้คุณสามารถเร่งกระบวนการยืนยันบัญชีของคุณได้ เราขอแนะนำให้คุณเปลี่ยนตัวเลือกการยืนยันเป็น POI และ Selfie โดยเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ และไปที่ โปรไฟล์–&gt;คำขอยืนยัน ดังที่แสดงด้านล่าง เพื่อเปลี่ยนจากการยืนยันแบบคลาสสิกเป็นการยืนยันแบบสมาร์ท เพื่อยืนยัน […]]]></description>
+										<content:encoded><![CDATA[<p>เพื่อให้คุณสามารถเร่งกระบวนการยืนยันบัญชีของคุณได้ เราขอแนะนำให้คุณเปลี่ยนตัวเลือกการยืนยันเป็น POI และ Selfie</p>
+<p>หากต้องการดำเนินการนี้ โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณและไปที่ <strong>ประวัติโดยย่อ</strong>-<strong>คำขอตรวจสอบ</strong> ตามที่แสดงด้านล่างเพื่อสลับจาก <strong>การตรวจสอบแบบคลาสสิก</strong> ถึง <strong>การตรวจสอบอัจฉริยะ</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>เพื่อยืนยันบัญชีของคุณ เพียงอัปโหลดรูปถ่ายบัตรประจำตัวประชาชน ใบขับขี่ หรือหนังสือเดินทาง และอัปโหลดรูปเซลฟี่ (รูปถ่ายของคุณ) เพื่อให้ระบบยืนยันสามารถอนุมัติบัญชีของคุณได้อย่างรวดเร็ว</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Fibonacci Retracement</title>
+		<link>https://oneroyal.academy/th/understanding-indicators/understanding-indicators-fibonacci-retracement/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:05:51 +0000</pubdate>
+				<category><![CDATA[Understanding Indicators]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=669</guid>
+
+					<description><![CDATA[หากตลาดดูคาดเดาไม่ได้ วุ่นวาย Fibonacci retracement ก็เปรียบเสมือนการเปิดไฟในห้องมืด ทันใดนั้น คุณก็เริ่มมองเห็นจุดที่ราคาอาจหยุดนิ่ง เด้งกลับ หรือแม้แต่กลับตัว มันไม่ใช่เวทมนตร์ แต่มันคือคณิตศาสตร์ และมันช่วยให้เทรดเดอร์เข้าใจการเคลื่อนไหวของราคามานานหลายทศวรรษ Fibonacci retracement คืออะไร? หัวใจสำคัญของมัน […]]]></description>
+										<content:encoded><![CDATA[<p>หากตลาดดูคาดเดาไม่ได้ วุ่นวาย แม้แต่การย้อนกลับของฟีโบนัชชีก็เปรียบเสมือนการเปิดไฟในห้องมืด ทันใดนั้น คุณก็เริ่มมองเห็นจุดที่ราคาอาจหยุดนิ่ง เด้งกลับ หรือแม้แต่กลับตัว มันไม่ใช่เวทมนตร์ แต่มันคือคณิตศาสตร์ และมันช่วยให้เทรดเดอร์เข้าใจการเคลื่อนไหวของราคามาหลายทศวรรษแล้ว</p>
+<h3>Fibonacci Retracement คืออะไร?</h3>
+<p>โดยพื้นฐานแล้ว Fibonacci retracement เป็นเครื่องมือที่ใช้วัดว่าตลาดได้ถอยกลับจากการเคลื่อนไหวครั้งล่าสุดมากน้อยเพียงใด คุณสามารถเลือกจุดสูงสุดและจุดต่ำสุดที่สำคัญได้ เครื่องมือจะวาดกราฟระดับสำคัญๆ ซึ่งโดยทั่วไปจะอยู่ระหว่าง 23.6%, 38.2%, 50%, 61.8% และ 78.6% เปอร์เซ็นต์เหล่านี้แสดงถึงโซนแนวรับหรือแนวต้านที่อาจเกิดขึ้น ซึ่งราคาอาจปรับตัวขึ้น<br />
+ลองนึกถึงภาพตลาดที่กำลังพักหายใจก่อนที่จะตัดสินใจว่าจะเดินหน้าต่อหรือจะกลับตัว</p>
+<h3>ทำไมผู้ค้าจึงใช้มัน?</h3>
+<p>ตลาดมักไม่ค่อยเคลื่อนไหวเป็นเส้นตรง พวกมันพุ่งขึ้น ถอยกลับ พุ่งขึ้นอีกครั้ง หรือบางครั้งก็กลับตัวโดยสิ้นเชิง สิ่งสำคัญคือการมองเห็นจุดเปลี่ยนที่อาจเกิดขึ้นเหล่านั้น ซึ่งนั่นคือจุดที่ Fibonacci retracement โดดเด่น<br />
+สมมติว่าคุณเห็นแนวโน้มขาขึ้นที่แข็งแกร่ง แทนที่จะไล่ตามราคา เทรดเดอร์อาจรอให้ราคาย่อตัวลงมาที่ระดับ 38.2% หรือ 61.8% หากราคาทรงตัวและกลับตัว นั่นคือจุดเข้าซื้อที่มีศักยภาพ มีความเสี่ยงที่ชัดเจนและผลตอบแทนที่ดี</p>
+<h3>จับคู่กับการยืนยัน</h3>
+<p>นี่คือสิ่งที่ระดับฟีโบนัชชีเป็นแนวทาง ไม่ใช่คำสอน อย่าใช้แบบแยกเดี่ยวๆ ควรใช้ควบคู่กับการเคลื่อนไหวของราคา เส้นแนวโน้ม แนวรับ/แนวต้าน หรืออินดิเคเตอร์อย่าง RSI เมื่อสัญญาณหลายตัวตรงกัน นั่นแหละคือเวลาที่ความมั่นใจเพิ่มขึ้น</p>
+<h3>ความคิดสุดท้าย</h3>
+<p>Fibonacci retracement ช่วยให้คุณมีโครงสร้างที่มักจะรู้สึกเหมือนสัญญาณรบกวนของตลาด และในการเทรด โครงสร้างจะนำไปสู่การตัดสินใจที่ดีขึ้น ใช้มันอย่างชาญฉลาด ด้วยความอดทนและวินัย แล้วมันจะเป็นส่วนสำคัญในกล่องเครื่องมือการเทรดของคุณ</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Trading the Asian Session: What To Watch Out For</title>
+		<link>https://oneroyal.academy/th/build-your-strategy/trading-the-asian-session-what-to-watch-out-for/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:05:37 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<category><![CDATA[Learn the Markets]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=563</guid>
+
+					<description><![CDATA[เมื่อนาฬิกาเดินพ้นเวลา 23.00 น. GMT และดวงอาทิตย์เริ่มขึ้นเหนือโตเกียว ช่วงเวลาซื้อขายในตลาดเอเชียก็เปิดประตูต้อนรับคลื่นลูกใหม่แห่งกิจกรรมทางการตลาด แม้ว่ามักถูกมองข้ามไปเนื่องจากความผันผวนของราคาหุ้นลอนดอนและนิวยอร์กที่มีราคาสูง แต่ช่วงเวลาซื้อขายในตลาดเอเชียก็มีโอกาสมากมาย แต่ก็ต้องอาศัย […]]]></description>
+										<content:encoded><![CDATA[<p>เมื่อนาฬิกาเดินพ้น 23.00 น. GMT และดวงอาทิตย์เริ่มขึ้นเหนือโตเกียว ช่วงเวลาซื้อขายในตลาดเอเชียก็เปิดประตูต้อนรับคลื่นลูกใหม่แห่งกิจกรรมทางการตลาด แม้ว่าตลาดเอเชียมักจะถูกมองข้ามไป แต่กลับมีความผันผวนสูงในลอนดอนและนิวยอร์ก แต่ช่วงเวลาซื้อขายในตลาดเอเชียก็มีโอกาสมากมาย แต่ก็ต่อเมื่อคุณรู้ว่าควรมองหาอะไร</p>
+<p>มาลองแยกมันออกในทางปฏิบัติกันดีกว่า</p>
+<p>1. คาดหวังความผันผวนที่ลดลงและวางแผนให้เหมาะสม</p>
+<p>สิ่งแรกที่เทรดเดอร์สังเกตเห็นเกี่ยวกับตลาดเอเชียคือตลาดมักจะเงียบกว่าปกติ คุณไม่น่าจะเห็นราคาแกว่งตัวอย่างรุนแรง เว้นแต่จะมีข้อมูลเศรษฐกิจสำคัญๆ ของภูมิภาคออกมา ผู้เล่นหลักๆ ได้แก่ ญี่ปุ่น ออสเตรเลีย จีน และบางครั้งก็รวมถึงเกาหลีใต้และนิวซีแลนด์ด้วย</p>
+<p>แล้วแบบนี้หมายความว่าอย่างไรสำหรับคุณ? ถ้าคุณเป็นเทรดเดอร์ที่ Breakout นี่อาจไม่ใช่สนามเด็กเล่นในอุดมคติของคุณ แต่ถ้าคุณชอบกลยุทธ์แบบ Range-bound หรือ Mean Reversion เซสชั่นนี้อาจเหมาะกับคุณเลย ตลาดมักจะปรับตัวในช่วงเวลานี้ ซึ่งเป็นช่วงเวลาที่เทรดเดอร์ผู้มากประสบการณ์ใช้เป็นประโยชน์</p>
+<p>2. ดูคู่เงิน JPY, AUD และ NZD</p>
+<p>เซสชันนี้ได้รับอิทธิพลอย่างมากจากข่าวท้องถิ่นและข้อมูลเศรษฐกิจ โดยเฉพาะอย่างยิ่งจากญี่ปุ่นและออสเตรเลีย ติดตามปฏิทินเศรษฐกิจอย่างใกล้ชิดสำหรับประกาศต่างๆ เช่น แถลงการณ์ของธนาคารกลางออสเตรเลีย (RBA) หรือตัวเลข GDP ของญี่ปุ่น</p>
+<p>คู่เงิน JPY (เช่น USD/JPY) อาจเคลื่อนไหวอย่างมีนัยสำคัญหากมีการเปลี่ยนแปลงนโยบายจากธนาคารกลางญี่ปุ่น ในขณะที่ AUD และ NZD มักตอบสนองต่อราคาสินค้าโภคภัณฑ์และตัวชี้วัดเศรษฐกิจของจีนเนื่องจากความเชื่อมโยงทางการค้ากับจีน</p>
+<p>3. สภาพคล่องค่อยๆ สร้างขึ้น – โดยเฉพาะในช่วงแรกๆ</p>
+<p>สภาพคล่องในช่วงต้นของการซื้อขายในตลาดเอเชีย โดยเฉพาะช่วงเปิดตลาดซิดนีย์ มักจะเบาบาง สเปรดอาจกว้างขึ้น และการเคลื่อนไหวของราคาอาจดูไม่แน่นอน อย่างไรก็ตาม เมื่อตลาดโตเกียวเปิดทำการ และเทรดเดอร์ในญี่ปุ่นเริ่มดำเนินการซื้อขาย การซื้อขายก็จะเข้าสู่จังหวะที่เหมาะสม</p>
+<p>หากคุณกำลังเก็งกำไรระยะสั้นหรือกำลังใช้กลยุทธ์ระยะสั้น ควรระมัดระวังการรีบเข้าเทรดเร็วเกินไป รอให้สภาพคล่องในโตเกียวฟื้นตัวก่อนจึงค่อยทำการซื้อขาย</p>
+<p>4. มองหาความต่อเนื่องหรือความหมดสิ้นของการเคลื่อนไหวก่อนหน้า</p>
+<p>บางครั้งช่วงเวลาการซื้อขายในตลาดเอเชียอาจเป็นช่วงเวลาแห่งความสงบหลัง (หรือก่อน) พายุ หากช่วงเวลาการซื้อขายในตลาดสหรัฐฯ สิ้นสุดลงด้วยโมเมนตัมที่แข็งแกร่ง ช่วงเวลาการซื้อขายในตลาดเอเชียอาจยังคงมีแนวโน้มเช่นนั้นต่อไป หรืออาจส่งสัญญาณถึงความอ่อนล้าและการกลับตัว</p>
+<p>ใช้เวลานี้เพื่อประเมินแนวโน้มโดยรวม มองหาจุดรวมตัว จุดพักตัว หรือการทะลุแนวรับที่ล้มเหลว เบาะแสเหล่านี้สามารถเตรียมคุณให้พร้อมสำหรับการซื้อขายในช่วงตลาดลอนดอนที่มีความผันผวนสูงได้</p>
+<p>5. อย่าเทรดมากเกินไป – ปล่อยให้ตลาดเข้าหาคุณเอง</p>
+<p>บางทีกับดักที่ใหญ่ที่สุดในช่วงตลาดเอเชียก็คือการเทรดแบบเบื่อหน่าย เมื่อราคาเคลื่อนไหวช้า เทรดเดอร์หลายคนพยายามฝืนเทรดแบบที่ไม่มีอะไรเกิดขึ้น นี่เป็นวิธีที่รวดเร็วในการคืนกำไรที่หามาอย่างยากลำบากกลับสู่ตลาด</p>
+<p>อดทนไว้ ถ้าการตั้งค่าไม่เรียบร้อย ก็ปล่อยมันไป วินัยคือสิ่งที่แยกเทรดเดอร์ที่อายุยืนยาวออกจากเทรดเดอร์ที่หมดไฟเร็ว</p>
+<p>ความคิดสุดท้าย</p>
+<p>การเทรดในช่วงตลาดเอเชียไม่ได้ขึ้นอยู่กับอะดรีนาลีน แต่ขึ้นอยู่กับความแม่นยำ ความอดทน และการเข้าใจว่าช่วงเวลานั้นแตกต่างจากช่วงเวลาอื่นๆ อย่างไร การเชี่ยวชาญช่วงเวลานี้ไม่เพียงแต่เปิดโอกาสใหม่ๆ เท่านั้น แต่ยังช่วยพัฒนาวินัยการเทรดโดยรวมของคุณอีกด้วย</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Build your Strategy- Building a Traders Journal</title>
+		<link>https://oneroyal.academy/th/build-your-strategy/build-your-strategy-building-a-traders-journal/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:05:06 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=848</guid>
+
+					<description><![CDATA[หากมีนิสัยหนึ่งที่แยกเทรดเดอร์ที่มีวินัยออกจากคนอื่นๆ ก็คือการบันทึกประจำวัน ถึงแม้ว่าการบันทึกประจำวันจะเรียบง่าย แต่เทรดเดอร์ส่วนใหญ่กลับละเลยมันไปโดยสิ้นเชิง หรือใช้มันไปในทางที่ไม่สร้างคุณค่าใดๆ สมุดบันทึกของเทรดเดอร์ที่ดีนั้นมากกว่าสมุดบันทึกที่เต็มไปด้วยตัวเลข แต่มันเป็นเหมือนพิมพ์เขียวส่วนบุคคลสำหรับความก้าวหน้า ทำไม […]]]></description>
+										<content:encoded><![CDATA[<p>หากมีนิสัยอย่างหนึ่งที่ทำให้เทรดเดอร์ที่มีวินัยแตกต่างจากคนอื่นๆ ก็คือการเขียนบันทึก อย่างไรก็ตาม แม้ว่าจะเขียนได้ง่าย แต่เทรดเดอร์ส่วนใหญ่กลับละเลยการเขียนบันทึกนี้ไป หรือไม่ก็เขียนในลักษณะที่ไม่ก่อให้เกิดคุณค่าใดๆ สมุดบันทึกของเทรดเดอร์ที่ดีนั้นมากกว่าสมุดบันทึกที่เต็มไปด้วยตัวเลข แต่เป็นแผนผังส่วนบุคคลสำหรับความก้าวหน้า</p>
+<h3>ทำไมต้องเป็นวารสาร?</h3>
+<p>การซื้อขายเป็นส่วนหนึ่งของกลยุทธ์และส่วนหนึ่งของจิตวิทยา การบันทึกช่วยให้คุณติดตามทั้งสองสิ่งนี้ได้ บันทึกจะแสดงให้คุณเห็นว่าอะไรได้ผล อะไรไม่ได้ผล และที่สำคัญที่สุดคือทำไม รูปแบบต่างๆ เริ่มปรากฏขึ้น ไม่ใช่แค่ในตลาดเท่านั้น แต่ยังรวมถึงในการตัดสินใจของคุณด้วย และข้อมูลเชิงลึกเหล่านี้อาจมีค่ามากกว่าการซื้อขายเพียงครั้งเดียว</p>
+<h3>สิ่งที่ต้องรวมไว้</h3>
+<p>วารสารที่ดีไม่ได้เน้นปริมาณมาก แต่เน้นความเกี่ยวข้อง นี่คือโครงสร้างง่ายๆ ที่ใช้งานได้:</p>
+<p><strong>• วันที่และเวลา</strong>:ช่วยระบุสภาวะตลาด (ลอนดอนเปิดหรือนิวยอร์กปิด?)</p>
+<p><strong>• ตราสารที่ซื้อขาย:</strong> ระบุ EUR/USD, NASDAQ, Bitcoin ฯลฯ อย่างชัดเจน</p>
+<p><strong>• การตั้งค่าการค้า:</strong> เหตุผลของคุณคืออะไร? เป็นการทะลุแนวรับ การดำเนินแนวโน้ม หรือจุดกลับตัว?</p>
+<p><strong>• จุดเข้าและออก:</strong> รวมระดับราคาและภาพหน้าจอหากเป็นไปได้</p>
+<p><strong>• ขนาดตำแหน่งและความเสี่ยง:</strong> คุณเสี่ยงไปเท่าไร? เป้าหมายของคุณคืออะไร?</p>
+<p><strong>• ผลลัพธ์ (P/L):</strong> บันทึกผลลัพธ์ แต่ไม่ต้องหมกมุ่นกับมัน</p>
+<p><strong>• อารมณ์/ความคิด:</strong> คุณเคยวิตกกังวล มั่นใจ หรือลังเลใจหรือไม่? นี่คือสิ่งที่คุณจะพบกับทองคำแท้</p>
+<h3>รูปแบบที่ดีที่สุด: ดิจิทัล หรือ แมนนวล?</h3>
+<p>ทั้งสองอย่างล้วนมีประโยชน์ การเขียนบันทึกด้วยมือ (ด้วยปากกาและกระดาษ) ช่วยให้จำข้อมูลได้ดีขึ้น เครื่องมือดิจิทัล (เช่น Excel, Notion หรือแอปเช่น Edgework หรือ Trader Vue) นำเสนอการจัดเรียง การกรองข้อมูล และการวิเคราะห์ ทางเลือกที่ดีที่สุดคือทางเลือกที่คุณจะใช้เป็นประจำ</p>
+<h3>รีวิวรายสัปดาห์</h3>
+<p>การบันทึกในสมุดรายวันไม่ได้มีไว้สำหรับเขียนเพียงอย่างเดียว แต่มีไว้สำหรับการทบทวนด้วย สัปดาห์ละครั้ง ให้ทบทวนการซื้อขายของคุณ มองหาข้อผิดพลาดที่เกิดขึ้นซ้ำๆ การซื้อขายมากเกินไป ความลังเลใจ หรือการตั้งค่าที่ถูกละเลย ถามตัวเองว่า &quot;สัปดาห์หน้าฉันจะปรับปรุงอะไรได้บ้าง&quot;</p>
+<h3>คำสุดท้าย</h3>
+<p>การซื้อขายไม่ได้เกี่ยวกับแผนภูมิเพียงอย่างเดียว แต่เกี่ยวกับการรับรู้ตนเองด้วย การบันทึกการซื้อขายที่ดีจะทำให้การซื้อขายแต่ละครั้งกลายเป็นบทเรียน และเมื่อเวลาผ่านไป บทเรียนเหล่านั้นก็จะเพิ่มขึ้นเรื่อยๆ ลองนึกถึงสมุดบันทึกการซื้อขายส่วนตัวของคุณทีละรายการ</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://oneroyal.academy/th/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[หากต้องการรีเซ็ตรหัสผ่านพอร์ทัลลูกค้า ให้ไปที่หน้าเข้าสู่ระบบ แล้วคลิก &quot;ลืมรหัสผ่าน&quot; กรอกที่อยู่อีเมลของคุณ แล้วคลิก &quot;ดำเนินการต่อ&quot; คุณจะได้รับอีเมลพร้อมรหัส PIN เพื่อรีเซ็ตรหัสผ่าน กรอกรหัส PIN แล้วคลิก &quot;ดำเนินการต่อ&quot; จากนั้นกรอกรหัสผ่านใหม่ของคุณสองครั้ง แล้วคลิก &quot;ดำเนินการต่อ&quot; เพื่อ […]]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการรีเซ็ตรหัสผ่านพอร์ทัลไคลเอนต์ของคุณ ให้ไปที่ <strong>หน้าเข้าสู่ระบบ</strong> และคลิกที่ <strong>ลืมรหัสผ่าน</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>ป้อนของคุณ <strong>ที่อยู่อีเมล</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>คุณจะได้รับอีเมลพร้อมหมายเลข PIN เพื่อรีเซ็ตรหัสผ่านของคุณ <strong>กรอกรหัส PIN</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>ตอนนี้ <strong>กรอกรหัสผ่านใหม่ของคุณสองครั้ง</strong> และคลิกที่ <strong>ดำเนินการต่อ</strong> เพื่อให้กระบวนการเสร็จสมบูรณ์<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>โปรดตรวจสอบโฟลเดอร์สแปมหรือขยะเพื่อให้แน่ใจว่าอีเมลถูกส่งไปที่นั่นโดยไม่ได้ตั้งใจ</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://oneroyal.academy/th/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[หากต้องการเปิดบัญชีจริงใหม่ โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ และไปที่ บัญชี –&gt; เปิดบัญชีจริง เลือกว่าคุณต้องการสร้างบัญชี MT4 หรือ MT5 ทำตามคำแนะนำบนหน้าจอเพื่อเลือกประเภทบัญชี เลเวอเรจ และสกุลเงินที่ต้องการ จากนั้นคลิก ดำเนินการต่อ เพื่อสร้างบัญชีทดลองของคุณ]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการเปิดบัญชีใหม่ กรุณาเข้าสู่ระบบ <strong>พอร์ทัลลูกค้า</strong> และไปที่ <strong>บัญชี</strong>-<strong>เปิดบัญชีจริง</strong>.</p>
+<p>เลือกหากคุณต้องการสร้าง <strong>MT4</strong> หรือ <strong>MT5</strong> บัญชี.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>ปฏิบัติตามคำแนะนำบนหน้าจอเพื่อเลือกสิ่งที่คุณต้องการ <strong>ประเภทบัญชี</strong>, <strong>เลเวอเรจ</strong> และ <strong>สกุลเงิน</strong> จากนั้นคลิกที่ <strong>ดำเนินการต่อ</strong> เพื่อสร้างบัญชีสาธิตของคุณ<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://oneroyal.academy/th/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[หากต้องการเปิดบัญชีทดลองใหม่ โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ แล้วไปที่ บัญชี –&gt; เปิดบัญชีทดลอง เลือกว่าคุณต้องการสร้างบัญชี MT4 หรือ MT5 ทำตามคำแนะนำบนหน้าจอเพื่อเลือกประเภทบัญชี เลเวอเรจ สกุลเงิน และยอดคงเหลือเริ่มต้นที่ต้องการ จากนั้นคลิก ดำเนินการต่อ เพื่อสร้างบัญชีทดลองของคุณ]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการเปิดบัญชี Demo ใหม่ โปรดเข้าสู่ระบบ <strong>พอร์ทัลลูกค้า </strong>และไปที่ <strong>บัญชี</strong>-<strong>เปิดบัญชีสาธิต</strong>.</p>
+<p>เลือกหากคุณต้องการสร้าง <strong>MT4</strong> หรือ <strong>MT5</strong> บัญชี.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>ปฏิบัติตามคำแนะนำบนหน้าจอเพื่อเลือกสิ่งที่คุณต้องการ <strong>ประเภทบัญชี</strong>, <strong>เลเวอเรจ</strong>, <strong>สกุลเงิน</strong> และ <strong>ยอดคงเหลือเริ่มต้น</strong> จากนั้นคลิกที่ <strong>ดำเนินการต่อ</strong> เพื่อสร้างบัญชีสาธิตของคุณ<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://oneroyal.academy/th/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[หากต้องการขอเปลี่ยนแปลงเลเวอเรจบัญชีของคุณ เพียงเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ แล้วไปที่ &quot;บัญชีและกระเป๋าเงิน&quot; จากนั้นคลิกบัญชีที่คุณต้องการอัปเดตตามที่แสดงด้านล่าง จากนั้นคลิกปุ่ม &quot;ขอเลเวอเรจใหม่&quot; จากนั้นเลือกเลเวอเรจที่ต้องการ แล้วคลิก &quot;ส่ง&quot; คำขอของคุณจะถูกดำเนินการ […]]]></description>
+										<content:encoded><![CDATA[<p>หากต้องการขอเปลี่ยนแปลงเลเวอเรจบัญชีของคุณ เพียงเข้าสู่ระบบ <strong>พอร์ทัลลูกค้า</strong> และนำทางไปที่ <strong>บัญชีและกระเป๋าสตางค์</strong>จากนั้นคลิกเลือกบัญชีที่คุณต้องการอัปเดต ดังรูปด้านล่าง<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>ตอนนี้คลิกที่ <strong>ขอเลเวอเรจใหม่</strong> ปุ่ม.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>แล้ว <strong>เลือกเลเวอเรจที่คุณต้องการ</strong> และคลิกที่ <strong>ส่ง</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>คำขอของคุณจะได้รับการพิจารณาโดยทีมงานของเรา และเมื่อดำเนินการเสร็จสิ้นแล้ว คุณจะได้รับอีเมลยืนยัน</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://oneroyal.academy/th/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[หากต้องการสมัครบัญชีอิสลาม/บัญชีปลอดสวอป โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณ แล้วคลิกที่ บัญชี –&gt; บัญชีและกระเป๋าเงิน แล้วคลิกบัญชีที่คุณต้องการสมัครเพื่อปลอดสวอป สำหรับเงื่อนไขและคุณสมบัติของบัญชีปลอดสวอป โปรดคลิกที่นี่ ทางด้านขวาของบัญชีปลอดสวอป (บัญชีอิสลาม) […]]]></description>
+										<content:encoded><![CDATA[<p>เพื่อที่จะสมัคร <strong>บัญชีอิสลาม/ไม่มีสวอป</strong>โปรดเข้าสู่ระบบพอร์ทัลลูกค้าของคุณแล้วคลิกที่ <strong>บัญชี</strong> - <strong>บัญชีและกระเป๋าสตางค์</strong>จากนั้นคลิกที่บัญชีที่คุณต้องการสมัครเพื่อปลอดสวอป</p>
+<p>สำหรับ <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">แลกเปลี่ยนฟรี <strong>เงื่อนไขและคุณสมบัติ</strong>กรุณาคลิกที่นี่</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>ทางด้านขวาของ <strong>สวอปฟรี (บัญชีอิสลาม)</strong> ส่วนให้คลิกที่ปุ่ม <strong>นำมาใช้</strong> ปุ่ม.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>อ่านข้อกำหนดและเงื่อนไขที่เกี่ยวข้องกับการสมัครของคุณแล้วคลิก <strong>ดำเนินการต่อ</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>คุณจะได้รับอีเมลยืนยันเมื่อใบสมัครของคุณได้รับการอนุมัติ</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://oneroyal.academy/th/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>พุธ, 30 ก.ค. 2568 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[เข้าสู่ระบบพอร์ทัลลูกค้าของคุณ – ทางด้านซ้ายของหน้าจอ คลิกที่ &quot;กองทุน&quot; –&gt; &quot;ถอนเงิน&quot; จากนั้นเลือกกระเป๋าเงินที่คุณต้องการถอนเงิน กระเป๋าเงินทั้งหมดของคุณจะปรากฏอยู่ในเมนู &quot;เลือก&quot; หากคุณเข้าร่วมโปรโมชั่นโบนัส บัญชีเหล่านี้จะถูกเพิ่ม […]]]></description>
+										<content:encoded><![CDATA[<p>เข้าสู่ระบบพอร์ทัลลูกค้าของคุณ – ทางด้านซ้ายของหน้าจอ คลิกที่ <strong>กองทุน</strong> - <strong>ถอนเงิน</strong></p>
+<p>ต่อไปให้เลือก <strong>กระเป๋าสตางค์</strong> คุณต้องการถอนเงิน กระเป๋าสตางค์ทั้งหมดของคุณจะปรากฏอยู่ในเมนูเลือก</p>
+<p>หากคุณเป็นส่วนหนึ่งของโปรโมชั่นโบนัสนี้ <strong>บัญชี</strong> จะแสดงไว้ที่นี่ด้วย และคุณสามารถถอนเงินออกจากบัญชีซื้อขายได้โดยตรง โปรดทราบว่าโปรโมชั่นโบนัสมักจะมีข้อกำหนดและเงื่อนไขที่คุณต้องปฏิบัติตามเพื่อทำการถอนเงิน</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>คลิกไอคอนของวิธีการถอนเงินที่เลือก และคลิกดำเนินการต่อ</p>
+<p>คุณอาจจำเป็นต้องอัปโหลดรายละเอียดและได้รับการอนุมัติ (วิธีการดังกล่าว) ก่อน ขึ้นอยู่กับวิธีการถอนของคุณ</p>
+<p><em>สุดท้ายให้เพิ่มจำนวนเงินที่ต้องการถอนและยืนยัน</em></p>
+<p>คุณจะได้รับอีเมลแจ้งเตือนยืนยันคำขอถอน</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>ถึง <span style="text-decoration: underline;">ถอนออกจากบัญชีซื้อขายของคุณ</span>, ใช้เมนูหลักเดียวกัน <strong>กองทุน</strong> - <strong>การโอนเงิน</strong></p>
+<p>เลือกบัญชีการซื้อขายจากเมนูเลือกที่คุณต้องการโอนเงินที่มีอยู่</p>
+<p>เลือกบัญชีผู้รับ – ไม่ว่าจะเป็นบัญชีซื้อขายอื่นหรือกระเป๋าเงิน – และยืนยันจำนวนเงินที่จะโอน</p>
+<p>การโอนจะเกิดขึ้นทันที</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

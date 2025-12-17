@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Webinars &#8211; OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/en/category/webinars/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/en</link>
+	<description></description>
+	<lastBuildDate>Tue, 30 Sep 2025 12:47:48 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Webinars &#8211; OneRoyal Academy</title>
+	<link>https://oneroyal.academy/en</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>What Actually Are Tariffs and Why it Scares the Market</title>
+		<link>https://oneroyal.academy/en/webinars/what-actually-are-tariffs-and-why-it-scares-the-market/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubDate>Wed, 30 Apr 2025 12:10:30 +0000</pubDate>
+				<category><![CDATA[Webinars]]></category>
+		<guid isPermaLink="false">https://oneroyal.academy/?p=1872</guid>
+
+					<description><![CDATA[This webinar talks about what tariffs are and why it&#8217;s scaring the market so much, why it&#8217;s dictating everything about what&#8217;s going on in the market at the moment.]]></description>
+										<content:encoded><![CDATA[<p>This webinar talks about what tariffs are and why it&#8217;s scaring the market so much, why it&#8217;s dictating everything about what&#8217;s going on in the market at the moment.</p>
+<p><iframe title="Webinar: What Actually Are Tariffs and Why it Scares the Market" width="800" height="450" src="https://www.youtube.com/embed/Znff4XPie4o?list=PLPe14aJX55UvhFcJijLYmze55P_mQJWS5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

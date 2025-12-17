@@ -1,0 +1,310 @@
+# Translation of Plugins - IP2Location Redirection - Stable (latest release) in Chinese (China)
+# This file is distributed under the same license as the Plugins - IP2Location Redirection - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-02-15 04:39:46+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_CN\n"
+"Project-Id-Version: Plugins - IP2Location Redirection - Stable (latest release)\n"
+
+#: ip2location-redirection.php:2158
+msgid "Skip & Deactivate"
+msgstr "跳过并停用"
+
+#: ip2location-redirection.php:2155
+msgid "Submit & Deactivate"
+msgstr "提交并停用"
+
+#: ip2location-redirection.php:2128
+msgid "Would you mind sharing with us the reason to deactivate the plugin?"
+msgstr "您愿意与我们分享您停用此插件的原因吗？"
+
+#: ip2location-redirection.php:2115
+msgid "Enjoyed %1$s? Please leave us a %2$s rating. A huge thanks in advance!"
+msgstr "享受 %1$s 吗？请为我们留下 %2$s 评分。先在此表示十分的谢意！"
+
+#: ip2location-redirection.php:1734
+msgid "Redirection disabled."
+msgstr "重定向已禁用。"
+
+#: ip2location-redirection.php:1633
+msgid "Enable Debugging Log"
+msgstr "启用调试日志"
+
+#: ip2location-redirection.php:1594
+msgid "API Key"
+msgstr "API密钥"
+
+#: ip2location-redirection.php:1559
+msgid "Update Database"
+msgstr "更新数据库"
+
+#: ip2location-redirection.php:1547
+msgid "Database Date"
+msgstr "数据库日期"
+
+#: ip2location-redirection.php:1539
+msgid "Database Path"
+msgstr "数据库路径"
+
+#: ip2location-redirection.php:1534
+msgid "Database file not found."
+msgstr "未找到数据库文件。"
+
+#: ip2location-redirection.php:1531
+msgid "Database File"
+msgstr "数据库文件"
+
+#: ip2location-redirection.php:1521
+msgid "Download IPv4 database only"
+msgstr "只下载IPv4数据库"
+
+#: ip2location-redirection.php:84 ip2location-redirection.php:1461
+msgid "Settings"
+msgstr "设置"
+
+#: ip2location-redirection.php:1407 ip2location-redirection.php:1420
+msgid "Invalid IP2Location API key."
+msgstr "无效的IP2Location API 密钥。"
+
+#: ip2location-redirection.php:1398
+msgid "Error when accessing IP2Location web service gateway."
+msgstr "访问 IP2Location Web 服务网关时出错。"
+
+#: ip2location-redirection.php:1329
+msgid "Lookup"
+msgstr "查找"
+
+#: ip2location-redirection.php:1323
+msgid "Enter a valid IP address to lookup for country information."
+msgstr "输入一个有效的IP 地址以查找国家信息。"
+
+#: ip2location-redirection.php:1320
+msgid "IP Address"
+msgstr "IP地址"
+
+#: ip2location-redirection.php:83 ip2location-redirection.php:1313
+msgid "IP Lookup"
+msgstr "IP 查找"
+
+#: ip2location-redirection.php:1286
+msgid "Please enter a valid IP address."
+msgstr "请输入有效的IP地址。"
+
+#: ip2location-redirection.php:1285 ip2location-redirection.php:1296
+#: ip2location-redirection.php:1397 ip2location-redirection.php:1406
+#: ip2location-redirection.php:1419
+msgid "ERROR"
+msgstr "错误"
+
+#: ip2location-redirection.php:1195 ip2location-redirection.php:1261
+msgid "Finish"
+msgstr "完成"
+
+#: ip2location-redirection.php:1127 ip2location-redirection.php:1160
+#: ip2location-redirection.php:1230
+msgid "Previous"
+msgstr "上一步"
+
+#: ip2location-redirection.php:1088 ip2location-redirection.php:1128
+#: ip2location-redirection.php:1161 ip2location-redirection.php:1231
+msgid "Next"
+msgstr "下一步"
+
+#: ip2location-redirection.php:1118
+msgid "Enter IP2Location LITE download token"
+msgstr "请输入 IP2Location LITE 下载令牌"
+
+#: ip2location-redirection.php:1110 ip2location-redirection.php:1149
+#: ip2location-redirection.php:1182
+msgid "Step 3"
+msgstr "步骤 3"
+
+#: ip2location-redirection.php:1106 ip2location-redirection.php:1145
+#: ip2location-redirection.php:1178 ip2location-redirection.php:1213
+#: ip2location-redirection.php:1248
+msgid "Step 2"
+msgstr "步骤 2"
+
+#: ip2location-redirection.php:1102 ip2location-redirection.php:1141
+#: ip2location-redirection.php:1174 ip2location-redirection.php:1209
+#: ip2location-redirection.php:1244
+msgid "Step 1"
+msgstr "步骤 1"
+
+#: ip2location-redirection.php:925 ip2location-redirection.php:1690
+msgid "Save Changes"
+msgstr "保存修改"
+
+#: ip2location-redirection.php:877
+msgid "Status"
+msgstr "状态"
+
+#: ip2location-redirection.php:876
+msgid "Destination"
+msgstr "目的地"
+
+#: ip2location-redirection.php:875
+msgid "From"
+msgstr "由"
+
+#: ip2location-redirection.php:874
+msgid "Location"
+msgstr "地点"
+
+#: ip2location-redirection.php:857
+msgid "Enable Redirection"
+msgstr "启用重定向"
+
+#: ip2location-redirection.php:82 ip2location-redirection.php:846
+msgid "Rules"
+msgstr "规则"
+
+#: ip2location-redirection.php:839 ip2location-redirection.php:1452
+msgid "Changes saved."
+msgstr "修改已保存。"
+
+#: ip2location-redirection.php:735 ip2location-redirection.php:746
+msgid "%1$s is not a valid URL."
+msgstr "%1$s 不是有效 URL。"
+
+#: ip2location-redirection.php:585 ip2location-redirection.php:2148
+msgid "Other concerns"
+msgstr "其他原因"
+
+#: ip2location-redirection.php:584 ip2location-redirection.php:2143
+msgid "The plugin doesn't meet my requirements"
+msgstr "此插件没有达到我的要求"
+
+#: ip2location-redirection.php:583 ip2location-redirection.php:2138
+msgid "I couldn't get the plugin to work"
+msgstr "我无法让插件工作"
+
+#: ip2location-redirection.php:582 ip2location-redirection.php:2133
+msgid "I no longer need the plugin"
+msgstr "我不再需要这个插件了"
+
+#: ip2location-redirection.php:451
+msgid "Invalid download token."
+msgstr "无效下载令牌。"
+
+#. Author URI of the plugin
+#: ip2location-redirection.php
+msgid "https://www.ip2location.com"
+msgstr "https://www.ip2location.com"
+
+#. Author of the plugin
+#: ip2location-redirection.php
+msgid "IP2Location"
+msgstr "IP2Location"
+
+#. Plugin URI of the plugin
+#: ip2location-redirection.php
+msgid "https://ip2location.com/resources/wordpress-ip2location-redirection"
+msgstr "https://ip2location.com/resources/wordpress-ip2location-redirection"
+
+#. Plugin Name of the plugin
+#: ip2location-redirection.php ip2location-redirection.php:2116
+msgid "IP2Location Redirection"
+msgstr "IP2Location Redirection"
+
+#: ip2location-redirection.php:1501
+msgid "Enter your IP2Location download token."
+msgstr "请输入您的 IP2Location 下载令牌。"
+
+#: ip2location-redirection.php:1496
+msgid "Download Token"
+msgstr "下载令牌"
+
+#: ip2location-redirection.php:1484
+msgid "API Web Service"
+msgstr "API 网络服务"
+
+#: ip2location-redirection.php:1483
+msgid "Local BIN Database"
+msgstr "本地 BIN 数据库"
+
+#: ip2location-redirection.php:1479
+msgid "Lookup Mode"
+msgstr "查找模式"
+
+#: ip2location-redirection.php:1297
+msgid "Unable to lookup IP address %1$s."
+msgstr "无法查找IP地址 %1$s。"
+
+#: ip2location-redirection.php:1304
+msgid "IP address %1$s belongs to %2$s."
+msgstr "IP地址 %1$s 属于 %2$s。"
+
+#: ip2location-redirection.php:1635
+msgid "Debug log will store under %1s."
+msgstr "调试日志将存储在 %1s。"
+
+#: ip2location-redirection.php:1614
+msgid "Available Credit"
+msgstr "可用余额"
+
+#: ip2location-redirection.php:1047 ip2location-redirection.php:1052
+msgid "Get Started"
+msgstr "快速入门"
+
+#: ip2location-redirection.php:894
+msgid "Please enter IP address or CIDR notation."
+msgstr "请输入IP 地址或CIDR 符号。"
+
+#: ip2location-redirection.php:889
+msgid "Exclude the below IP addresses from redirection:"
+msgstr "从重定向中排除以下 IP 地址："
+
+#: ip2location-redirection.php:689 ip2location-redirection.php:700
+msgid "%1$s is not a domain name."
+msgstr "%1$s 不是一个域名。"
+
+#: ip2location-redirection.php:370
+msgid "There is problem when decompress the database."
+msgstr "在解压缩数据库时出现了问题。"
+
+#: ip2location-redirection.php:355
+msgid "Downloaded database is corrupted. Please try again later."
+msgstr "下载好的数据库已损坏。请稍后再试。"
+
+#: ip2location-redirection.php:1513
+msgid "A larger database will be downloaded. Disable this option if your system has limited resources."
+msgstr "一个更大的数据库会被下载。如果您的系统没有充足的资源，请禁用此选项。"
+
+#: ip2location-redirection.php:910
+msgid "Ignore query strings and parameters when matching page."
+msgstr "在匹配页面时忽略查询字符串和参数。"
+
+#: ip2location-redirection.php:902
+msgid "Skip redirection if %1$s found in URL. For example,"
+msgstr "如果在链接里发现 %1$s 则跳过重定向。例如，"
+
+#: ip2location-redirection.php:312
+msgid "You do not have permission to download this database."
+msgstr "您没有足够的权限下载这个数据库。"
+
+#. Description of the plugin
+#: ip2location-redirection.php
+msgid "Redirect visitors by their country."
+msgstr "按国家/地区重定向访客。"
+
+#: ip2location-redirection.php:918
+msgid "Do not redirect bots and crawlers."
+msgstr "不要重定向机器人和爬虫。"
+
+#: ip2location-redirection.php:1045
+msgid "IP2Location requires %1$s PHP extension enabled. Please enable this extension in your %2$s."
+msgstr "IP2Location 需要启用 %1$s PHP 扩展。请在您的 %2$s 启用这个扩展。"
+
+#: ip2location-redirection.php:342
+msgid "No permission to write into file system."
+msgstr "没有写入文件系统的权限。"
+
+#: ip2location-redirection.php:332
+msgid "Connection timed out while downloading database."
+msgstr "下载数据库时连接超时。"

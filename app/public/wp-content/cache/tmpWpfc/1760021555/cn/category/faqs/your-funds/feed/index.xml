@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/category/faqs/your-funds/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://www.oneroyal.academy/cn/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[登录客户门户 - 在屏幕左侧，点击资金 -&gt; 提取资金。然后，选择您要取款的钱包。您所有可用的钱包都会列在选择菜单中。如果您参加了奖金促销活动，该账户也将 [...] 显示。]]></description>
+										<content:encoded><![CDATA[<p>登录客户门户网站 - 点击屏幕左侧的 <strong>资金</strong> -&gt; <strong>提取资金。</strong></p>
+<p>下一步，选择 <strong>钱包</strong> 您想提款的钱包。您所有可用的钱包都会列在选择菜单中。</p>
+<p>如果您参加了奖金促销活动，这 <strong>账户</strong> 您可以直接从交易账户中取款--请注意，奖金促销活动通常都有 TC，您必须符合标准才能取款。</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>点击所选提款方式的图标，然后点击继续。</p>
+<p>根据您的提款方式，您可能需要先上传详细资料并获得批准。</p>
+<p><em>最后，添加所需的提款金额并确认。</em></p>
+<p>您将收到确认提款申请的电子邮件通知。</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>至 <span style="text-decoration: underline;">从您的交易账户中提款</span>，使用相同的父菜单 <strong>资金</strong> -&gt; <strong>资金转账</strong></p>
+<p>从选择菜单中选择要转入可用资金的交易账户。</p>
+<p>选择收款账户（另一个交易账户或钱包）并确认转账金额。</p>
+<p>转移是即时的。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://www.oneroyal.academy/cn/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>下面是在客户门户网站上查找相关银行转账信息的步骤。</p>
+<p>-&gt; <strong>登录</strong> 到 <strong>客户门户网站</strong><br />
+-&gt; 如下图所示，点击 <strong>资金</strong> -&gt; <strong>存款资金</strong> -&gt; <strong>银行转账</strong> 查看相关账户详情，以便通过银行转账汇款。</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Smart Contract Wallet Guidance</title>
+		<link>https://www.oneroyal.academy/cn/faqs/smart-contract-wallet-guidance/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Tue, 10 Jun 2025 06:53:52 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1399</guid>
+
+					<description><![CDATA[智能合约钱包 了解智能合约和钱包兼容性 什么是智能合约钱包？智能合约钱包是一种使用区块链上的编程合约构建的加密钱包。这些钱包提供高级功能，但可能无法与所有支付提供商兼容。我如何知道我的钱包地址 [...]]]></description>
+										<content:encoded><![CDATA[<h2>智能合约钱包</h2>
+<p>了解智能合约和钱包兼容性</p>
+<ol>
+<li>
+<h3><strong>什么是智能合约钱包？</strong></h3>
+<p>智能合约钱包是一种使用区块链上的编程合约构建的加密钱包。这些钱包提供高级功能，但可能无法与所有支付提供商兼容。</li>
+<li>
+<h3><strong>如何知道我的钱包地址是否是智能合约？</strong></h3>
+<p>您可以使用区块链探索器（如 Etherscan）进行检查。输入您的钱包地址并查找标签，如 "Contract"（合同）。如果标注为 "Contract"（合同），则说明这不是一个标准钱包。</li>
+<li>
+<h3><strong>为什么我的智能合约钱包存款会被拒绝？</strong></h3>
+<p>OneRoyal 接受智能合约钱包存款，但某些第三方加密货币支付提供商不支持此类交易。因此，通过智能合约钱包存款可能会被延迟、拒绝或无法正确入账。因此，我们建议使用标准钱包地址，以确保顺利及时地处理。</li>
+<li>
+<h3><strong>如果使用智能合约钱包发送了资金，我该怎么办？</strong></h3>
+<p>请立即联系我们的支持团队。我们会要求您提供一个标准（非智能合约）钱包地址，以便我们为您退款。请注意，退款可能需要 5 个工作日。</li>
+<li>
+<h3><strong>接受哪些类型的钱包？</strong></h3>
+<p>我们建议使用</p>
+<ol>
+<li>元掩码（非合同地址）</li>
+<li>信托钱包</li>
+<li>Binance 链式钱包</li>
+<li>任何使用常规公共地址而非基于合同的地址的钱包</li>
+</ol>
+</li>
+<li>
+<h3><strong>如何将资金从智能合约钱包转移到普通钱包？</strong></h3>
+<p>为了确保兼容性，您可以将资金从智能合约钱包转移到非合约型的标准钱包，该钱包完全由您控制。在向 OneRoyal 入金之前，只需将资金发送到普通钱包地址（如 MetaMask、Trust Wallet 或 Binance Chain Wallet 中的非合约地址）。</li>
+</ol>
+<h3>成功存款的步骤</h3>
+<p><strong>存款前：</strong></p>
+<ol>
+<li>在区块链浏览器（如 Etherscan.io）上查看您的钱包地址。</li>
+<li>确认没有标注为 "合同"。</li>
+<li>如果是，请设置或使用兼容的钱包。</li>
+</ol>
+<p><strong>如何成功存款</strong></p>
+<ol>
+<li>使用普通钱包地址。</li>
+<li>仔细检查所选网络（如 ERC20、BEP20）是否与存款说明上显示的网络一致。</li>
+<li>避免从交易所或智能合约地址发送。</li>
+</ol>
+<p><strong>如果您的存款是使用智能合约发送的：</strong></p>
+<ol>
+<li>请立即联系技术支持。</li>
+<li>提供交易 ID (TXID) 和退款钱包地址。</li>
+<li>等待退款处理（最多 5 个工作日）。</li>
+</ol>
+<p>如果您需要进一步帮助，请通过以下方式联系客户支持部门 <a href="mailto:support@OneRoyal.com">support@OneRoyal.com</a> 或通过在线聊天。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the minimum Deposit?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-is-the-minimum-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:37:16 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=343</guid>
+
+					<description><![CDATA[Classic Accounts ECN Accounts Minimum Deposit $50 or equivalent $50 or equivalent More information about our Account Types can be found here.]]></description>
+										<content:encoded><![CDATA[<table class="fr-alternate-rows" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3333%; background-color: #000000;"></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong>经典账户</strong></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong dir="ltr">ECN 账户</strong></td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 33.3333%;"><strong>最低存款额<br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 或同等设备</span><br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 或同等设备</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p>更多信息 <a href="https://www.OneRoyal.com/en/accounts">账户类型</a> 可在此处找到。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How do you ensure the safety of my funds?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-do-you-ensure-the-safety-of-my-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:32:41 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=341</guid>
+
+					<description><![CDATA[OneRoyal takes the safety of client funds very seriously. For this reason, all client funds are fully segregated from the company’s own funds and kept in separate bank accounts in major European and International banks. This ensures that client funds cannot be used for any other purpose. Furthermore, clients of Royal Financial Trading (CY) Ltd [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal 非常重视客户资金的安全。因此，所有客户资金都与公司自有资金完全隔离，并存放在欧洲和国际主要银行的独立账户中。这确保了客户资金不会被用于任何其他目的。</p>
+<p>此外，皇家金融贸易（塞浦路斯）有限公司的客户还受到塞浦路斯投资公司客户投资者赔偿基金（CIF）的保护。更多信息，请访问 <a href="https://www.cysec.gov.cy/en-GB/investor-protection/tae/information/" target="_blank" rel="noopener">CySEC 网站</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the status of my Deposit/Withdrawal?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-is-the-status-of-my-deposit-withdrawal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:31:51 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=339</guid>
+
+					<description><![CDATA[Deposits In most cases, deposits are instantly applied except Bank/Wire. Bank Transfers: 1 &#8211; 5 working days Credit/Debit Cards: Instant e-Wallets: Instant Crypto: Instant (Pending network confirmation) Withdrawals Withdrawals are processed by OneRoyal within the same working day and no longer than 24 working hours after the withdrawal request. Bank Transfer: 1 &#8211; 5 working [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><strong>存款</strong></p>
+<p>在大多数情况下，除银行/电汇外，存款都是即时到账的。</p>
+<ul>
+<li>银行转账：1 - 5 个工作日</li>
+<li>信用卡/借记卡：即时</li>
+<li>电子钱包即时</li>
+<li>加密货币：即时（等待网络确认）</li>
+</ul>
+<p><strong>提款</strong></p>
+<p>OneRoyal 在提款申请后的同一工作日内处理提款，最长不超过 24 个工作小时。</p>
+<ul>
+<li>银行转账：1 - 5 个工作日</li>
+<li>信用卡/借记卡：3 - 5 个工作日</li>
+<li>电子钱包：即时（最多 1 个工作日）</li>
+<li>加密货币：即时（等待网络确认）</li>
+</ul>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Withdrawals?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-much-do-you-charge-for-withdrawals/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:30:53 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=337</guid>
+
+					<description><![CDATA[We do not charge a fee for any withdrawals. Please note however that any withdrawal via Crypto will be subject to a network fee as per the below: Bitcoin 0.0005 BTC Ethereum 0.0035 ETH Ripple 0.02 XRP USDT ERC20 25 USDTERC20 USDT TRC20 2.5 USDTTRC2]]></description>
+										<content:encoded><![CDATA[<p>我们不收取任何取款费用。</p>
+<p>但请注意，通过 Crypto 提取任何款项均需支付如下网络费用：</p>
+<table style="width: 32%; margin-right: calc(68%);">
+<tbody>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">比特币</td>
+<td style="width: 60.7246%;">0.0005 BTC</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">以太坊</td>
+<td style="width: 60.7246%;">0.0035 ETH</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">波纹</td>
+<td style="width: 60.7246%;">0.02 XRP</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT ERC20</td>
+<td style="width: 60.7246%;">25 USDTERC20</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT TRC20</td>
+<td style="width: 60.7246%;">2.5 USDTTRC2</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Deposits?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-much-do-you-charge-for-deposits/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:28:56 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=335</guid>
+
+					<description><![CDATA[We do not charge a fee on any deposits. The amount that you have deposited is the amount that will be credited to your trading account. However, you might be charged by your bank, or the payment service provider (i.e. Skrill, Neteller, Visa, MasterCard, etc.). Please note that this is beyond our control. Some payment [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>我们不收取任何存款费用。您存入的金额将记入您的交易账户。</p>
+<p>但是，您的银行或支付服务提供商（如 Skrill、Neteller、Visa、MasterCard 等）可能会向您收取费用。请注意，这超出了我们的控制范围。</p>
+<p><em><strong>根据您所居住的国家，某些付款方式可能无法使用。</strong></em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to make a Deposit?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/how-to-make-a-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:27:37 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=333</guid>
+
+					<description><![CDATA[Depositing into your account is easy. All you have to do is log in to the Client Portal and click on Funds, followed by: Deposit Funds Select Account Choose your preferred payment method Click on Continue Follow the onscreen instructions to complete your deposit, after which you will receive a confirmation email. Please note that [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>向账户存款非常简单。您只需登录客户门户网站，点击 "资金"，然后点击 "存款"：</p>
+<ol>
+<li>存款资金</li>
+<li>选择账户</li>
+<li>选择您喜欢的付款方式</li>
+<li>点击继续</li>
+</ol>
+<p>按照屏幕上的说明完成存款，之后您将收到一封确认电子邮件。</p>
+<p><em>请注意，根据反洗钱规定，我们不接受任何第三方的付款。取款也是如此，我们只能将款项返还给存款人。</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

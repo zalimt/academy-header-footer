@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>FAQs &#8211; OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/pl/category/faqs/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/pl</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>pl-PL</language>
+	<sy:updateperiod>
+	co godzinę	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>FAQs &#8211; OneRoyal Academy</title>
+	<link>https://oneroyal.academy/pl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://oneroyal.academy/pl/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[Aby przyspieszyć proces weryfikacji konta, zalecamy zmianę opcji weryfikacji na POI i Selfie. Aby to zrobić, zaloguj się do Portalu Klienta i przejdź do Profil-&gt;Poproś o weryfikację, jak pokazano poniżej, aby przełączyć się z Weryfikacji klasycznej na Weryfikację inteligentną. Aby zweryfikować [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby przyspieszyć proces weryfikacji konta, zalecamy zmianę opcji weryfikacji na POI i Selfie.</p>
+<p>W tym celu należy zalogować się do Portalu Klienta i przejść do sekcji <strong>Profil</strong>-&gt;<strong>Wniosek o weryfikację</strong> jak pokazano poniżej, aby przełączyć się z <strong>Weryfikacja klasyczna</strong> do <strong>Inteligentna weryfikacja</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>Aby zweryfikować swoje konto, wystarczy przesłać zdjęcie dowodu osobistego, prawa jazdy lub paszportu, a także selfie (zdjęcie siebie), aby system weryfikacji mógł szybko zatwierdzić konto.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[Aby zresetować hasło do portalu klienta, przejdź do strony logowania i kliknij opcję Zapomniałem hasła. Wprowadź swój adres e-mail i kliknij Kontynuuj. Otrzymasz wiadomość e-mail z numerem PIN do zresetowania hasła. Wprowadź kod PIN i kliknij Kontynuuj. Teraz wprowadź dwukrotnie nowe hasło i kliknij Kontynuuj, aby [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby zresetować hasło do portalu klienta, przejdź do sekcji <strong>strona logowania</strong> i kliknij <strong>Nie pamiętam hasła</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>Wprowadź swój <strong>adres e-mail</strong> i kliknij <strong>Kontynuuj</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>Otrzymasz wiadomość e-mail z numerem PIN do zresetowania hasła. <strong>Wprowadź kod PIN</strong> i kliknij <strong>Kontynuuj</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>Teraz <strong>wprowadź nowe hasło dwukrotnie</strong> i kliknij <strong>Kontynuuj</strong> aby zakończyć proces.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>Prosimy o sprawdzenie folderu spam/śmieci na wypadek, gdyby wiadomość została tam wysłana przez pomyłkę.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[Aby otworzyć nowy rachunek Live, zaloguj się do Portalu Klienta i przejdź do Konta-&gt;Otwórz rachunek Live. Wybierz, czy chcesz utworzyć rachunek MT4 lub MT5. Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby wybrać preferowany typ rachunku, dźwignię i walutę, a następnie kliknij Kontynuuj, aby utworzyć rachunek demonstracyjny.]]></description>
+										<content:encoded><![CDATA[<p>Aby otworzyć nowe konto Live, zaloguj się na swoje konto <strong>Portal klienta</strong> i przejść do <strong>Konta</strong>-&gt;<strong>Otwórz konto Live</strong>.</p>
+<p>Wybierz, czy chcesz utworzyć <strong>MT4</strong> lub <strong>MT5</strong> konto.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby wybrać preferowaną opcję <strong>typ konta</strong>, <strong>dźwignia</strong> oraz <strong>waluta</strong> a następnie kliknij <strong>Kontynuuj</strong> aby utworzyć konto demo.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[Aby otworzyć nowy rachunek demonstracyjny, zaloguj się do Portalu Klienta i przejdź do Konta-&gt;Otwórz rachunek demonstracyjny. Wybierz, czy chcesz utworzyć rachunek MT4 czy MT5. Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby wybrać preferowany typ rachunku, dźwignię finansową, walutę i saldo początkowe, a następnie kliknij Kontynuuj, aby utworzyć rachunek demonstracyjny.]]></description>
+										<content:encoded><![CDATA[<p>Aby otworzyć nowy rachunek demonstracyjny, należy zalogować się na konto <strong>Portal klienta </strong>i przejść do <strong>Konta</strong>-&gt;<strong>Otwórz konto demo</strong>.</p>
+<p>Wybierz, czy chcesz utworzyć <strong>MT4</strong> lub <strong>MT5</strong> konto.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby wybrać preferowaną opcję <strong>typ konta</strong>, <strong>dźwignia</strong>, <strong>waluta</strong> oraz <strong>saldo początkowe</strong> a następnie kliknij <strong>Kontynuuj</strong> aby utworzyć konto demo.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://oneroyal.academy/pl/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[Aby zażądać zmiany dźwigni konta, wystarczy zalogować się do Portalu Klienta i przejść do sekcji Konta i portfele. Następnie kliknij konto, które chcesz zaktualizować, jak pokazano poniżej. Następnie kliknij przycisk Poproś o nową dźwignię. Następnie wybierz preferowaną dźwignię i kliknij Wyślij. Twoja prośba zostanie [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby zażądać zmiany dźwigni konta, wystarczy zalogować się na swoje konto <strong>Portal klienta</strong> i przejdź do <strong>Konta i portfele</strong>. Następnie kliknij konto, które chcesz zaktualizować, jak pokazano poniżej.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>Teraz kliknij przycisk <strong>Wniosek o nową dźwignię</strong> przycisk.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>Następnie <strong>Wybierz preferowaną dźwignię</strong> i kliknij <strong>Prześlij</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>Twój wniosek zostanie rozpatrzony przez nasz zespół, a po jego zakończeniu otrzymasz potwierdzenie e-mailem.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[Aby ubiegać się o konto islamskie/wolne od swapów, zaloguj się do Portalu Klienta, a następnie kliknij Konta -&gt; Konta i portfele, a następnie kliknij konto, o które chcesz się ubiegać, aby stało się wolne od swapów. Aby zapoznać się z warunkami i uprawnieniami dotyczącymi swap free, kliknij tutaj. Po prawej stronie Swap Free (konto islamskie) [...]]]></description>
+										<content:encoded><![CDATA[<p>Aby ubiegać się o <strong>Konto islamskie/bez swapów</strong>Zaloguj się do Portalu Klienta, a następnie kliknij przycisk <strong>Konta</strong> -&gt; <strong>Konta i portfele</strong>, a następnie kliknij konto, o które chcesz się ubiegać, aby stać się wolnym od swapów.</p>
+<p>Dla <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">swap free <strong>warunki i uprawnienia</strong>kliknij tutaj</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>Po prawej stronie <strong>Swap Free (konto islamskie)</strong> kliknij sekcję <strong>Zastosuj</strong> przycisk.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>Zapoznaj się z odpowiednimi warunkami dotyczącymi Twojej aplikacji, a następnie kliknij przycisk <strong>Kontynuuj</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>Po zatwierdzeniu wniosku otrzymasz potwierdzenie e-mailem.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://oneroyal.academy/pl/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Zaloguj się do Portalu Klienta - po lewej stronie ekranu kliknij Fundusze -&gt; Wypłać środki. Następnie wybierz portfel, z którego chcesz dokonać wypłaty. Wszystkie dostępne portfele zostaną wyświetlone w menu wyboru. Jeśli jesteś częścią promocji bonusowej, to konto(a) będzie również [...]]]></description>
+										<content:encoded><![CDATA[<p>Zaloguj się do Portalu Klienta - po lewej stronie ekranu kliknij przycisk <strong>Fundusze</strong> -&gt; <strong>Wypłata środków.</strong></p>
+<p>Następnie wybierz <strong>Portfel</strong> z którego chcesz dokonać wypłaty. Wszystkie dostępne portfele zostaną wyświetlone w menu wyboru.</p>
+<p>Jeśli jesteś częścią promocji bonusowej, to <strong>konto(a)</strong> będą również wymienione tutaj i możesz dokonać wypłaty bezpośrednio z konta handlowego - zwróć uwagę, że promocje bonusowe zwykle mają TC z kryteriami, które musisz spełnić, aby dokonać wypłaty.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Kliknij ikonę wybranej metody wypłaty i kliknij Kontynuuj.</p>
+<p>W zależności od metody wypłaty może być wymagane przesłanie jej szczegółów i zatwierdzenie (metody).</p>
+<p><em>Na koniec dodaj żądaną kwotę wypłaty i potwierdź.</em></p>
+<p>Otrzymasz powiadomienie e-mail potwierdzające żądanie wypłaty.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>Do <span style="text-decoration: underline;">wypłaty z konta handlowego (kont handlowych)</span>użyj tego samego menu nadrzędnego <strong>Fundusze</strong> -&gt; <strong>Transfer funduszy</strong></p>
+<p>Wybierz rachunek handlowy z menu wyboru, z którego chcesz przelać dostępne środki.</p>
+<p>Wybierz rachunek odbiorcy - inny rachunek handlowy lub portfel - i potwierdź kwotę do przelewu.</p>
+<p>Transfer jest natychmiastowy.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Upload an SPOA document</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/how-to-upload-an-spoa-document/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:49:48 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1629</guid>
+
+					<description><![CDATA[So that your document can be verified, we kindly ask you to upload the SPOA agreement (Special Power of Attorney Form) to your account as shown below: Log in to the Client Portal and on the left, click on Funds &#8211;&#62; Payment Details and then select SPOA. Click on the upload box to add the SPOA [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Aby dokument mógł zostać zweryfikowany, uprzejmie prosimy o przesłanie umowy SPOA (Special Power of Attorney Form) na swoje konto, jak pokazano poniżej:</p>
+<p>Zaloguj się do <strong>Portal klienta</strong> i po lewej stronie kliknij <strong>Fundusze</strong> -&gt; <strong>Szczegóły płatności</strong> a następnie wybierz <strong>SPOA</strong>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-01.png" width="1071" height="506" /></p>
+<p>Kliknij przycisk <strong>pole przesyłania</strong> aby dodać <strong>Dokument SPOA</strong> a następnie kliknij <strong>Prześlij</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-02.png" width="829" height="402" /></p>
+<p>Po sprawdzeniu i zatwierdzeniu dokumentu otrzymasz potwierdzenie e-mailem.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Email Change Process in Client Portal</title>
+		<link>https://oneroyal.academy/pl/faqs/accounts/email-change-process-in-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:46:18 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1627</guid>
+
+					<description><![CDATA[In order to update your email address, simply login to your Client Portal and as shown below, click on Profile &#8211;&#62; Profile and then click on the Change button to the right of your email address. Now click on Continue to receive an email to complete the process.]]></description>
+										<content:encoded><![CDATA[<p>Aby zaktualizować swój adres e-mail, wystarczy zalogować się do konta <strong>Portal klienta</strong> i jak pokazano poniżej, kliknij <strong>Profil</strong> -&gt; <strong>Profil</strong> a następnie kliknij przycisk <strong>Zmiana</strong> po prawej stronie adresu e-mail.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-01.png" width="1057" height="430" /></p>
+<p>Teraz kliknij <strong>Kontynuuj</strong> aby otrzymać wiadomość e-mail w celu zakończenia procesu.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-02.png" width="1103" height="194" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://oneroyal.academy/pl/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>Poniżej znajdują się kroki, aby znaleźć odpowiednie dane przelewu bankowego w Portalu Klienta.</p>
+<p>-&gt; <strong>Logowanie</strong> do <strong>Portal klienta</strong><br />
+-&gt; Jak pokazano poniżej, kliknij <strong>Fundusze</strong> -&gt; <strong>Fundusze depozytowe</strong> -&gt; <strong>Przelew bankowy</strong> aby zobaczyć odpowiednie dane konta w celu wysłania depozytu przelewem bankowym.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

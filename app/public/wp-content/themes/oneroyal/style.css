@@ -1,0 +1,14 @@
+/*
+ Theme Name:   OneRoyal
+ Template:     hello-elementor
+ Version:      1.0
+ Author:       OneRoyal
+ Description:  A child theme of Hello Elementor for OneRoyal.
+*/
+
+@import url("../hello-elementor/style.css");
+
+html[lang|="ar"] .elementor *,
+html[lang|="fa-IR"] .elementor * {
+  font-family: 'Alexandria', sans-serif !important;
+}

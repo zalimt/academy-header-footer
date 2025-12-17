@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Corporate Accounts &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/category/faqs/corporate-accounts/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Mon, 26 May 2025 06:51:22 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Corporate Accounts &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Can I open a corporate account?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/can-i-open-a-corporate-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:57:13 +0000</pubdate>
+				<category><![CDATA[Corporate Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=364</guid>
+
+					<description><![CDATA[Yes, you can open a trading account in your Company name via our normal registration process. Through our website, simply click the &#8216;Sign Up&#8216; button on the upper right corner and enter your email. Once done, you will be taken to our Client area where you will be be required to enter your other details. [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>是的，您可以通过我们的正常注册程序，以您公司的名义开设交易账户。</p>
+<p>通过我们的网站，只需点击<strong>注册</strong>'按钮，然后输入您的电子邮件。</p>
+<p>完成后，您将进入我们的客户区，在那里您需要输入您的其他详细信息。</p>
+<p>如需将您的账户指定为企业账户，请发送电子邮件至 support@OneRoyal.com。</p>
+<p>一旦我们收到您的请求并更新了您的账户类型，您就可以访问客户区的企业账户问卷，向我们提供必要的文件和详细信息。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What are Memorandum and Articles of Association?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-are-memorandum-and-articles-of-association/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:55:48 +0000</pubdate>
+				<category><![CDATA[Corporate Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=362</guid>
+
+					<description><![CDATA[Articles of Association state the purpose for which the company was formed. They also indicate the members of the company, and the permissibility of company funds to be used in investments. This and other similar authenticating documents must accompany the corporate accounts application form. This document should also include a breakdown of the shares and [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>公司章程说明公司成立的目的。</p>
+<p>这些文件还说明了公司成员以及公司资金用于投资的许可。公司账户申请表必须附有该文件和其他类似的证明文件。</p>
+<p>该文件还应包括公司股份和所有权的明细。如果任何股东拥有的公司股份超过 25%，OneRoyal 将要求该股东提供身份证和居住证明。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is a Certificate of Incorporation?</title>
+		<link>https://www.oneroyal.academy/cn/faqs/what-is-a-certificate-of-incorporation/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:55:22 +0000</pubdate>
+				<category><![CDATA[Corporate Accounts]]></category>
+		<category><![CDATA[FAQs]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=360</guid>
+
+					<description><![CDATA[A Certificate of Incorporation (also known as Articles of Incorporation/ Registration Certificate) is a document usually issued by the local government or other regulatory agencies as evidence of business registration. This and other similar authenticating documents must accompany the corporate account application form.]]></description>
+										<content:encoded><![CDATA[<p>公司注册证书（又称公司章程/注册证书）通常是由当地政府或其他监管机构签发的文件，作为企业注册的证据。</p>
+<p>公司账户申请表必须附有此文件和其他类似的证明文件。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

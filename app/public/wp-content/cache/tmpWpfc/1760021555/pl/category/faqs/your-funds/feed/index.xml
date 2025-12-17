@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/pl/category/faqs/your-funds/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/pl</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>pl-PL</language>
+	<sy:updateperiod>
+	co godzinę	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>Your Funds &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/pl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://www.oneroyal.academy/pl/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Zaloguj się do Portalu Klienta - po lewej stronie ekranu kliknij Fundusze -&gt; Wypłać środki. Następnie wybierz portfel, z którego chcesz dokonać wypłaty. Wszystkie dostępne portfele zostaną wyświetlone w menu wyboru. Jeśli jesteś częścią promocji bonusowej, to konto(a) będzie również [...]]]></description>
+										<content:encoded><![CDATA[<p>Zaloguj się do Portalu Klienta - po lewej stronie ekranu kliknij przycisk <strong>Fundusze</strong> -&gt; <strong>Wypłata środków.</strong></p>
+<p>Następnie wybierz <strong>Portfel</strong> z którego chcesz dokonać wypłaty. Wszystkie dostępne portfele zostaną wyświetlone w menu wyboru.</p>
+<p>Jeśli jesteś częścią promocji bonusowej, to <strong>konto(a)</strong> będą również wymienione tutaj i możesz dokonać wypłaty bezpośrednio z konta handlowego - zwróć uwagę, że promocje bonusowe zwykle mają TC z kryteriami, które musisz spełnić, aby dokonać wypłaty.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Kliknij ikonę wybranej metody wypłaty i kliknij Kontynuuj.</p>
+<p>W zależności od metody wypłaty może być wymagane przesłanie jej szczegółów i zatwierdzenie (metody).</p>
+<p><em>Na koniec dodaj żądaną kwotę wypłaty i potwierdź.</em></p>
+<p>Otrzymasz powiadomienie e-mail potwierdzające żądanie wypłaty.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>Do <span style="text-decoration: underline;">wypłaty z konta handlowego (kont handlowych)</span>użyj tego samego menu nadrzędnego <strong>Fundusze</strong> -&gt; <strong>Transfer funduszy</strong></p>
+<p>Wybierz rachunek handlowy z menu wyboru, z którego chcesz przelać dostępne środki.</p>
+<p>Wybierz rachunek odbiorcy - inny rachunek handlowy lub portfel - i potwierdź kwotę do przelewu.</p>
+<p>Transfer jest natychmiastowy.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://www.oneroyal.academy/pl/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>Poniżej znajdują się kroki, aby znaleźć odpowiednie dane przelewu bankowego w Portalu Klienta.</p>
+<p>-&gt; <strong>Logowanie</strong> do <strong>Portal klienta</strong><br />
+-&gt; Jak pokazano poniżej, kliknij <strong>Fundusze</strong> -&gt; <strong>Fundusze depozytowe</strong> -&gt; <strong>Przelew bankowy</strong> aby zobaczyć odpowiednie dane konta w celu wysłania depozytu przelewem bankowym.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Smart Contract Wallet Guidance</title>
+		<link>https://www.oneroyal.academy/pl/faqs/smart-contract-wallet-guidance/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Tue, 10 Jun 2025 06:53:52 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1399</guid>
+
+					<description><![CDATA[Inteligentne portfele kontraktowe Zrozumienie inteligentnych kontraktów i kompatybilności portfela Czym jest inteligentny portfel kontraktowy? Inteligentny portfel kontraktowy to rodzaj portfela kryptowalutowego zbudowanego przy użyciu zaprogramowanego kontraktu w łańcuchu bloków. Portfele te oferują zaawansowane funkcje, ale mogą nie być kompatybilne ze wszystkimi dostawcami płatności. Skąd mam wiedzieć, czy adres mojego portfela [...]]]></description>
+										<content:encoded><![CDATA[<h2>Portfele inteligentnych kontraktów</h2>
+<p>Zrozumienie inteligentnych kontraktów i kompatybilności portfela</p>
+<ol>
+<li>
+<h3><strong>Czym jest portfel inteligentnych kontraktów?</strong></h3>
+<p>Inteligentny portfel kontraktowy to rodzaj portfela kryptowalutowego zbudowanego przy użyciu zaprogramowanego kontraktu w łańcuchu bloków. Portfele te oferują zaawansowane funkcje, ale mogą nie być kompatybilne ze wszystkimi dostawcami płatności.</li>
+<li>
+<h3><strong>Skąd mam wiedzieć, czy mój adres portfela jest inteligentnym kontraktem?</strong></h3>
+<p>Możesz użyć eksploratorów blockchain (takich jak Etherscan), aby to sprawdzić. Wprowadź adres portfela i poszukaj etykiety takiej jak "Contract". Jeśli jest oznaczony jako "Kontrakt", nie jest to standardowy portfel.</li>
+<li>
+<h3><strong>Dlaczego mój depozyt w portfelu smart kontraktów może zostać odrzucony?</strong></h3>
+<p>Podczas gdy OneRoyal akceptuje wpłaty z portfeli inteligentnych kontraktów, niektórzy zewnętrzni dostawcy płatności kryptograficznych nie obsługują takich transakcji. W rezultacie wpłaty dokonywane za pośrednictwem portfeli inteligentnych kontraktów mogą być opóźnione, odrzucone lub nieprawidłowo zaksięgowane. Z tego powodu zalecamy korzystanie ze standardowego adresu portfela, aby zapewnić płynne i terminowe przetwarzanie.</li>
+<li>
+<h3><strong>Co powinienem zrobić, jeśli wysłałem środki za pomocą portfela smart kontraktów?</strong></h3>
+<p>Natychmiast skontaktuj się z naszym zespołem pomocy technicznej. Zostaniesz poproszony o podanie standardowego adresu portfela, na który możemy dokonać zwrotu środków. Zwrot środków może potrwać do 5 dni roboczych.</li>
+<li>
+<h3><strong>Jakie typy portfeli są akceptowane?</strong></h3>
+<p>Zalecamy używanie:</p>
+<ol>
+<li>Metamaska (adres niekontraktowy)</li>
+<li>Portfel zaufania</li>
+<li>Portfel łańcuchowy Binance</li>
+<li>Każdy portfel, który używa zwykłego adresu publicznego, a nie opartego na umowie.</li>
+</ol>
+</li>
+<li>
+<h3><strong>Jak mogę przenieść środki z portfela smart kontraktów do zwykłego portfela?</strong></h3>
+<p>Aby zapewnić kompatybilność, możesz przenieść swoje środki z portfela inteligentnego kontraktu do standardowego portfela, który nie jest oparty na kontrakcie i jest w pełni kontrolowany przez Ciebie. Wystarczy wysłać środki na zwykły adres portfela (taki jak adres bez kontraktu w MetaMask, Trust Wallet lub Binance Chain Wallet) przed zainicjowaniem wpłaty do OneRoyal.</li>
+</ol>
+<h3>Kroki do udanych wpłat</h3>
+<p><strong>Przed dokonaniem wpłaty:</strong></p>
+<ol>
+<li>Sprawdź adres swojego portfela w eksploratorze blockchain (np. Etherscan.io).</li>
+<li>Upewnij się, że nie jest oznaczony jako "Umowa".</li>
+<li>Jeśli tak, skonfiguruj lub użyj kompatybilnego portfela.</li>
+</ol>
+<p><strong>Jak pomyślnie dokonać wpłaty:</strong></p>
+<ol>
+<li>Użyj zwykłego adresu portfela.</li>
+<li>Upewnij się, że wybrana sieć (np. ERC20, BEP20) jest zgodna z siecią wyświetlaną w instrukcjach wpłaty.</li>
+<li>Unikaj wysyłania z giełd lub adresów inteligentnych kontraktów.</li>
+</ol>
+<p><strong>Jeśli depozyt został wysłany przy użyciu inteligentnego kontraktu:</strong></p>
+<ol>
+<li>Należy natychmiast skontaktować się z pomocą techniczną.</li>
+<li>Podaj identyfikator transakcji (TXID) i adres portfela zwrotów.</li>
+<li>Poczekaj na przetworzenie zwrotu (do 5 dni roboczych).</li>
+</ol>
+<p>Jeśli potrzebujesz dalszej pomocy, skontaktuj się z działem obsługi klienta pod adresem <a href="mailto:support@OneRoyal.com">support@OneRoyal.com</a> lub za pośrednictwem czatu na żywo.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the minimum Deposit?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-is-the-minimum-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:37:16 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=343</guid>
+
+					<description><![CDATA[Classic Accounts ECN Accounts Minimum Deposit $50 or equivalent $50 or equivalent More information about our Account Types can be found here.]]></description>
+										<content:encoded><![CDATA[<table class="fr-alternate-rows" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3333%; background-color: #000000;"></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong>Konta klasyczne</strong></td>
+<td dir="ltr" style="width: 33.3333%; background-color: #fac51c;"><strong dir="ltr">Rachunki ECN</strong></td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 33.3333%;"><strong>Minimalny depozyt<br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 lub odpowiednik</span><br />
+</strong></td>
+<td dir="ltr" style="width: 33.3333%;"><strong><span style="color: #212529; font-family: Calibri; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">$50 lub odpowiednik</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p>Więcej informacji o naszej ofercie <a href="https://www.OneRoyal.com/en/accounts">Typy kont</a> można znaleźć tutaj.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How do you ensure the safety of my funds?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/how-do-you-ensure-the-safety-of-my-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:32:41 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=341</guid>
+
+					<description><![CDATA[OneRoyal takes the safety of client funds very seriously. For this reason, all client funds are fully segregated from the company’s own funds and kept in separate bank accounts in major European and International banks. This ensures that client funds cannot be used for any other purpose. Furthermore, clients of Royal Financial Trading (CY) Ltd [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>OneRoyal bardzo poważnie traktuje bezpieczeństwo środków klientów. Z tego powodu wszystkie środki klientów są w pełni oddzielone od środków własnych firmy i przechowywane na oddzielnych rachunkach bankowych w głównych bankach europejskich i międzynarodowych. Gwarantuje to, że środki klientów nie mogą być wykorzystywane do żadnych innych celów.</p>
+<p>Ponadto klienci Royal Financial Trading (CY) Ltd są chronieni przez Fundusz Rekompensat dla Klientów Cypryjskich Firm Inwestycyjnych (CIF), który chroni środki klientów do określonej kwoty w przypadku niewypłacalności firmy. Więcej informacji można znaleźć na stronie <a href="https://www.cysec.gov.cy/en-GB/investor-protection/tae/information/" target="_blank" rel="noopener">Strona internetowa CySEC</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>What is the status of my Deposit/Withdrawal?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/what-is-the-status-of-my-deposit-withdrawal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:31:51 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=339</guid>
+
+					<description><![CDATA[Deposits In most cases, deposits are instantly applied except Bank/Wire. Bank Transfers: 1 &#8211; 5 working days Credit/Debit Cards: Instant e-Wallets: Instant Crypto: Instant (Pending network confirmation) Withdrawals Withdrawals are processed by OneRoyal within the same working day and no longer than 24 working hours after the withdrawal request. Bank Transfer: 1 &#8211; 5 working [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><strong>Depozyty</strong></p>
+<p>W większości przypadków wpłaty są dokonywane natychmiastowo, z wyjątkiem przelewów bankowych.</p>
+<ul>
+<li>Przelewy bankowe: 1 - 5 dni roboczych</li>
+<li>Karty kredytowe/debetowe: Natychmiastowe</li>
+<li>E-portfele: Natychmiastowy</li>
+<li>Kryptowaluty: Natychmiastowa (w oczekiwaniu na potwierdzenie z sieci)</li>
+</ul>
+<p><strong>Wypłaty</strong></p>
+<p>Wypłaty są przetwarzane przez OneRoyal w ciągu tego samego dnia roboczego i nie dłużej niż 24 godziny robocze po złożeniu wniosku o wypłatę.</p>
+<ul>
+<li>Przelew bankowy: 1-5 dni roboczych</li>
+<li>Karty kredytowe/debetowe: 3 - 5 dni roboczych</li>
+<li>E-portfele: Natychmiast (do 1 dnia roboczego)</li>
+<li>Kryptowaluty: Natychmiastowa (w oczekiwaniu na potwierdzenie z sieci)</li>
+</ul>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Withdrawals?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/how-much-do-you-charge-for-withdrawals/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:30:53 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=337</guid>
+
+					<description><![CDATA[We do not charge a fee for any withdrawals. Please note however that any withdrawal via Crypto will be subject to a network fee as per the below: Bitcoin 0.0005 BTC Ethereum 0.0035 ETH Ripple 0.02 XRP USDT ERC20 25 USDTERC20 USDT TRC20 2.5 USDTTRC2]]></description>
+										<content:encoded><![CDATA[<p>Nie pobieramy żadnych opłat za wypłaty.</p>
+<p>Należy jednak pamiętać, że każda wypłata za pośrednictwem Crypto będzie podlegać opłacie sieciowej zgodnie z poniższymi zasadami:</p>
+<table style="width: 32%; margin-right: calc(68%);">
+<tbody>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Bitcoin</td>
+<td style="width: 60.7246%;">0,0005 BTC</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Ethereum</td>
+<td style="width: 60.7246%;">0.0035 ETH</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">Ripple</td>
+<td style="width: 60.7246%;">0,02 XRP</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT ERC20</td>
+<td style="width: 60.7246%;">25 USDTERC20</td>
+</tr>
+<tr>
+<td dir="ltr" style="width: 38.8406%;">USDT TRC20</td>
+<td style="width: 60.7246%;">2.5 USDTTRC2</td>
+</tr>
+</tbody>
+</table>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How much do you charge for Deposits?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/how-much-do-you-charge-for-deposits/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:28:56 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=335</guid>
+
+					<description><![CDATA[We do not charge a fee on any deposits. The amount that you have deposited is the amount that will be credited to your trading account. However, you might be charged by your bank, or the payment service provider (i.e. Skrill, Neteller, Visa, MasterCard, etc.). Please note that this is beyond our control. Some payment [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Nie pobieramy żadnych opłat od depozytów. Kwota, którą wpłaciłeś, jest kwotą, która zostanie zaksięgowana na Twoim rachunku handlowym.</p>
+<p>Opłata może jednak zostać pobrana przez bank lub dostawcę usług płatniczych (np. Skrill, Neteller, Visa, MasterCard itp.). Należy pamiętać, że jest to poza naszą kontrolą.</p>
+<p><em><strong>Niektóre metody płatności mogą być niedostępne w zależności od kraju zamieszkania użytkownika.</strong></em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to make a Deposit?</title>
+		<link>https://www.oneroyal.academy/pl/faqs/how-to-make-a-deposit/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Mon, 14 Apr 2025 13:27:37 +0000</pubdate>
+				<category><![CDATA[FAQs]]></category>
+		<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=333</guid>
+
+					<description><![CDATA[Depositing into your account is easy. All you have to do is log in to the Client Portal and click on Funds, followed by: Deposit Funds Select Account Choose your preferred payment method Click on Continue Follow the onscreen instructions to complete your deposit, after which you will receive a confirmation email. Please note that [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Wpłata na konto jest prosta. Wszystko, co musisz zrobić, to zalogować się do Portalu Klienta i kliknąć na Środki, a następnie:</p>
+<ol>
+<li>Fundusze depozytowe</li>
+<li>Wybierz konto</li>
+<li>Wybierz preferowaną metodę płatności</li>
+<li>Kliknij przycisk Kontynuuj</li>
+</ol>
+<p>Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby dokończyć wpłatę, po czym otrzymasz wiadomość e-mail z potwierdzeniem.</p>
+<p><em>Należy pamiętać, że nie akceptujemy płatności od stron trzecich ze względu na przepisy dotyczące przeciwdziałania praniu pieniędzy. To samo dotyczy wypłat; możemy odesłać pieniądze tylko do osoby wpłacającej.</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>OneRoyal &#8211; OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/id/author/oneroyal/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/id</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>id</language>
+	<sy:updateperiod>
+	per jam	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>OneRoyal &#8211; OneRoyal Academy</title>
+	<link>https://oneroyal.academy/id</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://oneroyal.academy/id/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[Agar Anda dapat mempercepat proses verifikasi akun Anda, kami sarankan Anda mengubah opsi verifikasi menjadi POI dan Selfie. Untuk melakukannya, silakan masuk ke Portal Klien Anda dan buka Profil-&gt; Permohonan Verifikasi seperti yang ditunjukkan di bawah ini untuk beralih dari Verifikasi Klasik ke Verifikasi Cerdas. Untuk memverifikasi akun [...]]]></description>
+										<content:encoded><![CDATA[<p>Agar Anda dapat mempercepat proses verifikasi akun Anda, kami sarankan Anda mengubah opsi verifikasi menjadi POI dan Selfie.</p>
+<p>Untuk melakukannya, silakan masuk ke Portal Klien Anda dan arahkan ke <strong>Profil</strong>-&gt;<strong>Permintaan Verifikasi</strong> seperti yang ditunjukkan di bawah ini untuk beralih dari <strong>Verifikasi Klasik</strong> untuk <strong>Verifikasi Cerdas</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>Untuk memverifikasi akun Anda, cukup unggah foto KTP, SIM, atau Paspor Anda dan juga unggah foto selfie (foto diri Anda sendiri) sehingga sistem verifikasi dapat menyetujui akun Anda dengan cepat.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[Untuk mengatur ulang kata sandi Portal Klien Anda, buka halaman login dan klik Lupa Kata Sandi. Masukkan alamat email Anda dan klik Lanjutkan. Anda akan menerima email berisi nomor PIN untuk mengatur ulang kata sandi Anda. Masukkan PIN dan klik Lanjutkan. Sekarang masukkan kata sandi baru Anda dua kali dan klik Lanjutkan ke [...].]]></description>
+										<content:encoded><![CDATA[<p>Untuk mengatur ulang kata sandi Portal Klien Anda, buka halaman <strong>halaman login</strong> dan klik pada <strong>Lupa Kata Sandi</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>Masukkan data Anda <strong>alamat email</strong> dan klik pada <strong>Lanjutkan</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>Anda akan menerima email berisi nomor PIN untuk mengatur ulang kata sandi. <strong>Masukkan PIN</strong> dan klik pada <strong>Lanjutkan</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>Sekarang <strong>masukkan kata sandi baru Anda dua kali</strong> dan klik pada <strong>Lanjutkan</strong> untuk menyelesaikan proses tersebut.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>Pastikan untuk memeriksa folder spam/rongsokan Anda untuk berjaga-jaga jika email tersebut terkirim ke sana karena kesalahan.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[Untuk membuka akun Live baru, silakan masuk ke Portal Klien Anda dan buka Akun-&gt;Buka Akun Live. Pilih apakah Anda ingin membuat akun MT4 atau MT5. Ikuti petunjuk di layar untuk memilih jenis akun, leverage, dan mata uang yang Anda inginkan, lalu klik Lanjutkan untuk membuat akun Demo.]]></description>
+										<content:encoded><![CDATA[<p>Untuk membuka akun Live baru, silakan masuk ke akun <strong>Portal Klien</strong> dan pergi ke <strong>Akun</strong>-&gt;<strong>Buka Akun Live</strong>.</p>
+<p>Pilih jika Anda ingin membuat <strong>MT4</strong> atau <strong>MT5</strong> akun.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>Ikuti petunjuk pada layar untuk memilih pilihan Anda <strong>jenis akun</strong>, <strong>leverage</strong> dan <strong>mata uang</strong> lalu klik pada <strong>Lanjutkan</strong> untuk membuat akun Demo Anda.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[Untuk membuka akun Demo baru, silakan masuk ke Portal Klien Anda dan buka Akun-&gt;Buka Akun Demo. Pilih apakah Anda ingin membuat akun MT4 atau MT5. Ikuti petunjuk di layar untuk memilih jenis akun, leverage, mata uang, dan saldo awal yang Anda inginkan, lalu klik Lanjutkan untuk membuat akun Demo.]]></description>
+										<content:encoded><![CDATA[<p>Untuk membuka akun Demo baru, silakan login ke akun <strong>Portal Klien </strong>dan pergi ke <strong>Akun</strong>-&gt;<strong>Buka Akun Demo</strong>.</p>
+<p>Pilih jika Anda ingin membuat <strong>MT4</strong> atau <strong>MT5</strong> akun.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>Ikuti petunjuk pada layar untuk memilih pilihan Anda <strong>jenis akun</strong>, <strong>leverage</strong>, <strong>mata uang</strong> dan <strong>saldo awal</strong> lalu klik pada <strong>Lanjutkan</strong> untuk membuat akun Demo Anda.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://oneroyal.academy/id/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[Untuk meminta perubahan leverage akun Anda, cukup masuk ke Portal Klien Anda dan buka Akun &amp; Dompet. Kemudian klik akun yang ingin Anda perbarui seperti yang ditunjukkan di bawah ini. Sekarang klik tombol Minta Leverage Baru. Kemudian pilih leverage yang Anda inginkan dan klik Kirim. Permintaan Anda akan [...]]]></description>
+										<content:encoded><![CDATA[<p>Untuk meminta perubahan pada leverage akun Anda, cukup login ke akun <strong>Portal Klien</strong> dan arahkan ke <strong>Rekening &amp; Dompet</strong>. Kemudian klik akun yang ingin Anda perbarui seperti yang ditunjukkan di bawah ini.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>Sekarang klik pada tombol <strong>Minta Leverage Baru</strong> tombol.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>Kemudian <strong>pilih leverage yang Anda inginkan</strong> dan klik pada <strong>Kirim</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>Permintaan Anda akan ditinjau oleh tim kami dan setelah selesai, Anda akan menerima konfirmasi melalui email.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[Untuk mengajukan permohonan akun Islami/bebas swap, silakan masuk ke Portal Klien Anda lalu klik Akun -&gt; Akun &amp; Dompet, lalu klik akun yang ingin Anda ajukan untuk bebas swap. Untuk mengetahui ketentuan dan persyaratan bebas swap, silakan klik di sini. Di sebelah kanan Bebas Swap (Akun Syariah) [...]]]></description>
+										<content:encoded><![CDATA[<p>Untuk mengajukan permohonan <strong>Akun Islami/bebas swap</strong>silahkan masuk ke Portal Klien Anda dan kemudian klik <strong>Akun</strong> -&gt; <strong>Rekening &amp; Dompet</strong>lalu klik akun yang ingin Anda ajukan untuk bebas swap.</p>
+<p>Untuk <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">bebas swap <strong>kondisi dan kelayakan</strong>, silakan klik di sini</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>Di sebelah kanan <strong>Bebas Swap (Akun Syariah)</strong> bagian, klik pada bagian <strong>Menerapkan</strong> tombol.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>Baca syarat dan ketentuan yang relevan untuk aplikasi Anda, lalu klik <strong>Lanjutkan</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>Anda akan menerima konfirmasi melalui email setelah aplikasi Anda disetujui.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://oneroyal.academy/id/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Rabu, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Masuk ke Portal Klien Anda - di sebelah kiri layar, klik Dana -&gt; Tarik Dana. Selanjutnya, pilih Dompet yang ingin Anda gunakan untuk melakukan penarikan dana. Semua wallet yang tersedia akan tercantum di menu pilihan. Jika Anda merupakan bagian dari promosi bonus, akun ini juga akan [...]]]></description>
+										<content:encoded><![CDATA[<p>Masuk ke Portal Klien Anda - di sebelah kiri layar, klik <strong>Dana</strong> -&gt; <strong>Menarik Dana.</strong></p>
+<p>Selanjutnya, pilih menu <strong>Dompet</strong> yang ingin Anda gunakan untuk melakukan penarikan. Semua wallet Anda yang tersedia akan terdaftar di menu pilihan.</p>
+<p>Jika Anda adalah bagian dari promosi bonus, ini <strong>akun(-akun)</strong> juga akan dicantumkan di sini dan Anda dapat menarik langsung dari akun trading - harap diperhatikan bahwa promosi bonus biasanya memiliki TC dengan kriteria yang harus Anda penuhi untuk melakukan penarikan.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Klik ikon metode Penarikan yang dipilih, dan klik lanjutkan.</p>
+<p>Tergantung pada metode penarikan Anda, Anda mungkin diminta untuk mengunggah detailnya dan meminta (metode) disetujui terlebih dahulu.</p>
+<p><em>Terakhir, tambahkan jumlah penarikan yang diinginkan dan konfirmasikan.</em></p>
+<p>Anda akan menerima notifikasi email yang mengonfirmasi permintaan penarikan dana.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>Untuk <span style="text-decoration: underline;">menarik dana dari akun trading Anda</span>menggunakan menu induk yang sama <strong>Dana</strong> -&gt; <strong>Transfer Dana</strong></p>
+<p>Pilih akun trading dari menu pilih, dari mana Anda ingin mentransfer dana yang tersedia.</p>
+<p>Pilih akun penerima - baik akun trading lain atau wallet - dan konfirmasikan jumlah yang akan ditransfer.</p>
+<p>Transfer langsung dilakukan.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Upload an SPOA document</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/how-to-upload-an-spoa-document/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:49:48 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1629</guid>
+
+					<description><![CDATA[So that your document can be verified, we kindly ask you to upload the SPOA agreement (Special Power of Attorney Form) to your account as shown below: Log in to the Client Portal and on the left, click on Funds &#8211;&#62; Payment Details and then select SPOA. Click on the upload box to add the SPOA [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Agar dokumen Anda dapat diverifikasi, kami meminta Anda untuk mengunggah perjanjian SPOA (Formulir Surat Kuasa Khusus) ke akun Anda seperti yang ditunjukkan di bawah ini:</p>
+<p>Masuk ke situs web <strong>Portal Klien</strong> dan di sebelah kiri, klik <strong>Dana</strong> -&gt; <strong>Rincian Pembayaran</strong> lalu pilih <strong>SPOA</strong>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-01.png" width="1071" height="506" /></p>
+<p>Klik pada tombol <strong>kotak unggah</strong> untuk menambahkan <strong>Dokumen SPOA</strong> dan terakhir klik pada <strong>Kirim</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-02.png" width="829" height="402" /></p>
+<p>Setelah dokumen ditinjau dan disetujui, Anda akan menerima konfirmasi melalui email.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Email Change Process in Client Portal</title>
+		<link>https://oneroyal.academy/id/faqs/accounts/email-change-process-in-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:46:18 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1627</guid>
+
+					<description><![CDATA[In order to update your email address, simply login to your Client Portal and as shown below, click on Profile &#8211;&#62; Profile and then click on the Change button to the right of your email address. Now click on Continue to receive an email to complete the process.]]></description>
+										<content:encoded><![CDATA[<p>Untuk memperbarui alamat email Anda, cukup masuk ke akun <strong>Portal Klien</strong> dan seperti yang ditunjukkan di bawah ini, klik <strong>Profil</strong> -&gt; <strong>Profil</strong> dan kemudian klik pada tombol <strong>Perubahan</strong> di sebelah kanan alamat email Anda.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-01.png" width="1057" height="430" /></p>
+<p>Sekarang klik pada <strong>Lanjutkan</strong> untuk menerima email guna menyelesaikan prosesnya.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-02.png" width="1103" height="194" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://oneroyal.academy/id/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>Berikut adalah langkah-langkah untuk menemukan detail transfer bank yang relevan di Portal Klien.</p>
+<p>-&gt; <strong>Masuk</strong> ke <strong>Portal Klien</strong><br />
+-&gt; Seperti yang ditunjukkan di bawah ini, klik <strong>Dana</strong> -&gt; <strong>Dana Deposito</strong> -&gt; <strong>Transfer Bank</strong> untuk melihat detail akun yang relevan untuk mengirim deposit melalui transfer bank.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

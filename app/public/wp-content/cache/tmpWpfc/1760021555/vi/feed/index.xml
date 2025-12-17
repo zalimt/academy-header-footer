@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>OneRoyal Academy</title>
+	<atom:link href="https://oneroyal.academy/vi/feed/" rel="self" type="application/rss+xml" />
+	<link>https://oneroyal.academy/vi</link>
+	<description></description>
+	<lastbuilddate>Thứ năm, 18/09/2025 14:52:29 +0000</lastbuilddate>
+	<language>vi</language>
+	<sy:updateperiod>
+	hàng giờ	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>OneRoyal Academy</title>
+	<link>https://oneroyal.academy/vi</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://oneroyal.academy/vi/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[Để đẩy nhanh quá trình xác minh tài khoản, chúng tôi khuyên bạn nên thay đổi tùy chọn xác minh thành POI và Selfie. Để thực hiện việc này, vui lòng đăng nhập vào Cổng thông tin Khách hàng và điều hướng đến Hồ sơ–&gt; Yêu cầu Xác minh như hiển thị bên dưới để chuyển từ Xác minh Cổ điển sang Xác minh Thông minh. Để xác minh […]]]></description>
+										<content:encoded><![CDATA[<p>Để bạn có thể đẩy nhanh quá trình xác minh tài khoản, chúng tôi khuyên bạn nên thay đổi tùy chọn xác minh thành POI và Selfie.</p>
+<p>Để thực hiện việc này, vui lòng đăng nhập vào Cổng thông tin khách hàng của bạn và điều hướng đến <strong>Hồ sơ</strong>–&gt;<strong>Yêu cầu xác minh</strong> như được hiển thị bên dưới để chuyển từ <strong>Xác minh cổ điển</strong> ĐẾN <strong>Xác minh thông minh</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>Để xác minh tài khoản của bạn, chỉ cần tải lên ảnh Chứng minh nhân dân, Giấy phép lái xe hoặc Hộ chiếu và tải lên ảnh tự sướng (ảnh của bạn) để hệ thống xác minh có thể nhanh chóng chấp thuận tài khoản của bạn.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Fibonacci Retracement</title>
+		<link>https://oneroyal.academy/vi/understanding-indicators/understanding-indicators-fibonacci-retracement/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:05:51 +0000</pubdate>
+				<category><![CDATA[Understanding Indicators]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=669</guid>
+
+					<description><![CDATA[Nếu thị trường có vẻ khó lường, thậm chí hỗn loạn, thì Fibonacci thoái lui giống như bật đèn trong phòng tối. Đột nhiên, bạn bắt đầu thấy giá có thể dừng lại, bật lên, hoặc thậm chí đảo chiều ở đâu. Nó không phải là phép thuật mà là toán học. Và nó đã giúp các nhà giao dịch hiểu được biến động giá trong nhiều thập kỷ. Fibonacci thoái lui là gì? Về bản chất, […]]]></description>
+										<content:encoded><![CDATA[<p>Nếu thị trường có vẻ khó lường, thậm chí hỗn loạn, Fibonacci retracement giống như bật đèn trong phòng tối. Đột nhiên, bạn bắt đầu thấy giá có thể dừng lại, bật lại hoặc thậm chí đảo ngược. Nó không phải là phép thuật mà là toán học. Và nó đã giúp các nhà giao dịch hiểu được biến động giá trong nhiều thập kỷ.</p>
+<h3>Fibonacci Retracement là gì?</h3>
+<p>Về bản chất, Fibonacci retracement là một công cụ được sử dụng để đo lường mức độ thị trường đã thoái lui từ một động thái gần đây. Bạn lấy một mức cao đáng kể và một mức thấp đáng kể, và công cụ sẽ vẽ các mức chính ở giữa, thường là 23,6%, 38,2%, 50%, 61,8% và 78,6%. Các phần trăm này biểu thị các vùng hỗ trợ hoặc kháng cự tiềm năng mà giá có thể phản ứng.<br />
+Hãy nghĩ về điều này như việc thị trường đang lấy lại hơi thở trước khi quyết định có nên tiếp tục hay quay đầu.</p>
+<h3>Tại sao các nhà giao dịch sử dụng nó?</h3>
+<p>Thị trường hiếm khi di chuyển theo đường thẳng. Chúng tăng, chúng giảm, chúng tăng trở lại hoặc đôi khi, chúng đảo ngược hoàn toàn. Chìa khóa là phát hiện ra những điểm đảo chiều tiềm năng đó. Đó là nơi Fibonacci thoái lui tỏa sáng.<br />
+Giả sử bạn phát hiện ra một xu hướng tăng mạnh. Thay vì theo đuổi giá, một nhà giao dịch có thể đợi giá quay trở lại mức thoái lui 38,2% hoặc 61,8%. Nếu giá giữ nguyên và đảo chiều, đó là điểm vào tiềm năng với rủi ro được xác định và phần thưởng lành mạnh.</p>
+<h3>Ghép nối nó với xác nhận</h3>
+<p>Vấn đề ở đây là các mức Fibonacci là hướng dẫn, không phải là phúc âm. Đừng sử dụng chúng một cách riêng lẻ. Kết hợp chúng với hành động giá, đường xu hướng, hỗ trợ/kháng cự hoặc các chỉ báo như RSI. Khi nhiều tín hiệu xếp hàng? Đó là lúc sự tự tin tăng lên.</p>
+<h3>Suy nghĩ cuối cùng</h3>
+<p>Fibonacci retracement cung cấp cho bạn một cấu trúc cho những gì thường cảm thấy giống như tiếng ồn của thị trường. Và trong giao dịch, cấu trúc dẫn đến các quyết định tốt hơn. Sử dụng nó một cách khôn ngoan, kiên nhẫn và kỷ luật, và nó có thể là một phần mạnh mẽ trong hộp công cụ giao dịch của bạn.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Trading the Asian Session: What To Watch Out For</title>
+		<link>https://oneroyal.academy/vi/build-your-strategy/trading-the-asian-session-what-to-watch-out-for/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:05:37 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<category><![CDATA[Learn the Markets]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=563</guid>
+
+					<description><![CDATA[Khi đồng hồ điểm qua 11 giờ tối GMT và mặt trời bắt đầu mọc trên Tokyo, phiên giao dịch châu Á mở ra cánh cửa cho một làn sóng hoạt động thị trường mới. Mặc dù thường bị bỏ qua vì sự biến động mạnh mẽ của London và New York, phiên giao dịch châu Á vẫn mang đến rất nhiều cơ hội, nhưng chỉ khi bạn […]]]></description>
+										<content:encoded><![CDATA[<p>Khi đồng hồ điểm qua 11 giờ tối GMT và mặt trời bắt đầu mọc trên Tokyo, phiên giao dịch châu Á mở cửa cho một làn sóng hoạt động thị trường mới. Mặc dù thường bị bỏ qua để ủng hộ sự biến động mạnh của London và New York, phiên giao dịch châu Á có rất nhiều cơ hội nhưng chỉ khi bạn biết phải tìm kiếm điều gì.</p>
+<p>Chúng ta hãy phân tích nó theo khía cạnh thực tế.</p>
+<p>1. Mong đợi sự biến động thấp hơn – và lập kế hoạch phù hợp</p>
+<p>Điều đầu tiên mà các nhà giao dịch nhận thấy về phiên giao dịch châu Á là nó có xu hướng yên tĩnh hơn. Bạn khó có thể thấy giá biến động lớn trừ khi có dữ liệu kinh tế lớn được công bố từ khu vực. Những người chơi chính? Nhật Bản, Úc, Trung Quốc và đôi khi là Hàn Quốc và New Zealand.</p>
+<p>Vậy, điều đó có ý nghĩa gì với bạn? Vâng, nếu bạn là một nhà giao dịch đột phá, thì đây có thể không phải là sân chơi lý tưởng của bạn. Tuy nhiên, nếu bạn tham gia vào các chiến lược giới hạn phạm vi hoặc đảo ngược trung bình, thì phiên này có thể phù hợp với bạn. Thị trường thường hợp nhất trong thời gian này, một điều mà các nhà giao dịch dày dạn kinh nghiệm tận dụng để có lợi cho họ.</p>
+<p>2. Theo dõi cặp JPY, AUD và NZD</p>
+<p>Phiên này chịu ảnh hưởng lớn từ tin tức địa phương và dữ liệu kinh tế, đặc biệt là từ Nhật Bản và Úc. Hãy chú ý theo dõi lịch kinh tế để biết các thông báo như báo cáo của Ngân hàng Dự trữ Úc (RBA) hoặc số liệu GDP của Nhật Bản.</p>
+<p>Các cặp tiền JPY (như USD/JPY) có thể biến động đáng kể nếu có sự thay đổi chính sách từ Ngân hàng Nhật Bản, trong khi AUD và NZD thường phản ứng với giá hàng hóa và các chỉ số kinh tế của Trung Quốc do có mối liên hệ thương mại với Trung Quốc.</p>
+<p>3. Thanh khoản tăng dần – Đặc biệt là vào giai đoạn đầu</p>
+<p>Thanh khoản vào đầu phiên giao dịch châu Á, đặc biệt là trong phiên mở cửa của Sydney, thường mỏng. Chênh lệch giá có thể mở rộng và biến động giá có vẻ thất thường. Tuy nhiên, khi Tokyo mở cửa và các nhà giao dịch tại Nhật Bản bắt đầu thực hiện lệnh, phiên giao dịch sẽ tìm thấy nhịp điệu của nó.</p>
+<p>Nếu bạn đang đầu cơ hoặc sử dụng các chiến lược ngắn hạn, hãy cẩn thận đừng tham gia quá sớm. Hãy đợi thanh khoản Tokyo tăng lên trước khi thực hiện giao dịch.</p>
+<p>4. Tìm kiếm sự tiếp tục hoặc cạn kiệt của các động thái trước đó</p>
+<p>Phiên giao dịch châu Á đôi khi có thể đóng vai trò là sự bình lặng sau (hoặc trước) cơn bão. Nếu phiên giao dịch của Hoa Kỳ kết thúc với đà tăng mạnh, giờ giao dịch châu Á có thể tiếp tục xu hướng đó hoặc đưa ra dấu hiệu kiệt sức và đảo chiều.</p>
+<p>Sử dụng thời gian này để đánh giá xu hướng chung. Tìm kiếm sự hợp nhất, thoái lui hoặc đột phá không thành công. Những manh mối này có thể giúp bạn thiết lập giao dịch tuyệt vời trong phiên giao dịch London biến động hơn.</p>
+<p>5. Đừng giao dịch quá mức – Hãy để thị trường đến với bạn</p>
+<p>Có lẽ cái bẫy lớn nhất trong phiên giao dịch châu Á là giao dịch buồn chán. Khi giá di chuyển chậm, nhiều nhà giao dịch cố gắng ép buộc các giao dịch không thực sự có. Đó là con đường nhanh chóng để trả lại những pip khó kiếm được của bạn cho thị trường.</p>
+<p>Hãy kiên nhẫn. Nếu thiết lập không sạch sẽ, hãy bỏ qua. Kỷ luật là điều phân biệt một nhà giao dịch lâu năm với một người nhanh chóng kiệt sức.</p>
+<p>Suy nghĩ cuối cùng</p>
+<p>Giao dịch phiên giao dịch Châu Á không phải là về adrenaline mà là về độ chính xác, sự kiên nhẫn và hiểu được cách phiên giao dịch này hoạt động khác biệt như thế nào so với các phiên giao dịch ồn ào khác. Việc thành thạo nó không chỉ mở ra những cơ hội mới mà còn giúp bạn rèn luyện tính kỷ luật giao dịch tổng thể.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Build your Strategy- Building a Traders Journal</title>
+		<link>https://oneroyal.academy/vi/build-your-strategy/build-your-strategy-building-a-traders-journal/</link>
+		
+		<dc:creator><![CDATA[James Trescothick]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:05:06 +0000</pubdate>
+				<category><![CDATA[Building Strategies]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=848</guid>
+
+					<description><![CDATA[Nếu có một thói quen tạo nên sự khác biệt giữa những nhà giao dịch kỷ luật và những người còn lại, thì đó chính là việc ghi chép nhật ký. Tuy nhiên, mặc dù rất đơn giản, hầu hết các nhà giao dịch đều bỏ qua nó hoàn toàn hoặc sử dụng nó theo cách không mang lại giá trị thực sự. Một cuốn nhật ký giao dịch đúng nghĩa không chỉ là một cuốn sổ ghi chép đầy số liệu, nó còn là một bản kế hoạch cá nhân cho sự tiến bộ. Tại sao […]]]></description>
+										<content:encoded><![CDATA[<p>Nếu có một thói quen phân biệt các nhà giao dịch có kỷ luật với những người còn lại, đó là việc ghi nhật ký. Tuy nhiên, mặc dù rất đơn giản, hầu hết các nhà giao dịch đều bỏ qua hoàn toàn hoặc sử dụng theo cách không mang lại giá trị thực sự. Nhật ký của một nhà giao dịch đúng nghĩa không chỉ là một cuốn sổ ghi chép đầy số liệu mà còn là bản thiết kế cá nhân cho sự tiến bộ.</p>
+<h3>Tại sao lại là Nhật ký?</h3>
+<p>Giao dịch là một phần chiến lược, một phần tâm lý. Nhật ký cho phép bạn theo dõi cả hai. Nó cho bạn thấy điều gì đang hiệu quả, điều gì không hiệu quả và quan trọng nhất là lý do tại sao. Các mô hình bắt đầu xuất hiện, không chỉ trên thị trường mà còn trong quá trình ra quyết định của bạn. Và những hiểu biết đó có thể có giá trị hơn nhiều so với bất kỳ giao dịch đơn lẻ nào.</p>
+<h3>Những gì cần bao gồm</h3>
+<p>Một tạp chí tốt không phải là về khối lượng; mà là về sự liên quan. Sau đây là một cấu trúc đơn giản có hiệu quả:</p>
+<p><strong>• Ngày và giờ</strong>: Giúp xác định tình hình thị trường (London mở cửa hay New York đóng cửa?).</p>
+<p><strong>• Công cụ giao dịch:</strong> Hãy cụ thể là EUR/USD, NASDAQ, Bitcoin, v.v.</p>
+<p><strong>• Thiết lập giao dịch:</strong> Lý do của bạn là gì? Đó có phải là sự đột phá, tiếp tục xu hướng hay đảo ngược?</p>
+<p><strong>• Điểm vào và ra:</strong> Nếu có thể, hãy đưa vào mức giá và ảnh chụp màn hình.</p>
+<p><strong>• Quy mô vị thế và rủi ro:</strong> Bạn đã mạo hiểm bao nhiêu? Mục tiêu của bạn là gì?</p>
+<p><strong>• Kết quả (P/L):</strong> Ghi lại kết quả nhưng đừng quá ám ảnh về nó.</p>
+<p><strong>• Cảm xúc/Suy nghĩ:</strong> Bạn có lo lắng không? Tự tin không? Hay do dự? Đây chính là nơi bạn tìm thấy vàng thật sự.</p>
+<h3>Định dạng tốt nhất: Kỹ thuật số hay thủ công?</h3>
+<p>Cả hai đều có lợi ích. Ghi chép thủ công (bút và giấy) giúp nhớ lại mạnh mẽ hơn. Các công cụ kỹ thuật số (như Excel, Notion hoặc các ứng dụng như Edgework hoặc Trader Vue) cung cấp khả năng sắp xếp, lọc và phân tích. Lựa chọn tốt nhất là lựa chọn mà bạn sẽ sử dụng thường xuyên.</p>
+<h3>Đánh giá hàng tuần</h3>
+<p>Nhật ký không chỉ để viết mà còn để xem lại. Mỗi tuần một lần, hãy xem lại các giao dịch của bạn. Tìm kiếm những lỗi thường gặp, giao dịch quá mức, do dự hoặc các thiết lập bị bỏ qua. Tự hỏi bản thân, &quot;Tôi có thể cải thiện điều gì vào tuần tới?&quot;</p>
+<h3>Lời cuối cùng</h3>
+<p>Giao dịch không chỉ là về biểu đồ mà còn là về nhận thức bản thân. Một cuốn nhật ký được ghi chép cẩn thận sẽ biến mọi giao dịch thành bài học và theo thời gian, những bài học đó sẽ tích lũy. Hãy coi đó như một huấn luyện viên giao dịch cá nhân của bạn, từng mục nhập một.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://oneroyal.academy/vi/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[Để đặt lại mật khẩu Cổng thông tin Khách hàng, hãy vào trang đăng nhập và nhấp vào Quên mật khẩu. Nhập địa chỉ email của bạn và nhấp vào Tiếp tục. Bạn sẽ nhận được email chứa mã PIN để đặt lại mật khẩu. Nhập mã PIN và nhấp vào Tiếp tục. Bây giờ, hãy nhập mật khẩu mới của bạn hai lần và nhấp vào Tiếp tục để […]]]></description>
+										<content:encoded><![CDATA[<p>Để đặt lại mật khẩu Cổng thông tin khách hàng của bạn, hãy truy cập <strong>trang đăng nhập</strong> và nhấp vào <strong>Quên mật khẩu</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>Nhập của bạn <strong>địa chỉ email</strong> và nhấp vào <strong>Tiếp tục</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>Bạn sẽ nhận được email có mã PIN để đặt lại mật khẩu. <strong>Nhập mã PIN</strong> và nhấp vào <strong>Tiếp tục</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>Hiện nay <strong>nhập mật khẩu mới của bạn hai lần</strong> và nhấp vào <strong>Tiếp tục</strong> để hoàn tất quá trình.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>Hãy chắc chắn kiểm tra thư mục thư rác/thư không mong muốn trong trường hợp thư bị gửi nhầm vào đó.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://oneroyal.academy/vi/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[Để mở tài khoản Live mới, vui lòng đăng nhập vào Cổng thông tin Khách hàng và vào mục Tài khoản–&gt;Mở Tài khoản Live. Chọn nếu bạn muốn tạo tài khoản MT4 hoặc MT5. Làm theo hướng dẫn trên màn hình để chọn loại tài khoản, đòn bẩy và loại tiền tệ mong muốn, sau đó nhấp vào Tiếp tục để tạo tài khoản Demo.]]></description>
+										<content:encoded><![CDATA[<p>Để mở một tài khoản Live mới, vui lòng đăng nhập vào <strong>Cổng thông tin khách hàng</strong> và đi đến <strong>Tài khoản</strong>–&gt;<strong>Mở tài khoản trực tiếp</strong>.</p>
+<p>Chọn nếu bạn muốn tạo một <strong>MT4</strong> hoặc <strong>MT5</strong> tài khoản.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>Làm theo hướng dẫn trên màn hình để chọn mục ưa thích của bạn <strong>loại tài khoản</strong>, <strong>đòn bẩy</strong> Và <strong>tiền tệ</strong> và sau đó nhấp vào <strong>Tiếp tục</strong> để tạo tài khoản Demo của bạn.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://oneroyal.academy/vi/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[Để mở tài khoản Demo mới, vui lòng đăng nhập vào Cổng thông tin Khách hàng và vào mục Tài khoản–&gt;Mở Tài khoản Demo. Chọn nếu bạn muốn tạo tài khoản MT4 hoặc MT5. Làm theo hướng dẫn trên màn hình để chọn loại tài khoản, đòn bẩy, loại tiền tệ và số dư ban đầu mong muốn, sau đó nhấp vào Tiếp tục để tạo tài khoản Demo.]]></description>
+										<content:encoded><![CDATA[<p>Để mở một tài khoản Demo mới, vui lòng đăng nhập vào <strong>Cổng thông tin khách hàng </strong>và đi đến <strong>Tài khoản</strong>–&gt;<strong>Mở tài khoản demo</strong>.</p>
+<p>Chọn nếu bạn muốn tạo một <strong>MT4</strong> hoặc <strong>MT5</strong> tài khoản.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>Làm theo hướng dẫn trên màn hình để chọn mục ưa thích của bạn <strong>loại tài khoản</strong>, <strong>đòn bẩy</strong>, <strong>tiền tệ</strong> Và <strong>số dư ban đầu</strong> và sau đó nhấp vào <strong>Tiếp tục</strong> để tạo tài khoản Demo của bạn.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://oneroyal.academy/vi/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[Để yêu cầu thay đổi đòn bẩy tài khoản, chỉ cần đăng nhập vào Cổng thông tin Khách hàng và điều hướng đến Tài khoản &amp; Ví. Sau đó, nhấp vào tài khoản bạn muốn cập nhật như hiển thị bên dưới. Bây giờ, hãy nhấp vào nút Yêu cầu Đòn bẩy Mới. Sau đó, chọn đòn bẩy mong muốn và nhấp vào Gửi. Yêu cầu của bạn sẽ được […]]]></description>
+										<content:encoded><![CDATA[<p>Để yêu cầu thay đổi đòn bẩy tài khoản của bạn, chỉ cần đăng nhập vào <strong>Cổng thông tin khách hàng</strong> và điều hướng đến <strong>Tài khoản &amp; Ví</strong>. Sau đó nhấp vào tài khoản mà bạn muốn cập nhật như hiển thị bên dưới.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>Bây giờ hãy nhấp vào <strong>Yêu cầu đòn bẩy mới</strong> cái nút.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>Sau đó <strong>chọn đòn bẩy ưa thích của bạn</strong> và nhấp vào <strong>Nộp</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>Yêu cầu của bạn sẽ được nhóm của chúng tôi xem xét và sau khi hoàn tất, bạn sẽ nhận được email xác nhận.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://oneroyal.academy/vi/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[Để đăng ký tài khoản Hồi giáo/miễn phí swap, vui lòng đăng nhập vào Cổng thông tin Khách hàng của bạn, sau đó nhấp vào Tài khoản –&gt; Tài khoản &amp; Ví, rồi nhấp vào tài khoản bạn muốn đăng ký miễn phí swap. Để biết điều kiện và điều kiện miễn phí swap, vui lòng nhấp vào đây. Bên phải của mục Miễn phí Swap (Tài khoản Hồi giáo) […]]]></description>
+										<content:encoded><![CDATA[<p>Để nộp đơn xin một <strong>Tài khoản Hồi giáo/không hoán đổi</strong>, vui lòng đăng nhập vào Cổng thông tin khách hàng của bạn và sau đó nhấp vào <strong>Tài khoản</strong> –&gt; <strong>Tài khoản &amp; Ví</strong>và sau đó nhấp vào tài khoản mà bạn muốn áp dụng để không mất phí hoán đổi.</p>
+<p>Vì <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">trao đổi miễn phí <strong>điều kiện và điều kiện đủ tư cách</strong>, vui lòng nhấp vào đây</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>Bên phải của <strong>Swap Free (Tài khoản Hồi giáo)</strong> phần, nhấp vào <strong>Áp dụng</strong> cái nút.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>Đọc các điều khoản và điều kiện có liên quan cho ứng dụng của bạn và sau đó nhấp vào <strong>Tiếp tục</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>Bạn sẽ nhận được email xác nhận sau khi đơn đăng ký của bạn được chấp thuận.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://oneroyal.academy/vi/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Thứ Tư, ngày 30 tháng 7 năm 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[Đăng nhập vào Cổng thông tin Khách hàng của bạn – ở bên trái màn hình, nhấp vào Quỹ –&gt; Rút tiền. Tiếp theo, chọn Ví bạn muốn rút tiền. Tất cả các ví khả dụng của bạn sẽ được liệt kê trong menu chọn. Nếu bạn tham gia chương trình khuyến mãi thưởng, tài khoản này cũng sẽ được […]]]></description>
+										<content:encoded><![CDATA[<p>Đăng nhập vào Cổng thông tin khách hàng của bạn – ở bên trái màn hình, nhấp vào <strong>Quỹ</strong> –&gt; <strong>Rút tiền.</strong></p>
+<p>Tiếp theo, chọn <strong>Cái ví</strong> Bạn muốn rút tiền từ đâu? Tất cả ví bạn có sẽ được liệt kê trong menu chọn.</p>
+<p>Nếu bạn là một phần của chương trình khuyến mãi tiền thưởng, điều này <strong>tài khoản</strong> cũng sẽ được liệt kê ở đây và bạn có thể rút tiền trực tiếp từ tài khoản giao dịch – lưu ý các chương trình khuyến mãi tiền thưởng thường có TC với các tiêu chí bạn phải đáp ứng để có thể rút tiền.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>Nhấp vào biểu tượng của phương thức Rút tiền đã chọn và nhấp vào tiếp tục.</p>
+<p>Tùy thuộc vào phương thức rút tiền của bạn, bạn có thể được yêu cầu tải lên thông tin chi tiết và phải được (phương thức) chấp thuận trước.</p>
+<p><em>Cuối cùng, thêm số tiền rút mong muốn và xác nhận.</em></p>
+<p>Bạn sẽ nhận được thông báo qua email xác nhận yêu cầu rút tiền.</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>ĐẾN <span style="text-decoration: underline;">rút tiền từ tài khoản giao dịch của bạn</span>, sử dụng cùng một menu cha <strong>Quỹ</strong> –&gt; <strong>Chuyển tiền</strong></p>
+<p>Chọn tài khoản giao dịch từ menu chọn, nơi bạn muốn chuyển số tiền khả dụng của mình vào.</p>
+<p>Chọn tài khoản người nhận – một tài khoản giao dịch khác hoặc ví – và xác nhận số tiền cần chuyển.</p>
+<p>Việc chuyển giao được thực hiện ngay lập tức.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

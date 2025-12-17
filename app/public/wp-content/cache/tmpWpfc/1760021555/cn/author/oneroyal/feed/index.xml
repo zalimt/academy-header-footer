@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>OneRoyal &#8211; OneRoyal Academy</title>
+	<atom:link href="https://www.oneroyal.academy/cn/author/oneroyal/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.oneroyal.academy/cn</link>
+	<description></description>
+	<lastbuilddate>Thu, 18 Sep 2025 14:52:29 +0000</lastbuilddate>
+	<language>zh-Hans</language>
+	<sy:updateperiod>
+	每小时	</sy:updateperiod>
+	<sy:updatefrequency>
+	1	</sy:updatefrequency>
+	<generator>https://wordpress.org/?v=6.7.4</generator>
+
+<image>
+	<url>https://www.oneroyal.academy/wp-content/uploads/2025/06/cropped-favicon-32x32.png</url>
+	<title>OneRoyal &#8211; OneRoyal Academy</title>
+	<link>https://www.oneroyal.academy/cn</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Switch to POI &#038; Selfie</title>
+		<link>https://www.oneroyal.academy/cn/faqs/safety/switch-to-poi-selfie/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:46:58 +0000</pubdate>
+				<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1645</guid>
+
+					<description><![CDATA[为了加快账户验证过程，我们建议您将验证选项更改为 POI 和自拍。为此，请登录您的客户门户，如下图所示导航至 "个人资料"-&gt;"请求验证"，将 "经典验证 "切换为 "智能验证"。为了验证您的 [...]]]></description>
+										<content:encoded><![CDATA[<p>为了加快验证账户的过程，我们建议您将验证选项更改为 POI 和 Selfie。</p>
+<p>为此，请登录客户门户网站并导航至 <strong>简介</strong>-&gt;<strong>请求核查</strong> 如下图所示，从 <strong>经典验证</strong> 至 <strong>智能验证</strong>.</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-01.png" width="1100" height="554" /></p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Switch-to-Smart-Verification-(EN)-02.png" width="1114" height="527" /></p>
+<p>要验证您的账户，只需上传您的身份证、驾驶执照或护照的照片，并上传一张自拍照（您自己的照片），以便验证系统快速批准您的账户。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Reset your Client Portal Password</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/how-to-reset-your-client-portal-password/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:04:09 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1641</guid>
+
+					<description><![CDATA[要重置客户门户网站密码，请访问登录页面并单击 "忘记密码"。输入您的电子邮件地址，然后点击 "继续"。您将收到一封电子邮件，内含重置密码的 PIN 码。输入 PIN 码，然后点击继续。现在输入两次新密码，然后点击 "继续"[...]]]></description>
+										<content:encoded><![CDATA[<p>要重置客户门户网站密码，请访问 <strong>登录页面</strong> 并点击 <strong>忘记密码</strong>.</p>
+<p><img decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-01.png" width="522" height="401" /></p>
+<p>输入您的 <strong>电子邮件地址</strong> 并点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-02.png" width="1099" height="300" /></p>
+<p>您将收到一封电子邮件，其中包含重置密码的 PIN 码。 <strong>输入密码</strong> 并点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-03.png" width="1100" height="338" /></p>
+<p>现在 <strong>输入新密码两次</strong> 并点击 <strong>继续</strong> 以完成该过程。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Reset-Client-Portal-Password-(EN)-04.png" width="1099" height="406" /></p>
+<p>请务必检查您的垃圾邮件文件夹，以防发送错误。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Live Account</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/how-to-open-a-live-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 10:01:59 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1639</guid>
+
+					<description><![CDATA[要开立新的真实账户，请登录您的客户门户，进入账户-&gt;开立真实账户。选择您希望创建 MT4 还是 MT5 账户。按照屏幕提示选择您喜欢的账户类型、杠杆和货币，然后点击继续创建模拟账户。]]></description>
+										<content:encoded><![CDATA[<p>要开设新的 Live 帐户，请登录您的 <strong>客户门户网站</strong> 并前往 <strong>账户</strong>-&gt;<strong>开设真实账户</strong>.</p>
+<p>选择是否要创建 <strong>MT4</strong> 或 <strong>MT5</strong> 账户</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-01.png" width="1124" height="305" /></p>
+<p>按照屏幕上的说明选择您喜欢的 <strong>账户类型</strong>, <strong>杠杆作用</strong> 和 <strong>货币</strong> 然后点击 <strong>继续</strong> 创建模拟账户。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Live-Account-(EN)-02.png" width="821" height="232" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Open a Demo Account</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/how-to-open-a-demo-account/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>周三, 30 七月 2025 10:00:08 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1637</guid>
+
+					<description><![CDATA[要开立新的模拟账户，请登录您的客户门户，进入账户-&gt;开立模拟账户。选择您希望创建 MT4 还是 MT5 账户。按照屏幕提示选择您喜欢的账户类型、杠杆、货币和初始余额，然后点击继续创建您的模拟账户。]]></description>
+										<content:encoded><![CDATA[<p>要开设新的模拟账户，请登录您的 <strong>客户门户网站 </strong>并前往 <strong>账户</strong>-&gt;<strong>开设模拟账户</strong>.</p>
+<p>选择是否要创建 <strong>MT4</strong> 或 <strong>MT5</strong> 账户<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-01.png" width="1082" height="312" /></p>
+<p>按照屏幕上的说明选择您喜欢的 <strong>账户类型</strong>, <strong>杠杆作用</strong>, <strong>货币</strong> 和 <strong>初始余额</strong> 然后点击 <strong>继续</strong> 创建模拟账户。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Open-Demo-Account-(EN)-02.png" width="1299" height="281" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Leverage Change Request</title>
+		<link>https://www.oneroyal.academy/cn/faqs/trading/leverage-change-request/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:58:06 +0000</pubdate>
+				<category><![CDATA[Trading]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1635</guid>
+
+					<description><![CDATA[要申请更改账户杠杆，只需登录客户门户网站并导航至 "账户和钱包"。然后点击您希望更新的账户，如下图所示。现在点击申请新杠杆按钮。然后选择您喜欢的杠杆，点击提交。您的申请将被 [...]]]></description>
+										<content:encoded><![CDATA[<p>要申请更改您的账户杠杆，只需登录您的 <strong>客户门户网站</strong> 并导航至 <strong>账户和钱包</strong>.然后点击要更新的账户，如下图所示。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-01.png" width="978" height="286" /></p>
+<p>现在点击 <strong>申请新杠杆</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-02.png" width="812" height="417" /></p>
+<p>那么 <strong>选择您喜欢的杠杆</strong> 并点击 <strong>提交</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Leverage-Change-Request-(EN)-03.png" width="1094" height="402" /></p>
+<p>我们的团队将对您的申请进行审核，审核完成后，您将收到一封确认电子邮件。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Islamic Account Application via Client Portal</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/islamic-account-application-via-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:55:47 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1633</guid>
+
+					<description><![CDATA[要申请伊斯兰/无隔夜利息账户，请登录您的客户门户，然后点击账户 -&gt; 账户和钱包，再点击您希望申请成为无隔夜利息账户的账户。有关无掉期条件和资格，请点击此处。无掉期（伊斯兰账户）右侧 [...]]]></description>
+										<content:encoded><![CDATA[<p>为了申请 <strong>伊斯兰/无交换账户</strong>请登录客户门户，然后点击 <strong>账户</strong> -&gt; <strong>账户和钱包</strong>然后点击您希望申请成为无隔夜利息账户的账户。</p>
+<p>对于 <a href="https://OneRoyal.academy/faqs/do-you-offer-swap-free-accounts/">掉包 <strong>条件和资格</strong>请点击此处</a>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-01.png" width="978" height="286" /></p>
+<p>右侧 <strong>自由掉期（伊斯兰账户）</strong> 部分，点击 <strong>申请</strong> 按钮。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-02.png" width="814" height="478" /></p>
+<p>阅读申请的相关条款和条件，然后点击 <strong>继续</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Islamic-Account-Application-(EN)-03.png" width="806" height="64" /></p>
+<p>申请获批后，您将收到一封电子邮件确认函。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Withdraw Funds</title>
+		<link>https://www.oneroyal.academy/cn/faqs/your-funds/how-to-withdraw-funds/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:51:17 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1631</guid>
+
+					<description><![CDATA[登录客户门户 - 在屏幕左侧，点击资金 -&gt; 提取资金。然后，选择您要取款的钱包。您所有可用的钱包都会列在选择菜单中。如果您参加了奖金促销活动，该账户也将 [...] 显示。]]></description>
+										<content:encoded><![CDATA[<p>登录客户门户网站 - 点击屏幕左侧的 <strong>资金</strong> -&gt; <strong>提取资金。</strong></p>
+<p>下一步，选择 <strong>钱包</strong> 您想提款的钱包。您所有可用的钱包都会列在选择菜单中。</p>
+<p>如果您参加了奖金促销活动，这 <strong>账户</strong> 您可以直接从交易账户中取款--请注意，奖金促销活动通常都有 TC，您必须符合标准才能取款。</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Withdraw-Funds-(EN)-01.png" width="1513" height="590" /></p>
+<p>点击所选提款方式的图标，然后点击继续。</p>
+<p>根据您的提款方式，您可能需要先上传详细资料并获得批准。</p>
+<p><em>最后，添加所需的提款金额并确认。</em></p>
+<p>您将收到确认提款申请的电子邮件通知。</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>至 <span style="text-decoration: underline;">从您的交易账户中提款</span>，使用相同的父菜单 <strong>资金</strong> -&gt; <strong>资金转账</strong></p>
+<p>从选择菜单中选择要转入可用资金的交易账户。</p>
+<p>选择收款账户（另一个交易账户或钱包）并确认转账金额。</p>
+<p>转移是即时的。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Upload an SPOA document</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/how-to-upload-an-spoa-document/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:49:48 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1629</guid>
+
+					<description><![CDATA[So that your document can be verified, we kindly ask you to upload the SPOA agreement (Special Power of Attorney Form) to your account as shown below: Log in to the Client Portal and on the left, click on Funds &#8211;&#62; Payment Details and then select SPOA. Click on the upload box to add the SPOA [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>为了核实您的文件，我们恳请您将 SPOA 协议（特别授权委托书）上传到您的账户，如下所示：</p>
+<p>登录 <strong>客户门户网站</strong> 并在左侧点击 <strong>资金</strong> -&gt; <strong>付款详情</strong> 然后选择 <strong>SPOA</strong>.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-01.png" width="1071" height="506" /></p>
+<p>点击 <strong>上传框</strong> 以添加 <strong>SPOA 文件</strong> 最后点击 <strong>提交</strong>.<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/How-to-Upload-SPOA-(EN)-02.png" width="829" height="402" /></p>
+<p>文件审核通过后，您将收到一封电子邮件确认函。</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Email Change Process in Client Portal</title>
+		<link>https://www.oneroyal.academy/cn/faqs/accounts/email-change-process-in-client-portal/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:46:18 +0000</pubdate>
+				<category><![CDATA[Accounts]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1627</guid>
+
+					<description><![CDATA[In order to update your email address, simply login to your Client Portal and as shown below, click on Profile &#8211;&#62; Profile and then click on the Change button to the right of your email address. Now click on Continue to receive an email to complete the process.]]></description>
+										<content:encoded><![CDATA[<p>要更新您的电子邮件地址，只需登录您的 <strong>客户门户网站</strong> 如下图所示，点击 <strong>简介</strong> -&gt; <strong>简介</strong> 然后点击 <strong>改变</strong> 按钮。</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-01.png" width="1057" height="430" /></p>
+<p>现在点击 <strong>继续</strong> 以接收电子邮件完成该流程。<br />
+<img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Email-Change-Process-in-Client-Portal-(EN)-02.png" width="1103" height="194" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bank Transfer Details</title>
+		<link>https://www.oneroyal.academy/cn/faqs/your-funds/bank-transfer-details/</link>
+		
+		<dc:creator><![CDATA[OneRoyal]]></dc:creator>
+		<pubdate>Wed, 30 Jul 2025 09:43:18 +0000</pubdate>
+				<category><![CDATA[Your Funds]]></category>
+		<guid ispermalink="false">https://oneroyal.academy/?p=1625</guid>
+
+					<description><![CDATA[Please find below the steps to find the relevant bank transfer details in the Client Portal. &#8211;&#62; Login to the Client Portal &#8211;&#62; As shown below, click on Funds &#8211;&#62; Deposit Funds &#8211;&#62; Bank Transfer to see the relevant account details to send a deposit via bank transfer.]]></description>
+										<content:encoded><![CDATA[<p>下面是在客户门户网站上查找相关银行转账信息的步骤。</p>
+<p>-&gt; <strong>登录</strong> 到 <strong>客户门户网站</strong><br />
+-&gt; 如下图所示，点击 <strong>资金</strong> -&gt; <strong>存款资金</strong> -&gt; <strong>银行转账</strong> 查看相关账户详情，以便通过银行转账汇款。</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full" src="https://s3.eu-west-2.amazonaws.com/static.OneRoyal.io/zendesk/Bank-Transfer-Details-(EN).png" width="1550" height="593" /></p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>
